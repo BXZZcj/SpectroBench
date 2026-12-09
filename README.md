@@ -4,7 +4,13 @@
 
 ### Can Vision-Language Models Read and Draw Voice?
 
-**Jie Chu, Ying Wen, Muning Wen**
+<p>
+  <strong><a href="https://bxzzcj.github.io/">Jie Chu</a></strong><sup>1,2</sup>,
+  <strong><a href="https://yingwen.io/en/">Ying Wen</a></strong><sup>1,2</sup>,
+  <strong><a href="https://scholar.google.com/citations?user=Zt1WFtQAAAAJ&amp;hl=en">Muning Wen</a></strong><sup>1</sup>
+  <br>
+  <sup>1</sup> Shanghai Jiao Tong University &nbsp;·&nbsp; <sup>2</sup> Shanghai Innovation Institute
+</p>
 
 <p><a href="paper/SpectroBench_paper.pdf"><strong>Read the paper (PDF)</strong></a></p>
 
