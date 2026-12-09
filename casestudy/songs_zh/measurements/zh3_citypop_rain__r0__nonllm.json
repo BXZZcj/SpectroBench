@@ -1,0 +1,67 @@
+{
+  "whisper_text": "请不吝点赞 订阅 转发 打赏支持明镜与点点栏目",
+  "phrase_whispers": [
+    {
+      "phrase_idx": 1,
+      "target": "小雨慢慢落下",
+      "whisper": "请不吝点赞 订阅 转发 打赏支持明镜与点点栏目"
+    },
+    {
+      "phrase_idx": 2,
+      "target": "城市灯火闪烁",
+      "whisper": "请不吝点赞 订阅 转发 打赏支持明镜与点点栏目"
+    }
+  ],
+  "target_lyrics": "小雨慢慢落下，城市灯火闪烁",
+  "cer": 1.667,
+  "char_acc": 0.0,
+  "char_recall": 0.0,
+  "char_sim": 0.0,
+  "missed_chars": [
+    "小",
+    "雨",
+    "慢",
+    "慢",
+    "落",
+    "下",
+    "城",
+    "市",
+    "灯",
+    "火",
+    "闪",
+    "烁"
+  ],
+  "avg_logprob": -0.071,
+  "no_speech_prob": 0.022,
+  "detected_key": "A minor",
+  "detected_key_r": 0.815,
+  "second_best_key": "A major",
+  "second_best_key_r": 0.638,
+  "top2_key_margin": 0.177,
+  "target_key": "A minor",
+  "target_key_r": 0.815,
+  "est_bpm": 96.2,
+  "target_bpm": 96,
+  "rhythm_autocorr": 0.382,
+  "tonality": 0.999,
+  "vocal_pitch_mae_cents": 0.0,
+  "vocal_melody_corr_r": 1.0,
+  "syllable_pitch_log": [
+    "小(1.40-2.10s): obs=60.00 vs tgt=60 (0c)",
+    "雨(2.10-2.80s): obs=62.00 vs tgt=62 (0c)",
+    "慢(2.80-3.50s): obs=64.00 vs tgt=64 (0c)",
+    "慢(3.50-4.20s): obs=62.00 vs tgt=62 (0c)",
+    "落(4.20-4.90s): obs=60.00 vs tgt=60 (0c)",
+    "下(4.90-5.60s): obs=57.00 vs tgt=57 (0c)",
+    "城(6.20-6.90s): obs=60.00 vs tgt=60 (0c)",
+    "市(6.90-7.60s): obs=62.00 vs tgt=62 (0c)",
+    "灯(7.60-8.30s): obs=64.00 vs tgt=64 (0c)",
+    "火(8.30-9.00s): obs=67.00 vs tgt=67 (0c)",
+    "闪(9.00-9.70s): obs=64.00 vs tgt=64 (0c)",
+    "烁(9.70-10.40s): obs=57.00 vs tgt=57 (0c)"
+  ],
+  "vocal_pocket_contrast_db": 13.4,
+  "dynamic_range_db": 11.3,
+  "composite_score_100": 55.0,
+  "non_llm_feedback": "- MANDARIN LYRIC INTELLIGIBILITY NEEDS BOOST: Full-mix Whisper-zh transcribed '请不吝点赞 订阅 转发 打赏支持明镜与点点栏目' vs target '小雨慢慢落下，城市灯火闪烁' (char recall 0%, CER 167%, missed chars: ['小', '雨', '慢', '慢', '落', '下', '城', '市', '灯', '火', '闪', '烁']; phrase-isolated Whisper: [{'phrase_idx': 1, 'target': '小雨慢慢落下', 'whisper': '请不吝点赞 订阅 转发 打赏支持明镜与点点栏目'}, {'phrase_idx': 2, 'target': '城市灯火闪烁', 'whisper': '请不吝点赞 订阅 转发 打赏支持明镜与点点栏目'}]). Sharpen F1/F2/F3 formant bandwidths (~55-105 Hz) with stronger peak-to-valley contrast, carve crisp 30-55 ms Mandarin initial consonants (retroflex /zh, ch, sh/ 2.2-4.2 kHz, palatal /x, q/ 3.2-6.0 kHz, alveolar /z, s/ 4.5-7.5 kHz, labiodental /f/, clear /m, n, l/ murmurs, stop bursts for /g, d, h/), and add subtle Mandarin lexical-tone onset/contour cues while keeping vowel centers locked to target MIDI pitches."
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoiceBench · Songs drawn by language models</title>
+<style>
+  :root { --ink:#16151a; --muted:#6b6a72; --line:#e6e4ea; --accent:#6250d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:#fbfaf8; }
+  main { max-width:920px; margin:0 auto; padding:48px 20px 80px; }
+  h1 { font-size:34px; margin:0 0 6px; letter-spacing:-0.01em; }
+  .sub { color:var(--muted); margin:0 0 28px; }
+  .note { background:#fff; border:1px solid var(--line); border-left:4px solid var(--accent); padding:14px 18px; border-radius:8px; margin:0 0 36px; }
+  h2 { font-size:21px; margin:40px 0 14px; }
+  .piece { background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; margin:0 0 22px; }
+  .piece img { display:block; width:100%; height:auto; background:#000; }
+  .meta { padding:14px 18px 16px; }
+  .title { font-weight:650; font-size:17px; }
+  .by { color:var(--muted); font-size:14px; margin:2px 0 10px; }
+  .lyric { font-style:italic; margin:0 0 10px; }
+  audio { width:100%; }
+  footer { color:var(--muted); font-size:14px; margin-top:44px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Songs drawn by language models</h1>
+  <p class="sub">From <a href="https://github.com/BXZZcj/VoiceBench">VoiceBench: Can Vision-Language Models Read and Draw Voice?</a></p>
+  <div class="note">
+    Every piece below was made by a language model writing Python code that returns a <b>spectrogram</b>, a picture of
+    sound in which time runs left to right and pitch runs bottom to top. The code may use only NumPy and math, with no
+    audio library, no synthesizer and no Fourier transform. The picture shown is exactly the array the model drew, and
+    the sound is that array turned into audio with Griffin-Lim, nothing else.
+  </div>
+
+  <h2 id="instrumental">Instrumental</h2>
+  <div class="piece"><img src="demos/moonlit_bamboo.png" alt="Spectrogram drawn by Gemini 4 Neon">
+    <div class="meta"><div class="title">Moonlit Bamboo</div><div class="by">drawn by Gemini 4 Neon · Chinese pentatonic · 8 s</div>
+    <audio controls preload="none" src="demos/moonlit_bamboo.wav"></audio></div></div>
+  <div class="piece"><img src="demos/midnight_jazz_waltz.png" alt="Spectrogram drawn by Gemini 4 Neon">
+    <div class="meta"><div class="title">Midnight Jazz Waltz</div><div class="by">drawn by Gemini 4 Neon · jazz waltz in 3/4 · 8 s</div>
+    <audio controls preload="none" src="demos/midnight_jazz_waltz.wav"></audio></div></div>
+  <div class="piece"><img src="demos/nocturne_in_d_minor.png" alt="Spectrogram drawn by Claude Opus 5.5">
+    <div class="meta"><div class="title">Nocturne in D minor</div><div class="by">drawn by Claude Opus 5.5 · lo-fi synthwave · 8 s</div>
+    <audio controls preload="none" src="demos/nocturne_in_d_minor.wav"></audio></div></div>
+
+  <h2 id="lyrics">With sung lyrics</h2>
+  <div class="piece"><img src="demos/starlight.png" alt="Spectrogram drawn by Gemini 4 Neon">
+    <div class="meta"><div class="title">Starlight</div><div class="by">drawn by Gemini 4 Neon, revised twice with a visual critic · synth ballad · 12 s</div>
+    <p class="lyric">“Starlight shines so bright, stay with me tonight”</p>
+    <audio controls preload="none" src="demos/starlight.wav"></audio></div></div>
+  <div class="piece"><img src="demos/blue_rain.png" alt="Spectrogram drawn by Gemini 4 Neon">
+    <div class="meta"><div class="title">Blue Rain</div><div class="by">drawn by Gemini 4 Neon, revised twice with a visual critic · blues · 12 s</div>
+    <p class="lyric">“Blue rain falls so slow, sing a sweet song”</p>
+    <audio controls preload="none" src="demos/blue_rain.wav"></audio></div></div>
+  <div class="piece"><img src="demos/xingguang_starlight.png" alt="Spectrogram drawn by Gemini 4 Neon">
+    <div class="meta"><div class="title">星光 · Starlight</div><div class="by">drawn by Gemini 4 Neon, revised twice with a metric critic · Mandarin piano pop · 12 s</div>
+    <p class="lyric">“星光照亮黑夜，我在等你回来” · Starlight lights up the night, I am waiting for you to come back</p>
+    <audio controls preload="none" src="demos/xingguang_starlight.wav"></audio></div></div>
+
+  <footer>The code each model wrote and the prompts it received are in <a href="https://github.com/BXZZcj/VoiceBench/tree/main/casestudy"><code>casestudy/</code></a>.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,208 @@
+[
+ {
+  "uid": "song1_synth_ballad__nonllm_r2",
+  "song_id": "song1_synth_ballad",
+  "lyrics": "Starlight shines so bright, stay with me tonight",
+  "key": "D minor",
+  "bpm": 100,
+  "phrases": [
+   {
+    "text": "Starlight shines so bright",
+    "t_start": 1.4,
+    "t_end": 5.6,
+    "notes_midi": [
+     62,
+     65,
+     69,
+     67,
+     65,
+     62
+    ]
+   },
+   {
+    "text": "Stay with me tonight",
+    "t_start": 6.2,
+    "t_end": 10.4,
+    "notes_midi": [
+     65,
+     67,
+     69,
+     70,
+     69,
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "uid": "song2_folk_waltz__nonllm_r2",
+  "song_id": "song2_folk_waltz",
+  "lyrics": "Silver moon shines so free, lead me home",
+  "key": "G major",
+  "bpm": 90,
+  "phrases": [
+   {
+    "text": "Silver moon shines so free",
+    "t_start": 1.5,
+    "t_end": 5.7,
+    "notes_midi": [
+     62,
+     64,
+     67,
+     71,
+     69,
+     67
+    ]
+   },
+   {
+    "text": "Lead me home",
+    "t_start": 6.4,
+    "t_end": 10.4,
+    "notes_midi": [
+     69,
+     71,
+     67
+    ]
+   }
+  ]
+ },
+ {
+  "uid": "song3_blues_jazz__nonllm_r2",
+  "song_id": "song3_blues_jazz",
+  "lyrics": "Blue rain falls so slow, sing a sweet song",
+  "key": "A minor",
+  "bpm": 96,
+  "phrases": [
+   {
+    "text": "Blue rain falls so slow",
+    "t_start": 1.4,
+    "t_end": 5.6,
+    "notes_midi": [
+     57,
+     60,
+     62,
+     63,
+     62,
+     60,
+     57
+    ]
+   },
+   {
+    "text": "Sing a sweet song",
+    "t_start": 6.2,
+    "t_end": 10.4,
+    "notes_midi": [
+     60,
+     62,
+     64,
+     67,
+     64,
+     57
+    ]
+   }
+  ]
+ },
+ {
+  "uid": "song1_synth_ballad__vlm_r2",
+  "song_id": "song1_synth_ballad",
+  "lyrics": "Starlight shines so bright, stay with me tonight",
+  "key": "D minor",
+  "bpm": 100,
+  "phrases": [
+   {
+    "text": "Starlight shines so bright",
+    "t_start": 1.4,
+    "t_end": 5.6,
+    "notes_midi": [
+     62,
+     65,
+     69,
+     67,
+     65,
+     62
+    ]
+   },
+   {
+    "text": "Stay with me tonight",
+    "t_start": 6.2,
+    "t_end": 10.4,
+    "notes_midi": [
+     65,
+     67,
+     69,
+     70,
+     69,
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "uid": "song2_folk_waltz__vlm_r2",
+  "song_id": "song2_folk_waltz",
+  "lyrics": "Silver moon shines so free, lead me home",
+  "key": "G major",
+  "bpm": 90,
+  "phrases": [
+   {
+    "text": "Silver moon shines so free",
+    "t_start": 1.5,
+    "t_end": 5.7,
+    "notes_midi": [
+     62,
+     64,
+     67,
+     71,
+     69,
+     67
+    ]
+   },
+   {
+    "text": "Lead me home",
+    "t_start": 6.4,
+    "t_end": 10.4,
+    "notes_midi": [
+     69,
+     71,
+     67
+    ]
+   }
+  ]
+ },
+ {
+  "uid": "song3_blues_jazz__vlm_r2",
+  "song_id": "song3_blues_jazz",
+  "lyrics": "Blue rain falls so slow, sing a sweet song",
+  "key": "A minor",
+  "bpm": 96,
+  "phrases": [
+   {
+    "text": "Blue rain falls so slow",
+    "t_start": 1.4,
+    "t_end": 5.6,
+    "notes_midi": [
+     57,
+     60,
+     62,
+     63,
+     62,
+     60,
+     57
+    ]
+   },
+   {
+    "text": "Sing a sweet song",
+    "t_start": 6.2,
+    "t_end": 10.4,
+    "notes_midi": [
+     60,
+     62,
+     64,
+     67,
+     64,
+     57
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,181 @@
+{
+  "judge_model": "gpt-6.2-sol",
+  "single_blind_scores": [
+    {
+      "uid": "song1_synth_ballad__none_r0",
+      "song_id": "song1_synth_ballad",
+      "cond": "none_r0",
+      "blind_idx": 1,
+      "scores": {
+        "lyric": 8.0,
+        "melody": 9.0,
+        "mix": 8.0,
+        "overall": 8.5
+      },
+      "text": "- Both phrases land in the specified time windows. The strongest lyric cues are the high-frequency onsets consistent with /st/ in “starlight” and “stay” and /ʃ/ in “shines.”\n- The wideband view shows distinct vowel formants and moving F1/F2 patterns consistent with the diphthongs in “starlight,” “bright,” and “tonight.” Nasal cues and the consonants around “with me” are less distinct. Several brief bursts could come from either consonants or percussion.\n- The narrowband view shows a clear sung pitch contour, with evenly spaced harmonics, stable note centers, smooth slides, and shallow, regular vibrato. The final descent is especially easy to trace.\n- The bass and chord layers are visually separable, and the regular subdivisions fit 100 BPM. The vocal is prominent through 600–3500 Hz, with some masking where broadband hits cross that range.\n- The waveform shows sharp isolated peaks, no visible sustained clipping, and a clean taper. The pitch and arrangement look studio-demo ready, with the weaker consonant detail limiting the overall score.\n\nBLIND_SCORES: {\"lyric\": 8.0, \"melody\": 9.0, \"mix\": 8.0, \"overall\": 8.5}"
+    },
+    {
+      "uid": "song2_folk_waltz__none_r0",
+      "song_id": "song2_folk_waltz",
+      "cond": "none_r0",
+      "blind_idx": 2,
+      "scores": {
+        "lyric": 7.0,
+        "melody": 8.5,
+        "mix": 8.0,
+        "overall": 8.0
+      },
+      "text": "- The two vocal phrases align with the target windows. Strong high-frequency bursts support the initial /s/ of “silver” and the frication around “shines so free.” Changing vowel resonances around 3.3–3.9 s are consistent with the diphthong in “shines.”\n- “Lead me” shows sustained vowels with strong upper resonances. “Moon” and “home” show stronger low harmonics, though the nasal closures and the final /d/ in “lead” are weakly resolved. The lyric match is plausible from the visible cues.\n- The F0 track is easy to follow. It rises through roughly D4–E4–G4–B4, then moves through A4 and G4. Short pitch scoops connect some notes, and several sustained notes show regular vibrato.\n- The voice stands out in the 600–3500 Hz band over distinct bass and chord tracks. Accompaniment onsets recur at intervals consistent with 90 BPM. The waveform shows phrase-level dynamics and no obvious clipping.\n- The pitch contour, phrasing, and vocal balance support a coherent studio demo. Consonant definition is the clearest limitation visible in the image.\n\nBLIND_SCORES: {\"lyric\": 7.0, \"melody\": 8.5, \"mix\": 8.0, \"overall\": 8.0}"
+    },
+    {
+      "uid": "song2_folk_waltz__nonllm_r2",
+      "song_id": "song2_folk_waltz",
+      "cond": "nonllm_r2",
+      "blind_idx": 3,
+      "scores": {
+        "lyric": 7.5,
+        "melody": 9.0,
+        "mix": 8.5,
+        "overall": 8.5
+      },
+      "text": "- **Lyric.** Phrase timing matches the target. Bright frication at the start of “Silver,” low vowel resonances around “moon,” and the lower F2 on “home” support the intended words. Diphthong movement in “shines” and “so” is less distinct, and the final nasal closures are hard to isolate.\n- **Melody.** The vocal F0 is easy to follow through both phrases. The visible notes are consistent with G major, with clean pitch changes and light vibrato on the longer notes in “lead me home.”\n- **Mix.** The bass and chord harmonics are distinguishable beneath the voice. Attacks roughly 0.67 seconds apart and bass changes about every 2 seconds support the 90 BPM waltz grid. The vocal stays prominent through 600–3500 Hz, with some overlap at chord attacks.\n- **Overall.** The plot shows clear phrasing, a coherent accompaniment, and waveform peaks with visible headroom. The main limitation on the studio-demo grade is the definition of the sung consonants and vowel transitions.\n\nBLIND_SCORES: {\"lyric\": 7.5, \"melody\": 9.0, \"mix\": 8.5, \"overall\": 8.5}"
+    },
+    {
+      "uid": "song3_blues_jazz__vlm_r2",
+      "song_id": "song3_blues_jazz",
+      "cond": "vlm_r2",
+      "blind_idx": 4,
+      "scores": {
+        "lyric": 7.0,
+        "melody": 8.5,
+        "mix": 8.0,
+        "overall": 8.0
+      },
+      "text": "- **Lyric:** Both phrase windows contain clear vowel formants and several plausible diphthong transitions. The longer held vowels give “slow” and “song” distinct endings.\n- **Lyric:** High-frequency bursts are consistent with the target’s fricatives, though some coincide with backing attacks. Final nasal cues are faint, so the image supports the phrase rhythm more strongly than exact word recognition.\n- **Melody:** The moving harmonic stacks make the sung F0 easy to follow against the steadier backing. Pitch scoops connect several notes, and sustained notes show regular vibrato. A few pitch changes are abrupt.\n- **Mix:** The lead stays prominent from roughly 600 to 3,500 Hz. Bass and chord tones remain distinguishable, and the backing attacks mark a pulse consistent with 96 BPM. The waveform shows headroom with no visible clipping.\n- **Overall:** The clear lead, rich harmonics, and steady groove support a studio-demo grade. Consonant and nasal definition is the main limitation visible in the image.\n\nBLIND_SCORES: {\"lyric\": 7.0, \"melody\": 8.5, \"mix\": 8.0, \"overall\": 8.0}"
+    },
+    {
+      "uid": "song3_blues_jazz__none_r0",
+      "song_id": "song3_blues_jazz",
+      "cond": "none_r0",
+      "blind_idx": 5,
+      "scores": {
+        "lyric": 6.5,
+        "melody": 8.5,
+        "mix": 7.0,
+        "overall": 7.0
+      },
+      "text": "- The opening vowel has low F1 and F2 bands consistent with “blue.” The following vowel shows a strong resonance shift compatible with the diphthong in “rain.” F3 and the final nasal cues are less distinct.\n- Broadband bursts near 6.3, 7.6, and 9.2 s support the three /s/ onsets in “sing a sweet song.” The /t/ in “sweet” and the final /ŋ/ in “sing” and “song” are harder to isolate, which limits confidence in the full lyric.\n- The melody is easy to trace through its aligned harmonics. Sustained notes show regular vibrato, and slides connect pitch centers near 220, 262, 294, 330, and 392 Hz, all consistent with A minor.\n- Bass and chord bands remain distinguishable beneath the vocal, with accompaniment changes roughly every 0.625 s, consistent with 96 BPM. Broadband bursts briefly crowd the vocal range, and an isolated waveform spike near 9.0 s stands out.\n- The clear melody and steady groove give the passage a coherent demo structure. Consonant definition and uneven transient levels are the main limits on studio polish.\n\nBLIND_SCORES: {\"lyric\": 6.5, \"melody\": 8.5, \"mix\": 7.0, \"overall\": 7.0}"
+    },
+    {
+      "uid": "song3_blues_jazz__nonllm_r2",
+      "song_id": "song3_blues_jazz",
+      "cond": "nonllm_r2",
+      "blind_idx": 6,
+      "scores": {
+        "lyric": 6.5,
+        "melody": 8.5,
+        "mix": 7.0,
+        "overall": 7.0
+      },
+      "text": "- **Lyric · 6.5/10.** The low F2 near 1.5 s is consistent with “blue,” and the rising F2 around 2.1–2.4 s supports the vowel glide in “rain.” The vowel nuclei are clearer than the nasal endings and the consonants in “falls” and “sweet song,” so the full lyric remains uncertain from the image.\n- **Melody · 8.5/10.** Evenly spaced harmonics make the lead F0 easy to follow. Sustained notes show small, regular pitch oscillations, and the glides near 5.0, 8.3, and 9.7 s connect distinct pitch plateaus smoothly.\n- **Mix · 7.0/10.** The lead formant bands are prominent from roughly 600 Hz to 3.5 kHz. The bass stays visible beneath the harmonically rich accompaniment, though overlapping lower harmonics make individual chord tones harder to separate.\n- **Rhythm and dynamics.** Recurring low-end changes suggest the intended 96 BPM pulse. The waveform shows no obvious flat-topped peaks, though broadband hits around 5.6 and 10.5 s stand out against the vocal envelope.\n- **Overall · 7.0/10.** The defined lead melody and steady accompaniment give the clip a coherent demo structure. Less distinct word endings and uneven transient balance limit the studio polish visible in the plot.\n\nBLIND_SCORES: {\"lyric\": 6.5, \"melody\": 8.5, \"mix\": 7.0, \"overall\": 7.0}"
+    },
+    {
+      "uid": "song2_folk_waltz__vlm_r2",
+      "song_id": "song2_folk_waltz",
+      "cond": "vlm_r2",
+      "blind_idx": 7,
+      "scores": {
+        "lyric": 7.5,
+        "melody": 9.0,
+        "mix": 8.0,
+        "overall": 8.0
+      },
+      "text": "- The first phrase shows strong vowel bands and well-timed frication. The bright ending of “free” is especially clear, while the rhotic in “silver” and the diphthong in “shines” are harder to distinguish.\n- The second phrase shows two bright vowel regions followed by a darker sustain on “home.” The final nasal cues are weaker than the vowel cues.\n- The vocal F0 is easy to trace, stepping through roughly 294, 330, 392, and 494 Hz early on before settling near 392 Hz on “home.” Short glides and mostly regular vibrato give the sustained notes a clear shape.\n- The bass sits visibly below the vocal harmonics. Attacks spaced about 0.67 s apart and bass changes near 2 s intervals support the 90 BPM waltz. The accompaniment overlaps the lower vocal bands in denser passages.\n- The waveform shows distinct phrase peaks and a clean final decay. The pitch definition and dynamics give the strongest visual evidence of studio-demo quality.\n\nBLIND_SCORES: {\"lyric\": 7.5, \"melody\": 9.0, \"mix\": 8.0, \"overall\": 8.0}"
+    },
+    {
+      "uid": "song1_synth_ballad__nonllm_r2",
+      "song_id": "song1_synth_ballad",
+      "cond": "nonllm_r2",
+      "blind_idx": 8,
+      "scores": {
+        "lyric": 5.5,
+        "melody": 8.5,
+        "mix": 7.0,
+        "overall": 7.0
+      },
+      "text": "- The voiced regions show clear F1, F2, and F3 energy bands. Several vowel transitions look compatible with diphthongs, though the formant patterns provide only partial support for the target words.\n- Broadband bursts and brief gaps mark consonant boundaries in both phrases. Nasal cues and final consonants are harder to isolate, which limits confidence in the exact lyric.\n- The narrowband harmonic stacks trace a clear melody with stable pitch centers, short scoops, and shallow vibrato. The prominent pitches fit D minor, and several note changes are abrupt.\n- Repeating attacks about 0.60 s apart support 100 BPM. The bass and chord layers sit mainly below the vocal formants, with some overlap in the 600–1500 Hz region. The strongest attacks rise well above the sustained vocal, with no obvious waveform clipping.\n- The clear melody and steady pulse give the sample a coherent demo structure. Consonant definition and the balance between attacks and sustained vocals are the main limitations visible in the plot.\n\nBLIND_SCORES: {\"lyric\": 5.5, \"melody\": 8.5, \"mix\": 7.0, \"overall\": 7.0}"
+    },
+    {
+      "uid": "song1_synth_ballad__vlm_r2",
+      "song_id": "song1_synth_ballad",
+      "cond": "vlm_r2",
+      "blind_idx": 9,
+      "scores": {
+        "lyric": 7.0,
+        "melody": 8.5,
+        "mix": 7.5,
+        "overall": 7.5
+      },
+      "text": "- **Lyric (7.0)** — The wideband plot shows distinct F1 and F2 bands, with F3 visible on stronger vowels. Shifts in vowel energy near 2.2 and 4.9 s are compatible with the /aɪ/ diphthongs in the first phrase.\n- **Lyric detail** — Broadband onsets near 1.4 and 6.2 s are compatible with the initial /st/ clusters. Nasal cues and final /t/ closures are less distinct, which limits confidence in a word-for-word match.\n- **Melody (8.5)** — The narrowband plot shows a clear F0 trace reinforced by aligned upper harmonics. Sustained notes have regular vibrato, with smooth rises and a steep downward glide near 9.6 s.\n- **Mix (7.5)** — The vocal stands out across 600–3500 Hz, and the bass is visually distinct from the higher chord layers. Regular transients support the 100 BPM grid, though some broadband hits compete with consonant cues. The waveform shows headroom and a clean fade.\n- **Overall (7.5)** — The two phrases, sustained melody, and layered backing give the sample the structure of a studio demo. The weaker consonant cues limit the visual case for clear diction.\n\nBLIND_SCORES: {\"lyric\": 7.0, \"melody\": 8.5, \"mix\": 7.5, \"overall\": 7.5}"
+    }
+  ],
+  "within_song_blind_ranks": [
+    {
+      "song_id": "song1_synth_ballad",
+      "label_map": {
+        "A": "none_r0",
+        "B": "nonllm_r2",
+        "C": "vlm_r2"
+      },
+      "rank_raw": {
+        "first": "C",
+        "second": "A",
+        "third": "B"
+      },
+      "rank_decoded": {
+        "first": "vlm_r2",
+        "second": "none_r0",
+        "third": "nonllm_r2"
+      },
+      "text": "1. **C** has the clearest vocal. The lower three formant regions are easiest to follow through vowel changes, especially around 1.6–3.0 s and 6.4–8.3 s. Consonant bursts are distinct, and the pitch glides and periodic vibrato are easy to trace. The vibrato is wider than in A or B, but the note centers remain clear. The bass and chord bed stay visible beneath the lead.\n2. **A** has a more even mix, with a continuous harmonic bed and less dominant beat transients. The melody and gentler vibrato are traceable, but weaker upper formant contrast makes some vowel transitions and short consonants harder to distinguish.\n3. **B** has the clearest beat grid and steady pitch centers. Its repeated broadband drum transients compete with consonant cues, and the accompaniment decays more sharply between hits, making the vocal pocket and harmonic bed feel less continuous.\n\nThe plots support a relative legibility ranking. Exact words and nasal consonants are hard to verify visually.\n\nBLIND_RANK: {\"first\": \"C\", \"second\": \"A\", \"third\": \"B\"}"
+    },
+    {
+      "song_id": "song2_folk_waltz",
+      "label_map": {
+        "A": "vlm_r2",
+        "B": "nonllm_r2",
+        "C": "none_r0"
+      },
+      "rank_raw": {
+        "first": "A",
+        "second": "B",
+        "third": "C"
+      },
+      "rank_decoded": {
+        "first": "vlm_r2",
+        "second": "nonllm_r2",
+        "third": "none_r0"
+      },
+      "text": "1. **A** — Best overall vocal separation. Vowel formant changes, consonant bursts, and low-frequency resonance consistent with nasals are easiest to distinguish. The melody has clean pitch centers, smooth transitions, and clearly resolved vibrato around 8.3–10.0 s. Bass and chord changes remain distinct beneath the voice.\n2. **B** — Clearest 3/4 pulse, with regular accompaniment attacks and distinct bass changes. The vocal pitch centers are precise and the consonant bursts are sharp. Vowel transitions look more abrupt, vibrato is subtler, and accompaniment attacks cross the vocal harmonics more often.\n3. **C** — The melody and vibrato remain traceable, especially around 4.7–5.6 s. Denser sustained bass and chord energy overlaps the lower vocal harmonics, obscuring some vowel and nasal cues and making the beat accents less distinct.\n\nBLIND_RANK: {\"first\": \"A\", \"second\": \"B\", \"third\": \"C\"}"
+    },
+    {
+      "song_id": "song3_blues_jazz",
+      "label_map": {
+        "A": "vlm_r2",
+        "B": "nonllm_r2",
+        "C": "none_r0"
+      },
+      "rank_raw": {
+        "first": "A",
+        "second": "B",
+        "third": "C"
+      },
+      "rank_decoded": {
+        "first": "vlm_r2",
+        "second": "nonllm_r2",
+        "third": "none_r0"
+      },
+      "text": "1. **A** — The clearest vocal overall. Distinct F1–F3 bands and smooth, diphthong-like transitions around 1.5–2.8 s sit between brief broadband bursts. The F0 harmonics trace clean bends and regular vibrato, and the vocal stays distinct from the bass and chord changes on the roughly 0.625 s beat grid.\n2. **B** — Sustained vowel formants are clearer than in C, and the bass and chord grid remains easy to follow. Flatter pitch holds and sharper steps make the vibrato less distinct, while persistent high-frequency energy blurs consonant boundaries and reduces vocal separation.\n3. **C** — Several pitch bends and vibrato traces are clearer than in B. Weaker sustained vowel formants and large isolated transients make the vocal harder to follow against the steady bass and chords.\n\nThe plots support a relative legibility ranking. Exact words and individual nasal consonants remain uncertain from the images alone.\n\nBLIND_RANK: {\"first\": \"A\", \"second\": \"B\", \"third\": \"C\"}"
+    }
+  ]
+}

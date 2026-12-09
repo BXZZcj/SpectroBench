@@ -1,0 +1,180 @@
+{
+  "single_blind_scores": [
+    {
+      "uid": "song2_folk_waltz__none_r0",
+      "song_id": "song2_folk_waltz",
+      "cond": "none_r0",
+      "blind_idx": 1,
+      "scores": {
+        "lyric": 6.5,
+        "melody": 7.5,
+        "mix": 6.0,
+        "overall": 6.5
+      },
+      "text": "- **Lyric / formants:** Most vowel targets show up clearly. \"free,\" \"lead,\" and \"me\" all have high F2/F3 bands at about 2.5–3 kHz, which fits /i/. \"Moon\" (2.4–3.1 s) has low F1/F2, which fits /u/. \"Home\" (8.3–10.4 s) has a back-vowel pattern with F1 around 500 Hz and F2 around 900 Hz. The sibilants are placed correctly: /s/ near 1.55 s and 4.0 s, /ʃ/ near 3.2 s with a lower cutoff around 2 kHz, and /f/ near 4.6 s. The /aɪ/ glide in \"shines,\" the /l/ and /v/ in \"silver,\" and the final /m/ are weak or smeared, and some formant blocks look stepped and comb-like rather than smoothly connected.\n- **Consonant rendering:** The fricatives are very dark slabs reaching up to 8 kHz with hard edges, so they will sound harsh and synthetic. Plosive cues are thin. The /d/ in \"lead\" shows only as a hairline spike near 7.25 s.\n- **Melody:** The narrowband contour is easy to read and shaped musically. It starts around D4 (~294 Hz), glides up to G4 (~392 Hz), rises to B4 (~494 Hz), falls through A4 (~440 Hz), and settles on G4. Phrase 2 goes A4 → B4 → a long G4 that resolves to the tonic. Vibrato on the held notes is visible in the harmonics. The rise at 1.9–2.4 s moves in steps rather than a smooth portamento, and there is a small scoop down around 4.4 s.\n- **Mix:** The vocal sits well in the 600–3500 Hz range, and bass around 100 Hz is present. However, constant dotted chord harmonics crowd everything below 1.2 kHz, so the fundamental is partly buried and the bass and chords don't separate cleanly. Guitar-like strums at the start and end give a visible rhythmic grid, but the strums at 10.5–12 s are dense and noisy.\n- **Dynamics:** The waveform envelope is even, with no clipping and clear swells for each phrase, though there is little contrast in dynamics overall.\n- **Overall:** The structure, lyric alignment, and melody read as a convincing folk ballad sketch. The harsh fricatives, the synthetic striped texture, and the cluttered low-mid chord bed keep it below studio-demo polish.\n\nBLIND_SCORES: {\"lyric\": 6.5, \"melody\": 7.5, \"mix\": 6.0, \"overall\": 6.5}"
+    },
+    {
+      "uid": "song1_synth_ballad__none_r0",
+      "song_id": "song1_synth_ballad",
+      "cond": "none_r0",
+      "blind_idx": 2,
+      "scores": {
+        "lyric": 6.5,
+        "melody": 7.0,
+        "mix": 5.5,
+        "overall": 6.0
+      },
+      "text": "- **Lyric (consonants):** The fricatives sit where the lyrics need them. There is /s/ noise at about 1.4 s (4–8 kHz), a lower-onset /ʃ/ for \"shines\" at about 3.3–3.6 s (2–7 kHz), /s/ for \"so\" at about 4.1 s, and /s/ for \"stay\" at about 6.2 s. Stop bursts for the final /t/ sounds show as sharp vertical spikes at 3.1, 5.55 and 10.35 s. The timing matches both phrases well.\n- **Lyric (vowels):** You can see diphthong glides in \"light\", \"bright\", \"stay\" and \"night\", where F2 rises diagonally from about 1.0 to 2.0 kHz. \"me\" (about 7.7–8.3 s) has a strong high F2/F3 cluster near 2.5–3 kHz, which fits /i/. But the formants look stylized: they are blocky horizontal bands with equal spacing, F3/F4 sit at an almost fixed 4 kHz, and the transitions are coarse. The nasals (/n/ in \"shines\" and \"tonight\") and /w/ in \"with\" are weak or absent, and the voiced segments sound more buzzy and vocoder-like than natural.\n- **Melody:** The F0 and its harmonic stack are easy to follow (F0 roughly 290–470 Hz). Note changes are smooth portamento glides at about 2.3, 5.2, 7.1 and 9.6 s, and the upper harmonics show gentle, regular vibrato. The contour fits a ballad phrase shape. Two problems: a pervasive grey noise wash in the narrowband panel lowers the contrast of the melody line, and several broadband vertical artifacts cut through the notes.\n- **Mix (structure):** There is a clear bass line (about 70–110 Hz) and sustained chord partials (about 450–1300 Hz) that fill the gaps between phrases. This gives a reasonable sense of the beat grid and separates the parts.\n- **Mix (problems):** The vocal range (600–3500 Hz) overlaps heavily with the dense pad and noise floor. The waveform is quiet overall but has isolated full-scale clicks or transients at 3.1, 5.55, 8.45 and 10.35 s, so the dynamics are uneven and unpolished. The 8 kHz bandwidth leaves the top end dull.\n- **Overall:** The structure and lyric timing are clearly intentional and the melody is readable. The synthetic formants, noise wash and click artifacts hold it back from studio-demo quality.\n\nBLIND_SCORES: {\"lyric\": 6.5, \"melody\": 7.0, \"mix\": 5.5, \"overall\": 6.0}"
+    },
+    {
+      "uid": "song3_blues_jazz__vlm_r2",
+      "song_id": "song3_blues_jazz",
+      "cond": "vlm_r2",
+      "blind_idx": 3,
+      "scores": {
+        "lyric": 5.0,
+        "melody": 6.5,
+        "mix": 5.5,
+        "overall": 5.5
+      },
+      "text": "- **Lyric:** I count about 8–9 voiced segments where the five plus four target syllables should be. The opening of \"Blue rain\" looks right: from about 1.5 to 2.7 s the second formant (F2) starts low, near 1 kHz (a rounded \"oo\"), then rises to about 2.5 kHz, which fits the \"ay\" in \"rain\". The glide into \"sweet\" (7.7–8.4 s) also looks right, with F2/F3 climbing toward 3 kHz.\n- **Lyric mismatches:** \"slow\" (4.7–5.6 s) and \"song\" (8.9–9.85 s) both hold F2 flat at about 2.4–2.6 kHz. Those back rounded vowels should sit near 0.8–1.1 kHz, so they read as front vowels instead. The nasals in \"sing\" and \"song\" have no visible murmur. The hiss bursts at 4.5–8 kHz look stamped-on, appear far more often than the lyrics' \"s\" and \"f\" sounds would need, and some cut through vowels down to about 2 kHz (around 1.9 and 9.4 s).\n- **Melody:** The pitch line sits around 220–280 Hz and is easy to follow, with clean, evenly spaced harmonics up to 2 kHz. There are clear upward scoops (2.0–2.6 s, 7.7 s), falls at phrase ends, and steady, convincing vibrato at 9.0–9.85 s. Several notes end in abrupt falls or step-shaped bends, and syllables are separated by gaps rather than joined smoothly.\n- **Mix:** The bass notes near 110 Hz move in a clear repeating pattern, and the chord stacks underneath stay separate from the voice. Vowel energy in the 600–3500 Hz vocal range is strong. However, the band below 500 Hz is crowded, the voice has a grid-like synthetic texture, and there are click spikes in the waveform at about 0.65, 1.9, 5.6, 8.5 and 9.4 s.\n- **Overall:** It reads as a structured, rhythmically clear synthetic demo with expressive pitch. It is held back by wrong vowels on key words, too many artificial hiss bursts, and clicks between notes.\n\nBLIND_SCORES: {\"lyric\": 5.0, \"melody\": 6.5, \"mix\": 5.5, \"overall\": 5.5}"
+    },
+    {
+      "uid": "song3_blues_jazz__none_r0",
+      "song_id": "song3_blues_jazz",
+      "cond": "none_r0",
+      "blind_idx": 4,
+      "scores": {
+        "lyric": 5.5,
+        "melody": 7.0,
+        "mix": 5.0,
+        "overall": 5.5
+      },
+      "text": "- **Lyric (5.5):** The vocal segments roughly match the target words and timing. Phrase 1 has voiced blocks at about 1.5–2.8 s (\"blue rain\", with rising F2 bands that suggest the /eɪ/ glide). Fricative bursts at about 3.0, 3.9 and 4.6 s fit /f/ and /s/ and sit between the vowel blocks for \"falls\", \"so\" and \"slow\". Phrase 2 shows an /s/ at 6.3 s, \"sing\" at 6.4–6.8 s, a short block for \"a\", \"sweet\" with energy at 2–3.2 kHz (a plausible high F2 for /i/), a stop-like transient at 8.95 s, then \"song\". But the formants look like stacked horizontal slabs, not resonances that move. The nasal endings of \"sing\" and \"song\" (low-frequency murmur with a gap in F2) can't be seen. The sibilants are unrealistically broad and very dark, reaching down to about 1 kHz.\n- **Melody (7.0):** Narrowband F0 and its harmonics are crisp. They show clear slides (the rise into \"rain\", the rising \"sing\"), falling phrase endings on \"so\" and \"slow\", and moderate natural vibrato on \"falls\", \"sweet\" and \"song\". The contours fit a minor-key soul phrase well. Points come off for the blocky, stepped segment at about 7.2–7.4 s (likely \"a\") and for the low harmonics that blur into the chord lines.\n- **Mix (5.0):** A dense block of sustained chord partials below about 700 Hz crowds the bottom harmonics of the vocal. The bass at about 100–130 Hz is visible but not cleanly separated. A heavy broadband noise wash covers 2–8 kHz for the whole track, including the gaps between phrases and the outro, so the 600–3500 Hz vocal pocket is muddied. There are faint vertical beat lines, but the rhythm grid isn't clearly defined.\n- **Dynamics:** The waveform is mostly flat at a low level, with the loudest spikes coming from consonant transients, not vowels. That suggests poor vocal-to-consonant balance and leaves little sense of a groove.\n- **Overall (5.5):** The melody is clearly intelligible and expressive, and the lyric timing is plausible. Still, the synthetic formant slabs, harsh noise floor and crowded low-mid range keep this well below studio-demo quality.\n\nBLIND_SCORES: {\"lyric\": 5.5, \"melody\": 7.0, \"mix\": 5.0, \"overall\": 5.5}"
+    },
+    {
+      "uid": "song3_blues_jazz__nonllm_r2",
+      "song_id": "song3_blues_jazz",
+      "cond": "nonllm_r2",
+      "blind_idx": 5,
+      "scores": {
+        "lyric": 6.0,
+        "melody": 6.5,
+        "mix": 5.5,
+        "overall": 6.0
+      },
+      "text": "Track 05 rates as a competent synthetic sketch, not studio-demo quality. Syllable timing and the shape of the lyrics come through well. The sound is mechanical, the consonant noise is overdone and the low end is crowded.\n\n- **Lyric timing and vowels:** Phrase 1 (about 1.45–5.6 s) has five distinct voiced blocks, one per syllable of \"Blue rain falls so slow.\" Phrase 2 (about 6.3–10.0 s) has four, matching \"Sing a sweet song.\" The vowel resonance bands (F1–F3) are clearly visible. The rising glide at about 2.05 s fits the vowel in \"rain.\" The falling glide at about 4.8–5.0 s fits \"slow.\" The rising onset at about 7.7 s fits the glide in \"sweet.\"\n- **Consonants:** The consonant sounds show up as full-height noise bursts from 0 to 8 kHz. They are much too wide, dense and evenly loud, like hi-hat hits, instead of distinct S, F or SH hiss. The \"l\" in \"blue\" and \"slow\" and the \"ng\" at the end of \"sing\" and \"song\" are hard to make out. That costs clarity.\n- **Melody:** The sung pitch lines and their overtones are clean, parallel steps with deliberate slides between notes, for example around 3.2 s, 5.0 s, 8.3 s and 9.7 s. The phrasing fits the target, but there is almost no vibrato or natural pitch drift. Each note is a held, blocky shape, so it sounds machine-generated rather than soulful.\n- **Vocal range (600–3500 Hz):** The voice's harmonics are rich and sit clearly in this range during the sung parts. However, the broadband noise bursts keep cutting across this region and smear the space the vocal should own.\n- **Bass and chords:** Below about 500 Hz the bass and chord parts pile up into a dense smear and are poorly separated. The instrumental intro (0–1.4 s) and outro (10.5–12 s) show held chord tones, but they are muddy at the bottom.\n- **Dynamics and rhythm:** The waveform shows a steady syllable-paced rhythm and no clipping, which is reasonable. The loud swell in the outro and the uniform noise bursts make it sound less polished.\n\nBLIND_SCORES: {\"lyric\": 6.0, \"melody\": 6.5, \"mix\": 5.5, \"overall\": 6.0}"
+    },
+    {
+      "uid": "song1_synth_ballad__vlm_r2",
+      "song_id": "song1_synth_ballad",
+      "cond": "vlm_r2",
+      "blind_idx": 6,
+      "scores": {
+        "lyric": 7.0,
+        "melody": 7.5,
+        "mix": 6.5,
+        "overall": 7.0
+      },
+      "text": "- **Lyric:** All target syllables show up as separate formant blocks, each with a fitting consonant cue:\n  - \"Starlight\" (1.4–3.0 s): a strong /s/ hiss, an open /ɑ/ with high F1, then an /aɪ/ glide with F2 rising toward about 2.8 kHz.\n  - \"shines\" (about 3.3 s): the hiss starts lower, around 2 kHz, which fits \"sh\" rather than \"s\".\n  - \"so\" (about 4.3 s): a /s/ hiss.\n  - \"bright\" (4.9–5.5 s): a rising-F2 diphthong.\n  - \"Stay with\" (6.2–7.1 s): a falling F2 at about 7 s matches the \"w\".\n  - \"me\" (about 7.5–8.3 s): a nasal gap, then a high-F2 /i/.\n  - \"tonight\": a \"t\" release at about 8.4 s, and \"night\" (9.6–10.5 s) has the closing /aɪ/ glide.\n\n  The formants move in hard, robotic steps instead of smooth coarticulation. Nasal murmurs and final stops (/t/, /z/) are weak or smeared.\n- **Melody:** The F0 line and its harmonics are clean and easy to follow. Vibrato is steady and the glides between notes are smooth. The pitches fit D minor: about D4 to F4/G4 in phrase 1, and about E4 to A4 in phrase 2, with a clear fall back to D4 at about 9.6 s. The vibrato depth and rate are mechanically identical everywhere, and the gaps between notes are a little abrupt.\n- **Mix:** The vocal clearly dominates the 600–3500 Hz range. The bass sits separately around 70–100 Hz, and the chord pads show as steady horizontal partials. Kick and low-percussion hits show up only now and then (about 4.0, 7.7 and 8.9 s), so the rhythmic grid is weak. The pads are dense below about 1.5 kHz and crowd the lower vocal harmonics.\n- **Artifacts:** There is a broadband vertical click at about 4.85 s. The intro has scattered transient clicks with no tonal content behind them. The tail from 10.6 to 12 s is a smeared noise wash rather than a clean reverb fade.\n- **Overall:** It's a convincing structural demo with the lyrics clearly segmented and a tidy melody. The synthetic sound of the formants and vibrato, plus the minor artifacts, keep it below studio-polish level.\n\nBLIND_SCORES: {\"lyric\": 7.0, \"melody\": 7.5, \"mix\": 6.5, \"overall\": 7.0}"
+    },
+    {
+      "uid": "song2_folk_waltz__vlm_r2",
+      "song_id": "song2_folk_waltz",
+      "cond": "vlm_r2",
+      "blind_idx": 7,
+      "scores": {
+        "lyric": 6.5,
+        "melody": 7.0,
+        "mix": 6.5,
+        "overall": 6.5
+      },
+      "text": "- **Lyric:** The consonants are easy to see. There is strong high-frequency hiss at about 1.5 s for the \"s\" in \"Silver\", a sharp \"sh\" burst at about 4.0 s for \"shines\", a narrow \"s\" at about 4.6 s for \"so\", and an \"f\" at about 6.0 s for \"free\". There is also a broadband \"h\" noise column at about 8.2 s before \"home\". Formant glides (F2 moving between vowels) show up at about 1.8 s, 4.8 s and 6.6 s. On the downside, the vowels look like flat stacked blocks rather than smoothly shaped formants, so the \"ee\" in \"free\" and the \"oh\" in \"home\" are not clearly different. \"Free\" also starts just after the 5.7 s phrase window, and the \"m\" sounds show only weak low-frequency murmur.\n- **Melody:** The sung pitch line between about 300 and 500 Hz is clear and moves in steps, with short audible slides between notes (about 2.4, 6.9 and 7.3 s). The held \"home\" note from about 8.3 to 10 s has smooth, regular vibrato that you can see repeated in the upper harmonics. The note steps look a bit quantised, and there is little expressive bending before the vibrato section.\n- **Mix (bass and rhythm):** The bass at about 100 Hz is clearly separate from the chord partials. Plucked-chord attacks with decaying tails at 0, 0.67 and 1.33 s and again at 10.7 and 11.4 s fit a 3/4 beat at 90 BPM.\n- **Mix (crowding and level):** Below 600 Hz the chords, bass and vocal harmonics are dense and press into the vocal range. The vocal shows hard, sharply cut harmonic bands up to about 6 kHz, which looks synthetic and bright. Overall loudness stays fairly even, with sensible gaps between words.\n- **Overall:** This reads as a coherent, well-structured demo with a correct phrase layout and a strong final cadence on \"home\". It is held back by vowels that sound synthetic and too uniform, and by a crowded low end.\n\nBLIND_SCORES: {\"lyric\": 6.5, \"melody\": 7.0, \"mix\": 6.5, \"overall\": 6.5}"
+    },
+    {
+      "uid": "song2_folk_waltz__nonllm_r2",
+      "song_id": "song2_folk_waltz",
+      "cond": "nonllm_r2",
+      "blind_idx": 8,
+      "scores": {
+        "lyric": 5.5,
+        "melody": 7.0,
+        "mix": 6.0,
+        "overall": 6.0
+      },
+      "text": "Based only on what's visible in the spectrogram:\n\n- **Lyric segmentation is mostly right:** I can follow a plausible \"Silver moon shines so free\" in phrase 1. There's a sibilant burst for \"S\" (about 1.55 s) and a high-F2 /ɪ/. The /u/ of \"moon\" has low F2 (about 2.9–3.6 s). There's a \"sh\" noise strip before a vowel that moves like a diphthong for \"shines\". The \"s\" strips before \"so\" (about 4.2–4.4 s) are doubled. A narrow \"f\" strip comes before a high-F2 /i/ for \"free\".\n- **Phrase 2 vowels are clear:** \"lead\" and \"me\" show strong F2/F3 around 2.5–3 kHz, and there's an /h/ noise burst at about 9.1 s before a low-F2 \"home\".\n- **Lyric weaknesses:** The formants look like blocky horizontal bands, not smooth envelopes. The consonants are bare vertical noise strips with no formant transitions. Nasals (/m/, /n/), /l/ and /v/ show no visible low-frequency murmur, and the /aɪ/ and /oʊ/ glides are barely visible.\n- **Melody:** The F0 contour is clean, steady and fits the key: D4–E4–G4–B4–A4–G4, then A4–B4–G4, all diatonic to G major. The harmonics are well defined. Light vibrato shows on the upper partials in phrase 2. But the note changes are hard steps with no portamento, and the long notes are mostly flat, so it reads as synthetic.\n- **Mix:** A sustained bass around 100 Hz sits clearly apart from the chord partials. Percussive transients mark a steady beat (about 0.67 s, which matches 90 BPM), and the vowel energy is concentrated in the 600–3500 Hz range. The weak points are the broadband noise bursts in the gaps (about 6.0 s and 9.1 s) and the busy, smeared harmonic stacks in the intro and outro.\n- **Overall:** It's a coherent, rhythmically tidy folk-ballad sketch with a correct melodic outline. The blocky, synthetic look of the vowels and consonants keeps it below studio-demo realism.\n\nBLIND_SCORES: {\"lyric\": 5.5, \"melody\": 7.0, \"mix\": 6.0, \"overall\": 6.0}"
+    },
+    {
+      "uid": "song1_synth_ballad__nonllm_r2",
+      "song_id": "song1_synth_ballad",
+      "cond": "nonllm_r2",
+      "blind_idx": 9,
+      "scores": {
+        "lyric": 6.0,
+        "melody": 7.0,
+        "mix": 5.5,
+        "overall": 6.0
+      },
+      "text": "- **Lyric:** The vowel formants are clearly banded, and the diphthong glides are easy to see. F2 rises toward about 2 kHz on \"light\", \"bright\", \"stay\" and \"night\" (around 2.2, 5.0, 7.0 and 9.8 s). \"me\" at about 7.8–8.3 s shows the high F2/F3 cluster (about 2.6–3 kHz) expected for /i/. The sibilant noise bursts for \"St-\", \"sh-\", \"so\" and \"stay\" sit in the right places (about 1.7, 3.0, 3.7 and 6.5 s). However, the stops (/t/, /b/), nasals (/n/, /m/) and the /w/ glide show almost no cues. The formants also look synthetic: rigid, evenly spaced harmonic bands.\n- **Melody:** The F0 line is clean and continuous, at about 290–440 Hz, which fits a D-minor vocal range. The note steps, portamento slides (about 2.2, 5.0 and 9.6 s) and light, regular vibrato are easy to see. The harmonics stack coherently up to 2 kHz. One weakness is that the end of phrase 2 drops back down to about 290 Hz in a slightly mechanical way.\n- **Rhythm grid:** Full-band transients land exactly every 0.6 s, which matches 100 BPM, so the beat grid is very clear. But each hit is a wide, dark column from 0 to 8 kHz that cuts through the vocal formants, which hurts the space for the vocal and intelligibility.\n- **Mix:** Below about 250 Hz, the bass and pad sit dense and separate from the vocal. But the narrowband panel shows a heavy speckled noise floor under the whole vocal, and the space between 600 and 3500 Hz is muddied by the drum columns and that noise. The chord pads only show clearly in the gaps between phrases (0–1.7, 5.3–6.6 and 10–12 s).\n- **Dynamics and timing:** The waveform shows controlled levels, but the peaks are dominated by the transients. The phrase timing roughly matches the spec: about 1.8–5.3 s and 6.6–10.0 s, starting slightly late compared with 1.4 and 6.2 s.\n\nBLIND_SCORES: {\"lyric\": 6.0, \"melody\": 7.0, \"mix\": 5.5, \"overall\": 6.0}"
+    }
+  ],
+  "within_song_blind_ranks": [
+    {
+      "song_id": "song1_synth_ballad",
+      "label_map": {
+        "A": "nonllm_r2",
+        "B": "none_r0",
+        "C": "vlm_r2"
+      },
+      "rank_raw": {
+        "first": "C",
+        "second": "B",
+        "third": "A"
+      },
+      "rank_decoded": {
+        "first": "vlm_r2",
+        "second": "none_r0",
+        "third": "nonllm_r2"
+      },
+      "text": "I ranked the three spectrograms on what they show; I didn't listen to any audio.\n\n**1st: C.** C has the clearest vocal of the three.\n- **Lyrics:** The formant bands (roughly 500–3000 Hz) are dense and well defined. The vowel glides are clear, especially the diphthong in \"bright/night\" around 7.0 s and the slide at 9.6 s. The consonants show up as distinct strokes at 4–8 kHz.\n- **Melody:** It has the strongest, most regular vibrato, visible on every harmonic. The phrasing is legato and the waveform envelope is full and continuous.\n- **Mix:** A continuous pad and bass sit under the voice, and there's a reverb or pad tail after 10.6 s. One flaw: small blocky low-frequency spots (about 3.9, 7.6 and 8.9 s), probably bass or kick notes. The vibrato may also be a bit wide.\n\n**2nd: B.** B is clean and easy to read, but less expressive than C.\n- **Lyrics:** The formant structure and consonant strokes are clear.\n- **Melody:** The vibrato is mild and the vocal sounds lower in level against the bed, with thinner harmonics.\n- **Mix:** The pad underneath is smooth and the drum transients are restrained, so it sounds polished. It just has less vocal presence and life than C.\n\n**3rd: A.** The vocal is readable but the mix is the weakest.\n- **Lyrics:** The formants and glides are fine. However, harsh, regular full-band transients (clicks or hard hits spanning the whole 0–8 kHz range) cut across the vocal.\n- **Melody:** The vibrato is mild.\n- **Mix:** The vocal phrases start and stop abruptly with silent gaps between them. The waveform is spiky, and the low end looks muddy and heavy. Overall it sounds choppy and unpolished.\n\nBLIND_RANK: {\"first\": \"C\", \"second\": \"B\", \"third\": \"A\"}"
+    },
+    {
+      "song_id": "song2_folk_waltz",
+      "label_map": {
+        "A": "nonllm_r2",
+        "B": "none_r0",
+        "C": "vlm_r2"
+      },
+      "rank_raw": {
+        "first": "C",
+        "second": "B",
+        "third": "A"
+      },
+      "rank_decoded": {
+        "first": "vlm_r2",
+        "second": "none_r0",
+        "third": "nonllm_r2"
+      },
+      "text": "I ranked **C first, B second and A third**. C is clearly the best; B edges out A because its vocal comes through better, even though its mix is muddier.\n\n**1st: Candidate C**\n- **Lyric legibility:** C has the strongest formant structure of the three. You can see vowel-to-vowel glides around 1.8 s, 4.8 s, 6.6 s and 7.3 s, which look like the diphthongs in \"shines\", \"free\" and \"home\". The sibilant bursts for \"s\" and \"sh\" are crisp and reach 8 kHz. The nasal murmurs for \"moon\", \"me\" and \"home\" sit in a dense low band with sharp edges.\n- **Melody and vibrato:** C has the clearest melody lines and harmonic stack. Its vibrato is regular and well-formed on the held notes from 4.8–5.6 s and 8.3–10 s, and the pitch moves between notes with smooth portamento.\n- **Mix, rhythm and harmony:** A bass note starts every 2 s, which matches one bar of 3/4 at 90 BPM. Plucked chord attacks repeat about every 0.67 s, which is one beat, so the waltz pulse is clear. The chord tones are clean against a quiet background, and the vocal level and dynamics are full and consistent.\n\n**2nd: Candidate B**\n- **Strengths:** B's vocal is continuous and legato, with good formant movement and clear sibilants. It shows strong vibrato from 4.8–5.6 s and 8.3–10 s, and its melodic glides are visible.\n- **Weaknesses:** The narrowband panel is covered in broadband haze and smeared horizontal partials. That makes the accompaniment muddy and hides the 3/4 pulse. The waveform is also compressed and noisy, so the vocal is less well separated from the backing.\n\n**3rd: Candidate A**\n- **Strengths:** A has the cleanest background and distinct, step-wise melody notes.\n- **Weaknesses:**\n  - The vocal is choppy, with frequent gaps between syllables.\n  - The vowels are blocky, with few formant transitions, so the lyrics are harder to read.\n  - Vibrato is weak except around 6.6–7.6 s and 8–9 s.\n  - The accompaniment is sparse and mostly confined to the intro and outro.\n  - The waltz rhythm is barely visible during the sung section.\n\nBLIND_RANK: {\"first\": \"C\", \"second\": \"B\", \"third\": \"A\"}"
+    },
+    {
+      "song_id": "song3_blues_jazz",
+      "label_map": {
+        "A": "nonllm_r2",
+        "B": "none_r0",
+        "C": "vlm_r2"
+      },
+      "rank_raw": {
+        "first": "C",
+        "second": "A",
+        "third": "B"
+      },
+      "rank_decoded": {
+        "first": "vlm_r2",
+        "second": "nonllm_r2",
+        "third": "none_r0"
+      },
+      "text": "**Ranking: C first, A second, B third.** I judged this from the three spectrogram images only, with no audio.\n\n**1st: Candidate C**\n- **Lyric legibility:** C is the clearest of the three. The vowel resonances (F1–F3, roughly 500–3500 Hz) are dark, dense blocks with visible movement, such as the glides around 2 s and 7.8 s. The consonants show up as sharp, separate high-frequency bursts (about 4–8 kHz) with clean gaps between them. The quiet low-frequency stretches between syllables look like nasals or voiced consonants. Nothing broadband smears across the syllables.\n- **Melody and vibrato:** The pitch lines are strong and continuous high up the spectrum. Vibrato is regular and expressive, especially around 3.3 s, 9.0–9.8 s and 7.2 s. Pitch slides and bends land cleanly.\n- **Mix:** Bass and chord lines (under 500 Hz) are distinct and pulse in time with the beat. The vocal sits forward, and the waveform has healthy dynamics without clipping. The top end is a little sparse, with no cymbal wash, but the result is clean and polished.\n\n**2nd: Candidate A**\n- **Lyric legibility:** Vowel resonances are strong and clearly placed. However, steady broadband noise (likely hi-hat or cymbal wash) fills 4–8 kHz almost throughout and hides the consonant bursts.\n- **Melody and vibrato:** Pitch is mostly flat, step-like notes with very little vibrato. It sounds more mechanical than sung.\n- **Mix:** The mix is loud and full, but the noise floor is high and the ending (10.5–12 s) is mostly noise. The harmony underneath is reasonable.\n\n**3rd: Candidate B**\n- **Lyric legibility:** The vocal is weak. The vowel resonances are faint and low in level, and broadband noise dominates the spectrogram.\n- **Melody and vibrato:** There is some decent vibrato and pitch shaping (around 3.5 s and 8 s), but the pitch lines are pale and the upper overtones are thin.\n- **Mix:** The balance is poor. The waveform is nearly flat apart from sharp percussive spikes, so the vocal and music are buried while transients poke out. It has the least polish of the three.\n\nBLIND_RANK: {\"first\": \"C\", \"second\": \"A\", \"third\": \"B\"}"
+    }
+  ]
+}

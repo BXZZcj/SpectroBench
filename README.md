@@ -13,6 +13,69 @@
 
 </div>
 
+## 🎧 Songs drawn by language models
+
+> **No synthesizer, no audio library, no audio model.** Each piece below was made by a language model that wrote
+> Python code returning a **spectrogram**, a picture of sound with time from left to right and pitch from bottom
+> to top. The picture in each video is exactly the array the model drew. The sound is that picture turned into
+> audio with the Griffin-Lim algorithm, and nothing else.
+
+### Instrumental
+
+#### 01 · Moonlit Bamboo
+
+<sub>Gemini 4 Neon · Chinese pentatonic · 8 s · <a href="casestudy/instrumental/code/gemini-4-neon__orig_moonlit_pentatonic.py">code the model wrote</a></sub>
+
+<!-- VIDEO 01: on github.com, drag demos/readme_videos/01_instrumental_moonlit_pentatonic_gemini.mp4 onto the next line, then delete this comment. -->
+
+#### 02 · Midnight Jazz Waltz
+
+<sub>Gemini 4 Neon · jazz waltz in 3/4 · 8 s · <a href="casestudy/instrumental/code/gemini-4-neon__orig_jazz_waltz.py">code the model wrote</a></sub>
+
+<!-- VIDEO 02: on github.com, drag demos/readme_videos/02_instrumental_jazz_waltz_gemini.mp4 onto the next line, then delete this comment. -->
+
+#### 03 · Nocturne in D minor
+
+<sub>Claude Opus 5.5 · lo-fi synthwave · 8 s · <a href="casestudy/instrumental/code/claude-opus-5-5__orig_nocturne_dminor.py">code the model wrote</a></sub>
+
+<!-- VIDEO 03: on github.com, drag demos/readme_videos/03_instrumental_nocturne_dminor_claude.mp4 onto the next line, then delete this comment. -->
+
+### With sung lyrics
+
+#### 04 · Starlight
+
+<sub>Gemini 4 Neon, revised twice with a visual critic · synth ballad · 12 s · <a href="casestudy/songs/code/song1_synth_ballad__vlm_r2.py">code the model wrote</a></sub>
+
+> *“Starlight shines so bright, stay with me tonight”*
+>
+> <sub>Whisper hears every word.</sub>
+
+<!-- VIDEO 04: on github.com, drag demos/readme_videos/04_song_starlight_vlm_r2.mp4 onto the next line, then delete this comment. -->
+
+#### 05 · Blue Rain
+
+<sub>Gemini 4 Neon, revised twice with a visual critic · blues · 12 s · <a href="casestudy/songs/code/song3_blues_jazz__vlm_r2.py">code the model wrote</a></sub>
+
+> *“Blue rain falls so slow, sing a sweet song”*
+>
+> <sub>Whisper hears 8 of the 9 words: “The rain falls so slow. Sing a sweet song.”</sub>
+
+<!-- VIDEO 05: on github.com, drag demos/readme_videos/05_song_blue_rain_vlm_r2.mp4 onto the next line, then delete this comment. -->
+
+#### 06 · 星光 · Starlight
+
+<sub>Gemini 4 Neon, revised twice with a metric critic · Mandarin piano pop · 12 s · <a href="casestudy/songs_zh/code/zh2_mandopop_piano__r2.py">code the model wrote</a></sub>
+
+> *“星光照亮黑夜，我在等你回来” · Starlight lights up the night, I am waiting for you to come back*
+>
+> <sub>Whisper hears 11 of the 12 characters.</sub>
+
+<!-- VIDEO 06: on github.com, drag demos/readme_videos/06_song_xingguang_zh_r2.mp4 onto the next line, then delete this comment. -->
+
+<sub>The same pieces, with their spectrograms and audio players, are also on the <a href="https://BXZZcj.github.io/VoiceBench/">demo page</a>. How the critics work is described in Section 7 of the paper.</sub>
+
+## 🔍 Overview
+
 <p align="center">
   <img src="docs/overview.png" width="100%" alt="VoiceBench tests two abilities, Read and Draw">
 </p>
@@ -62,6 +125,8 @@ question is also asked without the picture. Drawings are checked so that no audi
 - [The benchmark](#-the-benchmark)
 - [Evaluating a model](#-evaluating-a-model)
 - [Leaderboard](#-leaderboard)
+- [Reproducing the paper](#-reproducing-the-paper)
+- [Case studies: music and songs](#-case-studies-music-and-songs)
 - [Rebuilding the dataset](#-rebuilding-the-dataset)
 - [Repository layout](#-repository-layout)
 - [Citation](#-citation)
@@ -70,7 +135,7 @@ question is also asked without the picture. Drawings are checked so that no audi
 ## 🛠 Installation
 
 ```bash
-git clone https://github.com/<anonymous>/VoiceBench.git
+git clone https://github.com/BXZZcj/VoiceBench.git
 cd VoiceBench
 python -m venv .venv && source .venv/bin/activate
 
@@ -229,6 +294,53 @@ Keys are in `summary.json` under `models.<model>`.
 > `results/` holds the exact scores reported in the paper. The released code fixes the order and seeds of the two
 > lower controls, so recomputing them can shift their values slightly. The model scores are unaffected.
 
+## 📊 Reproducing the paper
+
+Every figure and table in the main text can be recreated from this repository. Numbers are computed from the
+released files, never typed in by hand.
+
+```bash
+python paper/make_tables.py          # Tables 1 to 3, printed and written to outputs/tables.md
+python paper/make_figures.py         # Figures 1 to 8, written to outputs/figures/
+```
+
+| Paper | Recreated from | Matches the paper |
+|---|---|---|
+| Table 1 · the 500 items | `data/manifests/voicebench_500.json` | exactly |
+| Table 2 · answers with no options | `results/model_outputs/` | exactly |
+| Table 3 · the English songs | `paper/assets/songs/` measurements and judge rankings | exactly |
+| Figures 1, 4, 5, 6, 7 | model answers, drawing code, transcripts, `paper/assets/` | pixel for pixel |
+| Figure 8 · songs | `paper/assets/songs/` | pixel for pixel |
+| Figure 3 · what a model sees | items generated by `dataset/synthesize_local.py` | pixel for pixel on our machine |
+| Figure 2 · reading a spectrogram | as above, plus the phrase *see you soon* | 0.3% of pixels differ, because one macOS voice version differs |
+
+Figures 2 and 3 show items synthesized with Apple system voices, so run `python dataset/synthesize_local.py` on a
+Mac first. The drawn audio in Figures 1 and 6 is recreated from the released model code on the fly.
+
+## 🎼 Case studies: music and songs
+
+| Folder | What it holds | Original scripts |
+|---|---|---|
+| `casestudy/instrumental/` | the code each model wrote for three 8 s instrumental pieces, the measured key and tempo | `compose.py` asks Claude Opus 5.5 and Gemini 4 Carbon for the code, checks it, runs it and measures the audio |
+| `casestudy/songs/` | the code of all 15 versions of the three English songs, the song plans, the visual critic reports | `engine.py`, `run_round.py` (runs each version, then the metric and visual critics), `measure.py` (Whisper, key, tempo, pitch), `judge_claude.py`, `judge_gpt.py` |
+| `casestudy/songs_zh/` | the code and measurements of the three Mandarin songs | `engine.py`, `run_round.py`, `measure.py` |
+| `casestudy/composition_prompts.*` | the 27 verbatim prompts given to the composer, Gemini 4 Neon | interactive, see below |
+| `paper/assets/songs/` | the audio, measurements and judge rankings behind Table 3 and Figure 8 | |
+
+**How the composer was run.** Gemini 4 Neon composed the three Neon pieces and every song, both the first drafts
+and the revisions. It ran as an isolated subagent inside Google Antigravity, an agent coding environment: each
+prompt asked it to write one pure NumPy file, and the files were then checked for audio libraries and Fourier
+transforms and turned into sound with Griffin-Lim. This step was interactive, so there is no separate scheduling
+script. Instead, all 27 prompts are released verbatim in `casestudy/composition_prompts.md` and `.json`: 3
+instrumental drafts, the first drafts and both revisions of the 3 English songs, and the same for the 3 Mandarin
+songs. Each revision prompt includes the critic feedback the composer received. Paths inside the prompts start
+with `<REPO_ROOT>`, the project folder at the time. The pieces by Claude Opus 5.5 and Gemini 4 Carbon came from
+the API calls in `casestudy/instrumental/compose.py`.
+
+The critic that measures audio runs Whisper, a key finder and a tempo estimator on a separate machine reached over
+ssh. Set `CRITIC_SSH_HOST`, `CRITIC_SSH_PORT`, `CRITIC_SSH_KEY` and `CRITIC_PYTHON` to use it. The music and song
+audio is drawn with NumPy, so all of it can be shared.
+
 ## 🔁 Rebuilding the dataset
 
 Most of VoiceBench is generated by rules, and the full construction is released in `dataset/`. The `data/` folder
@@ -246,6 +358,11 @@ already holds the result, so rebuilding is only needed to audit or extend it.
 ```bash
 bash scripts/rebuild_dataset.sh /path/to/cv-corpus-17.0
 ```
+
+The pilot material shown in the paper was made by the original scripts in `dataset/pilot/`:
+`build_local_datasets.py` (the phrase *see you soon* and the C major scale), `build_real_speech.py` (the
+Speech Commands recording of *six*) and `draw_pilot_canvases.py` (code-drawn pilot spectrograms such as Gemini's
+C major scale).
 
 To only recreate the items that are not shipped, run `python dataset/synthesize_local.py`, and add `--check` to
 compare existing files with the SHA-256 list in `data/sources/local_synthesis_sha256.json`.
@@ -273,7 +390,8 @@ VoiceBench/
 │   ├── score_all.py            #   all scores, 95% Wilson intervals, McNemar tests
 │   └── human_audit.py          #   blind listening sheet for drawn speech
 ├── dataset/                    # construction: extract_r1_commonvoice, build_synthetic, finalize, verify,
-│                               #   and synthesize_local for the items that are not shipped
+│   │                           #   synthesize_local for the items that are not shipped
+│   └── pilot/                  #   original scripts of the pilot material shown in the paper
 ├── data/
 │   ├── manifests/voicebench_500.json
 │   ├── pngs/{R1,R4}/           # shipped images. R2, R3 and R4_001 to R4_050 are generated locally
@@ -282,9 +400,12 @@ VoiceBench/
 ├── results/
 │   ├── model_outputs/          # 6 models × 825 raw answers, including reasoning text and drawing code
 │   └── *.json                  # drawing execution, transcripts, ceilings, dataset audit, summary
-├── scripts/                    # reproduce_tables, evaluate_model, rebuild_dataset
+├── paper/                      # make_figures.py, make_tables.py and the assets they need
+├── casestudy/                  # instrumental pieces, English and Mandarin songs, the code the models wrote,
+│                               #   and the composer prompts
+├── scripts/                    # reproduce_tables, evaluate_model, rebuild_dataset, make_demo_videos
 ├── tests/                      # CPU tests of the drawing sandbox
-└── docs/                       # figures used in this README
+└── docs/                       # demo page (index.html), showcase audio and figures used in this README
 ```
 
 ## 📝 Citation
@@ -307,6 +428,7 @@ The code is released under the [MIT License](LICENSE).
 The R1 recordings come from [Common Voice 17.0](https://commonvoice.mozilla.org), released under CC0-1.0. Speaker
 identifiers are replaced by anonymous codes. The audio and images of R2, R3 and R4_001 to R4_050 are not
 distributed, because they were made with Apple system voices, whose license does not permit public sharing or
-redistribution. Users generate them locally under their own macOS license. All other data, including the shipped
+redistribution. Users generate them locally under their own macOS license. The recording of *six* in `paper/assets/` comes
+from Speech Commands (Warden, 2018), released under CC BY 4.0. All other data, including the shipped
 audio and images, the item list, prompts and model outputs, is released under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

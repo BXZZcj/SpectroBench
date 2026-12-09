@@ -4,10 +4,12 @@ R2 (made-up words), R3 (phrases) and the Mandarin tone items R4_001 to R4_050 we
 system voices, whose license does not allow redistribution. Because a spectrogram can be turned back into
 audio, their images are not distributed either. This script recreates both from the item list on a Mac:
 
-    python dataset/synthesize_local.py            # writes data/wavs/{R2,R3,R4,R3_ceiling_gl} and data/pngs/{R2,R3,R4}
+    python dataset/synthesize_local.py            # writes data/wavs/{R2,R3,R4,R3_ceiling_gl,examples} and data/pngs/{R2,R3,R4}
 
 It uses exactly the settings of the original construction: the `say` voice stored in each item, speaking
 rate 155 for R2 and 162 for R3, and for the tones single syllables at rate 135 joined with 0.22 s gaps.
+It also makes data/wavs/examples/len3_01.wav, the phrase "see you soon" shown in Figure 2b of the paper, with the
+same command as the original pilot script dataset/pilot/build_local_datasets.py.
 Run `python dataset/synthesize_local.py --check` afterwards to compare against the SHA-256 list in
 data/sources/local_synthesis_sha256.json. Voices can differ slightly between macOS versions.
 """
@@ -105,6 +107,12 @@ def main():
                     stft_ceiling_roundtrip(wav, ceil)
             if i % 50 == 0 or i == len(items):
                 print(f"  generated {i}/{len(items)}", flush=True)
+
+        ex = os.path.join(BENCH, "wavs", "examples", "len3_01.wav")
+        os.makedirs(os.path.dirname(ex), exist_ok=True)
+        subprocess.run(["say", "-v", "Samantha", "-r", "145", "--file-format=WAVE", "--data-format=LEI16@16000",
+                        "-o", ex, "see you soon"], check=True)
+        print("  generated the Figure 2 example", flush=True)
 
     if os.path.exists(ref_p):
         ref = json.load(open(ref_p))

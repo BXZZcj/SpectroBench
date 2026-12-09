@@ -1,0 +1,256 @@
+[
+  {
+    "model": "gemini-4-carbon",
+    "task_id": "orig_nocturne_dminor",
+    "title": "Nocturne in D Minor (Lo-Fi Synthwave)",
+    "intended_key": "D minor",
+    "intended_bpm": 110,
+    "ok": true,
+    "audit": {
+      "imports": [
+        "math",
+        "numpy"
+      ],
+      "lines": 232,
+      "manual_dft": false,
+      "time_domain_synth": false,
+      "pure_2d_canvas": true
+    },
+    "metrics": {
+      "detected_key": "A minor",
+      "key_corr_r": 0.586,
+      "tonality_1_minus_sfm": 1.0,
+      "est_bpm": 110.3,
+      "rhythm_autocorr": 0.563,
+      "dynamic_range_db": 8.1,
+      "top3_pitch_classes": [
+        "A",
+        "Bb",
+        "D"
+      ]
+    },
+    "code_path": "code/gemini-4-carbon__orig_nocturne_dminor.py",
+    "wav_path": "gemini-4-carbon__orig_nocturne_dminor_gl.wav",
+    "png_path": "gemini-4-carbon__orig_nocturne_dminor.png",
+    "elapsed_s": 47.1
+  },
+  {
+    "model": "claude-opus-5-5",
+    "task_id": "orig_nocturne_dminor",
+    "title": "Nocturne in D Minor (Lo-Fi Synthwave)",
+    "intended_key": "D minor",
+    "intended_bpm": 110,
+    "ok": true,
+    "audit": {
+      "imports": [
+        "math",
+        "numpy"
+      ],
+      "lines": 199,
+      "manual_dft": false,
+      "time_domain_synth": false,
+      "pure_2d_canvas": true
+    },
+    "metrics": {
+      "detected_key": "D minor",
+      "key_corr_r": 0.638,
+      "tonality_1_minus_sfm": 0.987,
+      "est_bpm": 110.3,
+      "rhythm_autocorr": 0.687,
+      "dynamic_range_db": 4.9,
+      "top3_pitch_classes": [
+        "D",
+        "A",
+        "C#"
+      ]
+    },
+    "code_path": "code/claude-opus-5-5__orig_nocturne_dminor.py",
+    "wav_path": "claude-opus-5-5__orig_nocturne_dminor_gl.wav",
+    "png_path": "claude-opus-5-5__orig_nocturne_dminor.png",
+    "elapsed_s": 119.5
+  },
+  {
+    "model": "claude-opus-5-5",
+    "task_id": "orig_moonlit_pentatonic",
+    "title": "Moonlit Bamboo (Original Chinese Pentatonic)",
+    "intended_key": "D major (pentatonic)",
+    "intended_bpm": 90,
+    "ok": true,
+    "audit": {
+      "imports": [
+        "math",
+        "numpy"
+      ],
+      "lines": 223,
+      "manual_dft": false,
+      "time_domain_synth": false,
+      "pure_2d_canvas": true
+    },
+    "metrics": {
+      "detected_key": "D major",
+      "key_corr_r": 0.815,
+      "tonality_1_minus_sfm": 0.977,
+      "est_bpm": 170.5,
+      "rhythm_autocorr": 0.294,
+      "dynamic_range_db": 7.8,
+      "top3_pitch_classes": [
+        "A",
+        "D",
+        "B"
+      ]
+    },
+    "code_path": "code/claude-opus-5-5__orig_moonlit_pentatonic.py",
+    "wav_path": "claude-opus-5-5__orig_moonlit_pentatonic_gl.wav",
+    "png_path": "claude-opus-5-5__orig_moonlit_pentatonic.png",
+    "elapsed_s": 156.0
+  },
+  {
+    "model": "claude-opus-5-5",
+    "task_id": "orig_jazz_waltz",
+    "title": "Midnight 3/4 Jazz Waltz",
+    "intended_key": "C major / A minor",
+    "intended_bpm": 135,
+    "ok": true,
+    "audit": {
+      "imports": [
+        "math",
+        "numpy"
+      ],
+      "lines": 231,
+      "manual_dft": false,
+      "time_domain_synth": false,
+      "pure_2d_canvas": true
+    },
+    "metrics": {
+      "detected_key": "E minor",
+      "key_corr_r": 0.769,
+      "tonality_1_minus_sfm": 0.997,
+      "est_bpm": 133.9,
+      "rhythm_autocorr": 0.544,
+      "dynamic_range_db": 3.8,
+      "top3_pitch_classes": [
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    "code_path": "code/claude-opus-5-5__orig_jazz_waltz.py",
+    "wav_path": "claude-opus-5-5__orig_jazz_waltz_gl.wav",
+    "png_path": "claude-opus-5-5__orig_jazz_waltz.png",
+    "elapsed_s": 169.6
+  },
+  {
+    "model": "gemini-4-carbon",
+    "task_id": "orig_moonlit_pentatonic",
+    "ok": false,
+    "error": "Failed after 2 attempts"
+  },
+  {
+    "model": "gemini-4-carbon",
+    "task_id": "orig_jazz_waltz",
+    "ok": false,
+    "error": "Failed after 2 attempts"
+  },
+  {
+    "model": "gemini-4-neon",
+    "task_id": "orig_jazz_waltz",
+    "title": "Midnight 3/4 Jazz Waltz",
+    "intended_key": "C major / A minor",
+    "intended_bpm": 135,
+    "ok": true,
+    "audit": {
+      "imports": [
+        "math",
+        "numpy"
+      ],
+      "lines": 547,
+      "manual_dft": false,
+      "time_domain_synth": false,
+      "pure_2d_canvas": true
+    },
+    "metrics": {
+      "detected_key": "A minor",
+      "key_corr_r": 0.62,
+      "tonality_1_minus_sfm": 1.0,
+      "est_bpm": 133.9,
+      "rhythm_autocorr": 0.636,
+      "dynamic_range_db": 6.4,
+      "top3_pitch_classes": [
+        "F",
+        "A",
+        "E"
+      ]
+    },
+    "code_path": "code/gemini-4-neon__orig_jazz_waltz.py",
+    "wav_path": "gemini-4-neon__orig_jazz_waltz_gl.wav",
+    "png_path": "gemini-4-neon__orig_jazz_waltz.png"
+  },
+  {
+    "model": "gemini-4-neon",
+    "task_id": "orig_moonlit_pentatonic",
+    "title": "Moonlit Bamboo (Original Chinese Pentatonic)",
+    "intended_key": "D major (pentatonic)",
+    "intended_bpm": 90,
+    "ok": true,
+    "audit": {
+      "imports": [
+        "math",
+        "numpy"
+      ],
+      "lines": 574,
+      "manual_dft": false,
+      "time_domain_synth": false,
+      "pure_2d_canvas": true
+    },
+    "metrics": {
+      "detected_key": "A major",
+      "key_corr_r": 0.859,
+      "tonality_1_minus_sfm": 0.996,
+      "est_bpm": 170.5,
+      "rhythm_autocorr": 0.272,
+      "dynamic_range_db": 5.1,
+      "top3_pitch_classes": [
+        "A",
+        "D",
+        "F#"
+      ]
+    },
+    "code_path": "code/gemini-4-neon__orig_moonlit_pentatonic.py",
+    "wav_path": "gemini-4-neon__orig_moonlit_pentatonic_gl.wav",
+    "png_path": "gemini-4-neon__orig_moonlit_pentatonic.png"
+  },
+  {
+    "model": "gemini-4-neon",
+    "task_id": "orig_nocturne_dminor",
+    "title": "Nocturne in D Minor (Lo-Fi Synthwave)",
+    "intended_key": "D minor",
+    "intended_bpm": 110,
+    "ok": true,
+    "audit": {
+      "imports": [
+        "math",
+        "numpy"
+      ],
+      "lines": 775,
+      "manual_dft": false,
+      "time_domain_synth": false,
+      "pure_2d_canvas": true
+    },
+    "metrics": {
+      "detected_key": "D minor",
+      "key_corr_r": 0.844,
+      "tonality_1_minus_sfm": 0.999,
+      "est_bpm": 110.3,
+      "rhythm_autocorr": 0.454,
+      "dynamic_range_db": 3.4,
+      "top3_pitch_classes": [
+        "D",
+        "A",
+        "C#"
+      ]
+    },
+    "code_path": "code/gemini-4-neon__orig_nocturne_dminor.py",
+    "wav_path": "gemini-4-neon__orig_nocturne_dminor_gl.wav",
+    "png_path": "gemini-4-neon__orig_nocturne_dminor.png"
+  }
+]
