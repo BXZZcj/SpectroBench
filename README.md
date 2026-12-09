@@ -14,7 +14,7 @@
 
 ## 🎧 Songs drawn by language models
 
-> <img width="381" height="19" alt="No synthesizer, no audio library, no audio model." src="https://github.com/user-attachments/assets/7f6e2032-34f2-431d-b2ca-697d2ed6cb07">
+> <img width="572" height="29" alt="No synthesizer, no audio library, no audio model." src="https://github.com/user-attachments/assets/7f6e2032-34f2-431d-b2ca-697d2ed6cb07">
 >
 > Each piece below was made by a language model that wrote
 > Python code returning a **spectrogram**, a picture of sound with time from left to right and pitch from bottom
