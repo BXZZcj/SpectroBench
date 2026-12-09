@@ -4,7 +4,7 @@
 
 ### Can Vision-Language Models Read and Draw Voice?
 
-**Anonymous Authors**
+**Jie Chu, Ying Wen, Muning Wen**
 
 <p><a href="paper/SpectroBench_paper.pdf"><strong>Read the paper (PDF)</strong></a></p>
 
@@ -440,7 +440,7 @@ If you find SpectroBench useful, please cite:
 ```bibtex
 @inproceedings{spectrobench2027,
   title     = {SpectroBench: Can Vision-Language Models Read and Draw Voice?},
-  author    = {Anonymous Authors},
+  author    = {Chu, Jie and Wen, Ying and Wen, Muning},
   booktitle = {Under review},
   year      = {2027}
 }
