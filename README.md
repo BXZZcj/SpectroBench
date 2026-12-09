@@ -28,7 +28,7 @@
 
 **01 · Moonlit Bamboo**
 
-https://github.com/user-attachments/assets/8da12e5a-545c-4b1d-9796-7712298bbc52
+https://github.com/user-attachments/assets/e8bbcd3e-4da2-4e03-91b4-7d6f0fc62c00
 
 <sub>Gemini 4 Neon · Chinese pentatonic · 8 s · <a href="casestudy/instrumental/code/gemini-4-neon__orig_moonlit_pentatonic.py">code the model wrote</a></sub>
 
@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/8da12e5a-545c-4b1d-9796-7712298bbc52
 
 **02 · Midnight Jazz Waltz**
 
-https://github.com/user-attachments/assets/e8321d7e-f672-4ccb-899a-0479a661e3aa
+https://github.com/user-attachments/assets/9bf49162-82fb-4af8-90c1-00d5f5a24598
 
 <sub>Gemini 4 Neon · jazz waltz in 3/4 · 8 s · <a href="casestudy/instrumental/code/gemini-4-neon__orig_jazz_waltz.py">code the model wrote</a></sub>
 
@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/e8321d7e-f672-4ccb-899a-0479a661e3aa
 
 **03 · Nocturne in D minor**
 
-https://github.com/user-attachments/assets/b5102b4f-f1d0-427f-a19c-0ed667cb81c0
+https://github.com/user-attachments/assets/e1bd07b8-5d91-465b-87cf-0adb49fc7fa1
 
 <sub>Claude Opus 5.5 · lo-fi synthwave · 8 s · <a href="casestudy/instrumental/code/claude-opus-5-5__orig_nocturne_dminor.py">code the model wrote</a></sub>
 
@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/b5102b4f-f1d0-427f-a19c-0ed667cb81c0
 
 **04 · Starlight**
 
-https://github.com/user-attachments/assets/875efa53-8a5b-4688-ad7a-fab6e1c331b5
+https://github.com/user-attachments/assets/7b44a5c9-41e9-4f0e-89c6-e1837b5039ed
 
 <sub>Gemini 4 Neon, revised twice with a visual critic · synth ballad · 12 s · <a href="casestudy/songs/code/song1_synth_ballad__vlm_r2.py">code the model wrote</a></sub>
 
@@ -71,7 +71,7 @@ https://github.com/user-attachments/assets/875efa53-8a5b-4688-ad7a-fab6e1c331b5
 
 **05 · Blue Rain**
 
-https://github.com/user-attachments/assets/db404e84-be14-4204-be9a-d7652fd05938
+https://github.com/user-attachments/assets/7b0f32fc-7f3e-424f-9676-fcdd65637c1e
 
 <sub>Gemini 4 Neon, revised twice with a visual critic · blues · 12 s · <a href="casestudy/songs/code/song3_blues_jazz__vlm_r2.py">code the model wrote</a></sub>
 
@@ -83,7 +83,7 @@ https://github.com/user-attachments/assets/db404e84-be14-4204-be9a-d7652fd05938
 
 **06 · 星光 · Starlight**
 
-https://github.com/user-attachments/assets/4a7143bc-5996-4c9f-b67d-08f28882c0ec
+https://github.com/user-attachments/assets/dc94827d-2150-47ac-b982-994ef3e7a8bb
 
 <sub>Gemini 4 Neon, revised twice with a metric critic · Mandarin piano pop · 12 s · <a href="casestudy/songs_zh/code/zh2_mandopop_piano__r2.py">code the model wrote</a></sub>
 
