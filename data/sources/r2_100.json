@@ -1,0 +1,4902 @@
+[
+  {
+    "id": "R2_001",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "B",
+    "ground_truth_word": "mahv",
+    "options": {
+      "A": "moov",
+      "B": "mahv",
+      "C": "noov",
+      "D": "nahv"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "moov",
+        "onset": "m",
+        "vowel": "oo",
+        "coda": "v"
+      },
+      "B": {
+        "word": "mahv",
+        "onset": "m",
+        "vowel": "ah",
+        "coda": "v"
+      },
+      "C": {
+        "word": "noov",
+        "onset": "n",
+        "vowel": "oo",
+        "coda": "v"
+      },
+      "D": {
+        "word": "nahv",
+        "onset": "n",
+        "vowel": "ah",
+        "coda": "v"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_001.wav",
+    "png": "pngs/R2/R2_001.png",
+    "dur_s": 0.408,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) moov\nB) mahv\nC) noov\nD) nahv\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) moov\nB) mahv\nC) noov\nD) nahv\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_002",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "D",
+    "ground_truth_word": "choog",
+    "options": {
+      "A": "shawg",
+      "B": "shoog",
+      "C": "chawg",
+      "D": "choog"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "shawg",
+        "onset": "sh",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "B": {
+        "word": "shoog",
+        "onset": "sh",
+        "vowel": "oo",
+        "coda": "g"
+      },
+      "C": {
+        "word": "chawg",
+        "onset": "ch",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "D": {
+        "word": "choog",
+        "onset": "ch",
+        "vowel": "oo",
+        "coda": "g"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_002.wav",
+    "png": "pngs/R2/R2_002.png",
+    "dur_s": 0.484,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) shawg\nB) shoog\nC) chawg\nD) choog\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) shawg\nB) shoog\nC) chawg\nD) choog\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_003",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "C",
+    "ground_truth_word": "toob",
+    "options": {
+      "A": "pawb",
+      "B": "poob",
+      "C": "toob",
+      "D": "tawb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "pawb",
+        "onset": "p",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "B": {
+        "word": "poob",
+        "onset": "p",
+        "vowel": "oo",
+        "coda": "b"
+      },
+      "C": {
+        "word": "toob",
+        "onset": "t",
+        "vowel": "oo",
+        "coda": "b"
+      },
+      "D": {
+        "word": "tawb",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_003.wav",
+    "png": "pngs/R2/R2_003.png",
+    "dur_s": 0.465,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) pawb\nB) poob\nC) toob\nD) tawb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) pawb\nB) poob\nC) toob\nD) tawb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_004",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "D",
+    "ground_truth_word": "chawv",
+    "options": {
+      "A": "teev",
+      "B": "cheev",
+      "C": "tawv",
+      "D": "chawv"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "teev",
+        "onset": "t",
+        "vowel": "ee",
+        "coda": "v"
+      },
+      "B": {
+        "word": "cheev",
+        "onset": "ch",
+        "vowel": "ee",
+        "coda": "v"
+      },
+      "C": {
+        "word": "tawv",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "v"
+      },
+      "D": {
+        "word": "chawv",
+        "onset": "ch",
+        "vowel": "aw",
+        "coda": "v"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_004.wav",
+    "png": "pngs/R2/R2_004.png",
+    "dur_s": 0.542,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) teev\nB) cheev\nC) tawv\nD) chawv\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) teev\nB) cheev\nC) tawv\nD) chawv\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_005",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "A",
+    "ground_truth_word": "moog",
+    "options": {
+      "A": "moog",
+      "B": "mawg",
+      "C": "noog",
+      "D": "nawg"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "moog",
+        "onset": "m",
+        "vowel": "oo",
+        "coda": "g"
+      },
+      "B": {
+        "word": "mawg",
+        "onset": "m",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "C": {
+        "word": "noog",
+        "onset": "n",
+        "vowel": "oo",
+        "coda": "g"
+      },
+      "D": {
+        "word": "nawg",
+        "onset": "n",
+        "vowel": "aw",
+        "coda": "g"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_005.wav",
+    "png": "pngs/R2/R2_005.png",
+    "dur_s": 0.432,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) moog\nB) mawg\nC) noog\nD) nawg\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) moog\nB) mawg\nC) noog\nD) nawg\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_006",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "D",
+    "ground_truth_word": "fif",
+    "options": {
+      "A": "sif",
+      "B": "foof",
+      "C": "soof",
+      "D": "fif"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "sif",
+        "onset": "s",
+        "vowel": "i",
+        "coda": "f"
+      },
+      "B": {
+        "word": "foof",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "f"
+      },
+      "C": {
+        "word": "soof",
+        "onset": "s",
+        "vowel": "oo",
+        "coda": "f"
+      },
+      "D": {
+        "word": "fif",
+        "onset": "f",
+        "vowel": "i",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_006.wav",
+    "png": "pngs/R2/R2_006.png",
+    "dur_s": 0.565,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) sif\nB) foof\nC) soof\nD) fif\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) sif\nB) foof\nC) soof\nD) fif\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_007",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "A",
+    "ground_truth_word": "bawv",
+    "options": {
+      "A": "bawv",
+      "B": "poov",
+      "C": "pawv",
+      "D": "boov"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "bawv",
+        "onset": "b",
+        "vowel": "aw",
+        "coda": "v"
+      },
+      "B": {
+        "word": "poov",
+        "onset": "p",
+        "vowel": "oo",
+        "coda": "v"
+      },
+      "C": {
+        "word": "pawv",
+        "onset": "p",
+        "vowel": "aw",
+        "coda": "v"
+      },
+      "D": {
+        "word": "boov",
+        "onset": "b",
+        "vowel": "oo",
+        "coda": "v"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_007.wav",
+    "png": "pngs/R2/R2_007.png",
+    "dur_s": 0.352,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) bawv\nB) poov\nC) pawv\nD) boov\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) bawv\nB) poov\nC) pawv\nD) boov\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_008",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "A",
+    "ground_truth_word": "cheef",
+    "options": {
+      "A": "cheef",
+      "B": "choof",
+      "C": "toof",
+      "D": "teef"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "cheef",
+        "onset": "ch",
+        "vowel": "ee",
+        "coda": "f"
+      },
+      "B": {
+        "word": "choof",
+        "onset": "ch",
+        "vowel": "oo",
+        "coda": "f"
+      },
+      "C": {
+        "word": "toof",
+        "onset": "t",
+        "vowel": "oo",
+        "coda": "f"
+      },
+      "D": {
+        "word": "teef",
+        "onset": "t",
+        "vowel": "ee",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_008.wav",
+    "png": "pngs/R2/R2_008.png",
+    "dur_s": 0.577,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) cheef\nB) choof\nC) toof\nD) teef\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) cheef\nB) choof\nC) toof\nD) teef\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_009",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "B",
+    "ground_truth_word": "zef",
+    "options": {
+      "A": "def",
+      "B": "zef",
+      "C": "doof",
+      "D": "zoof"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "def",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "f"
+      },
+      "B": {
+        "word": "zef",
+        "onset": "z",
+        "vowel": "e",
+        "coda": "f"
+      },
+      "C": {
+        "word": "doof",
+        "onset": "d",
+        "vowel": "oo",
+        "coda": "f"
+      },
+      "D": {
+        "word": "zoof",
+        "onset": "z",
+        "vowel": "oo",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_009.wav",
+    "png": "pngs/R2/R2_009.png",
+    "dur_s": 0.502,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) def\nB) zef\nC) doof\nD) zoof\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) def\nB) zef\nC) doof\nD) zoof\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_010",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "neev",
+    "options": {
+      "A": "meev",
+      "B": "mahv",
+      "C": "neev",
+      "D": "nahv"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "meev",
+        "onset": "m",
+        "vowel": "ee",
+        "coda": "v"
+      },
+      "B": {
+        "word": "mahv",
+        "onset": "m",
+        "vowel": "ah",
+        "coda": "v"
+      },
+      "C": {
+        "word": "neev",
+        "onset": "n",
+        "vowel": "ee",
+        "coda": "v"
+      },
+      "D": {
+        "word": "nahv",
+        "onset": "n",
+        "vowel": "ah",
+        "coda": "v"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_010.wav",
+    "png": "pngs/R2/R2_010.png",
+    "dur_s": 0.431,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) meev\nB) mahv\nC) neev\nD) nahv\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) meev\nB) mahv\nC) neev\nD) nahv\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_011",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "B",
+    "ground_truth_word": "mif",
+    "options": {
+      "A": "mof",
+      "B": "mif",
+      "C": "nof",
+      "D": "nif"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "mof",
+        "onset": "m",
+        "vowel": "o",
+        "coda": "f"
+      },
+      "B": {
+        "word": "mif",
+        "onset": "m",
+        "vowel": "i",
+        "coda": "f"
+      },
+      "C": {
+        "word": "nof",
+        "onset": "n",
+        "vowel": "o",
+        "coda": "f"
+      },
+      "D": {
+        "word": "nif",
+        "onset": "n",
+        "vowel": "i",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_011.wav",
+    "png": "pngs/R2/R2_011.png",
+    "dur_s": 0.534,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) mof\nB) mif\nC) nof\nD) nif\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) mof\nB) mif\nC) nof\nD) nif\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_012",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "B",
+    "ground_truth_word": "veeb",
+    "options": {
+      "A": "zeeb",
+      "B": "veeb",
+      "C": "zab",
+      "D": "vab"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zeeb",
+        "onset": "z",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "B": {
+        "word": "veeb",
+        "onset": "v",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "C": {
+        "word": "zab",
+        "onset": "z",
+        "vowel": "a",
+        "coda": "b"
+      },
+      "D": {
+        "word": "vab",
+        "onset": "v",
+        "vowel": "a",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_012.wav",
+    "png": "pngs/R2/R2_012.png",
+    "dur_s": 0.454,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zeeb\nB) veeb\nC) zab\nD) vab\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zeeb\nB) veeb\nC) zab\nD) vab\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_013",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "C",
+    "ground_truth_word": "zahz",
+    "options": {
+      "A": "sahz",
+      "B": "sooz",
+      "C": "zahz",
+      "D": "zooz"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "sahz",
+        "onset": "s",
+        "vowel": "ah",
+        "coda": "z"
+      },
+      "B": {
+        "word": "sooz",
+        "onset": "s",
+        "vowel": "oo",
+        "coda": "z"
+      },
+      "C": {
+        "word": "zahz",
+        "onset": "z",
+        "vowel": "ah",
+        "coda": "z"
+      },
+      "D": {
+        "word": "zooz",
+        "onset": "z",
+        "vowel": "oo",
+        "coda": "z"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_013.wav",
+    "png": "pngs/R2/R2_013.png",
+    "dur_s": 0.575,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) sahz\nB) sooz\nC) zahz\nD) zooz\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) sahz\nB) sooz\nC) zahz\nD) zooz\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_014",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "soof",
+    "options": {
+      "A": "seef",
+      "B": "feef",
+      "C": "soof",
+      "D": "foof"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "seef",
+        "onset": "s",
+        "vowel": "ee",
+        "coda": "f"
+      },
+      "B": {
+        "word": "feef",
+        "onset": "f",
+        "vowel": "ee",
+        "coda": "f"
+      },
+      "C": {
+        "word": "soof",
+        "onset": "s",
+        "vowel": "oo",
+        "coda": "f"
+      },
+      "D": {
+        "word": "foof",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_014.wav",
+    "png": "pngs/R2/R2_014.png",
+    "dur_s": 0.647,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) seef\nB) feef\nC) soof\nD) foof\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) seef\nB) feef\nC) soof\nD) foof\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_015",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "A",
+    "ground_truth_word": "zof",
+    "options": {
+      "A": "zof",
+      "B": "sif",
+      "C": "sof",
+      "D": "zif"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zof",
+        "onset": "z",
+        "vowel": "o",
+        "coda": "f"
+      },
+      "B": {
+        "word": "sif",
+        "onset": "s",
+        "vowel": "i",
+        "coda": "f"
+      },
+      "C": {
+        "word": "sof",
+        "onset": "s",
+        "vowel": "o",
+        "coda": "f"
+      },
+      "D": {
+        "word": "zif",
+        "onset": "z",
+        "vowel": "i",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_015.wav",
+    "png": "pngs/R2/R2_015.png",
+    "dur_s": 0.541,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zof\nB) sif\nC) sof\nD) zif\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zof\nB) sif\nC) sof\nD) zif\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_016",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "D",
+    "ground_truth_word": "seev",
+    "options": {
+      "A": "zahv",
+      "B": "zeev",
+      "C": "sahv",
+      "D": "seev"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zahv",
+        "onset": "z",
+        "vowel": "ah",
+        "coda": "v"
+      },
+      "B": {
+        "word": "zeev",
+        "onset": "z",
+        "vowel": "ee",
+        "coda": "v"
+      },
+      "C": {
+        "word": "sahv",
+        "onset": "s",
+        "vowel": "ah",
+        "coda": "v"
+      },
+      "D": {
+        "word": "seev",
+        "onset": "s",
+        "vowel": "ee",
+        "coda": "v"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_016.wav",
+    "png": "pngs/R2/R2_016.png",
+    "dur_s": 0.558,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zahv\nB) zeev\nC) sahv\nD) seev\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zahv\nB) zeev\nC) sahv\nD) seev\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_017",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "A",
+    "ground_truth_word": "voof",
+    "options": {
+      "A": "voof",
+      "B": "foof",
+      "C": "vif",
+      "D": "fif"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "voof",
+        "onset": "v",
+        "vowel": "oo",
+        "coda": "f"
+      },
+      "B": {
+        "word": "foof",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "f"
+      },
+      "C": {
+        "word": "vif",
+        "onset": "v",
+        "vowel": "i",
+        "coda": "f"
+      },
+      "D": {
+        "word": "fif",
+        "onset": "f",
+        "vowel": "i",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_017.wav",
+    "png": "pngs/R2/R2_017.png",
+    "dur_s": 0.482,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) voof\nB) foof\nC) vif\nD) fif\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) voof\nB) foof\nC) vif\nD) fif\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_018",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "D",
+    "ground_truth_word": "shahm",
+    "options": {
+      "A": "chahm",
+      "B": "shem",
+      "C": "chem",
+      "D": "shahm"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "chahm",
+        "onset": "ch",
+        "vowel": "ah",
+        "coda": "m"
+      },
+      "B": {
+        "word": "shem",
+        "onset": "sh",
+        "vowel": "e",
+        "coda": "m"
+      },
+      "C": {
+        "word": "chem",
+        "onset": "ch",
+        "vowel": "e",
+        "coda": "m"
+      },
+      "D": {
+        "word": "shahm",
+        "onset": "sh",
+        "vowel": "ah",
+        "coda": "m"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_018.wav",
+    "png": "pngs/R2/R2_018.png",
+    "dur_s": 0.615,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) chahm\nB) shem\nC) chem\nD) shahm\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) chahm\nB) shem\nC) chem\nD) shahm\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_019",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "B",
+    "ground_truth_word": "bahb",
+    "options": {
+      "A": "vahb",
+      "B": "bahb",
+      "C": "beeb",
+      "D": "veeb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "vahb",
+        "onset": "v",
+        "vowel": "ah",
+        "coda": "b"
+      },
+      "B": {
+        "word": "bahb",
+        "onset": "b",
+        "vowel": "ah",
+        "coda": "b"
+      },
+      "C": {
+        "word": "beeb",
+        "onset": "b",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "D": {
+        "word": "veeb",
+        "onset": "v",
+        "vowel": "ee",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_019.wav",
+    "png": "pngs/R2/R2_019.png",
+    "dur_s": 0.4,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) vahb\nB) bahb\nC) beeb\nD) veeb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) vahb\nB) bahb\nC) beeb\nD) veeb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_020",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "C",
+    "ground_truth_word": "fahk",
+    "options": {
+      "A": "fek",
+      "B": "vek",
+      "C": "fahk",
+      "D": "vahk"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "fek",
+        "onset": "f",
+        "vowel": "e",
+        "coda": "k"
+      },
+      "B": {
+        "word": "vek",
+        "onset": "v",
+        "vowel": "e",
+        "coda": "k"
+      },
+      "C": {
+        "word": "fahk",
+        "onset": "f",
+        "vowel": "ah",
+        "coda": "k"
+      },
+      "D": {
+        "word": "vahk",
+        "onset": "v",
+        "vowel": "ah",
+        "coda": "k"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_020.wav",
+    "png": "pngs/R2/R2_020.png",
+    "dur_s": 0.549,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) fek\nB) vek\nC) fahk\nD) vahk\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) fek\nB) vek\nC) fahk\nD) vahk\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_021",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "C",
+    "ground_truth_word": "foon",
+    "options": {
+      "A": "fahn",
+      "B": "thoon",
+      "C": "foon",
+      "D": "thahn"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "fahn",
+        "onset": "f",
+        "vowel": "ah",
+        "coda": "n"
+      },
+      "B": {
+        "word": "thoon",
+        "onset": "th",
+        "vowel": "oo",
+        "coda": "n"
+      },
+      "C": {
+        "word": "foon",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "n"
+      },
+      "D": {
+        "word": "thahn",
+        "onset": "th",
+        "vowel": "ah",
+        "coda": "n"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_021.wav",
+    "png": "pngs/R2/R2_021.png",
+    "dur_s": 0.491,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) fahn\nB) thoon\nC) foon\nD) thahn\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) fahn\nB) thoon\nC) foon\nD) thahn\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_022",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "A",
+    "ground_truth_word": "zoosh",
+    "options": {
+      "A": "zoosh",
+      "B": "deesh",
+      "C": "doosh",
+      "D": "zeesh"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zoosh",
+        "onset": "z",
+        "vowel": "oo",
+        "coda": "sh"
+      },
+      "B": {
+        "word": "deesh",
+        "onset": "d",
+        "vowel": "ee",
+        "coda": "sh"
+      },
+      "C": {
+        "word": "doosh",
+        "onset": "d",
+        "vowel": "oo",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "zeesh",
+        "onset": "z",
+        "vowel": "ee",
+        "coda": "sh"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_022.wav",
+    "png": "pngs/R2/R2_022.png",
+    "dur_s": 0.663,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zoosh\nB) deesh\nC) doosh\nD) zeesh\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zoosh\nB) deesh\nC) doosh\nD) zeesh\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_023",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "B",
+    "ground_truth_word": "koov",
+    "options": {
+      "A": "teev",
+      "B": "koov",
+      "C": "keev",
+      "D": "toov"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "teev",
+        "onset": "t",
+        "vowel": "ee",
+        "coda": "v"
+      },
+      "B": {
+        "word": "koov",
+        "onset": "k",
+        "vowel": "oo",
+        "coda": "v"
+      },
+      "C": {
+        "word": "keev",
+        "onset": "k",
+        "vowel": "ee",
+        "coda": "v"
+      },
+      "D": {
+        "word": "toov",
+        "onset": "t",
+        "vowel": "oo",
+        "coda": "v"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_023.wav",
+    "png": "pngs/R2/R2_023.png",
+    "dur_s": 0.396,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) teev\nB) koov\nC) keev\nD) toov\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) teev\nB) koov\nC) keev\nD) toov\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_024",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "A",
+    "ground_truth_word": "zawb",
+    "options": {
+      "A": "zawb",
+      "B": "zeeb",
+      "C": "vawb",
+      "D": "veeb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zawb",
+        "onset": "z",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "B": {
+        "word": "zeeb",
+        "onset": "z",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "C": {
+        "word": "vawb",
+        "onset": "v",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "D": {
+        "word": "veeb",
+        "onset": "v",
+        "vowel": "ee",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_024.wav",
+    "png": "pngs/R2/R2_024.png",
+    "dur_s": 0.487,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zawb\nB) zeeb\nC) vawb\nD) veeb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zawb\nB) zeeb\nC) vawb\nD) veeb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_025",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "B",
+    "ground_truth_word": "chahz",
+    "options": {
+      "A": "chooz",
+      "B": "chahz",
+      "C": "shahz",
+      "D": "shooz"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "chooz",
+        "onset": "ch",
+        "vowel": "oo",
+        "coda": "z"
+      },
+      "B": {
+        "word": "chahz",
+        "onset": "ch",
+        "vowel": "ah",
+        "coda": "z"
+      },
+      "C": {
+        "word": "shahz",
+        "onset": "sh",
+        "vowel": "ah",
+        "coda": "z"
+      },
+      "D": {
+        "word": "shooz",
+        "onset": "sh",
+        "vowel": "oo",
+        "coda": "z"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_025.wav",
+    "png": "pngs/R2/R2_025.png",
+    "dur_s": 0.537,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) chooz\nB) chahz\nC) shahz\nD) shooz\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) chooz\nB) chahz\nC) shahz\nD) shooz\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_026",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "D",
+    "ground_truth_word": "pahb",
+    "options": {
+      "A": "peeb",
+      "B": "kahb",
+      "C": "keeb",
+      "D": "pahb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "peeb",
+        "onset": "p",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "B": {
+        "word": "kahb",
+        "onset": "k",
+        "vowel": "ah",
+        "coda": "b"
+      },
+      "C": {
+        "word": "keeb",
+        "onset": "k",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "D": {
+        "word": "pahb",
+        "onset": "p",
+        "vowel": "ah",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_026.wav",
+    "png": "pngs/R2/R2_026.png",
+    "dur_s": 0.382,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) peeb\nB) kahb\nC) keeb\nD) pahb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) peeb\nB) kahb\nC) keeb\nD) pahb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_027",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "A",
+    "ground_truth_word": "poosh",
+    "options": {
+      "A": "poosh",
+      "B": "boosh",
+      "C": "beesh",
+      "D": "peesh"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "poosh",
+        "onset": "p",
+        "vowel": "oo",
+        "coda": "sh"
+      },
+      "B": {
+        "word": "boosh",
+        "onset": "b",
+        "vowel": "oo",
+        "coda": "sh"
+      },
+      "C": {
+        "word": "beesh",
+        "onset": "b",
+        "vowel": "ee",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "peesh",
+        "onset": "p",
+        "vowel": "ee",
+        "coda": "sh"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_027.wav",
+    "png": "pngs/R2/R2_027.png",
+    "dur_s": 0.455,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) poosh\nB) boosh\nC) beesh\nD) peesh\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) poosh\nB) boosh\nC) beesh\nD) peesh\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_028",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "A",
+    "ground_truth_word": "zahv",
+    "options": {
+      "A": "zahv",
+      "B": "veev",
+      "C": "zeev",
+      "D": "vahv"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zahv",
+        "onset": "z",
+        "vowel": "ah",
+        "coda": "v"
+      },
+      "B": {
+        "word": "veev",
+        "onset": "v",
+        "vowel": "ee",
+        "coda": "v"
+      },
+      "C": {
+        "word": "zeev",
+        "onset": "z",
+        "vowel": "ee",
+        "coda": "v"
+      },
+      "D": {
+        "word": "vahv",
+        "onset": "v",
+        "vowel": "ah",
+        "coda": "v"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_028.wav",
+    "png": "pngs/R2/R2_028.png",
+    "dur_s": 0.518,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zahv\nB) veev\nC) zeev\nD) vahv\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zahv\nB) veev\nC) zeev\nD) vahv\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_029",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "B",
+    "ground_truth_word": "gahm",
+    "options": {
+      "A": "goom",
+      "B": "gahm",
+      "C": "koom",
+      "D": "kahm"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "goom",
+        "onset": "g",
+        "vowel": "oo",
+        "coda": "m"
+      },
+      "B": {
+        "word": "gahm",
+        "onset": "g",
+        "vowel": "ah",
+        "coda": "m"
+      },
+      "C": {
+        "word": "koom",
+        "onset": "k",
+        "vowel": "oo",
+        "coda": "m"
+      },
+      "D": {
+        "word": "kahm",
+        "onset": "k",
+        "vowel": "ah",
+        "coda": "m"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_029.wav",
+    "png": "pngs/R2/R2_029.png",
+    "dur_s": 0.429,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) goom\nB) gahm\nC) koom\nD) kahm\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) goom\nB) gahm\nC) koom\nD) kahm\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_030",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "thawb",
+    "options": {
+      "A": "foob",
+      "B": "fawb",
+      "C": "thawb",
+      "D": "thoob"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "foob",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "b"
+      },
+      "B": {
+        "word": "fawb",
+        "onset": "f",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "C": {
+        "word": "thawb",
+        "onset": "th",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "D": {
+        "word": "thoob",
+        "onset": "th",
+        "vowel": "oo",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_030.wav",
+    "png": "pngs/R2/R2_030.png",
+    "dur_s": 0.502,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) foob\nB) fawb\nC) thawb\nD) thoob\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) foob\nB) fawb\nC) thawb\nD) thoob\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_031",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "B",
+    "ground_truth_word": "keeg",
+    "options": {
+      "A": "tawg",
+      "B": "keeg",
+      "C": "teeg",
+      "D": "kawg"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "tawg",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "B": {
+        "word": "keeg",
+        "onset": "k",
+        "vowel": "ee",
+        "coda": "g"
+      },
+      "C": {
+        "word": "teeg",
+        "onset": "t",
+        "vowel": "ee",
+        "coda": "g"
+      },
+      "D": {
+        "word": "kawg",
+        "onset": "k",
+        "vowel": "aw",
+        "coda": "g"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_031.wav",
+    "png": "pngs/R2/R2_031.png",
+    "dur_s": 0.442,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) tawg\nB) keeg\nC) teeg\nD) kawg\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) tawg\nB) keeg\nC) teeg\nD) kawg\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_032",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "C",
+    "ground_truth_word": "foov",
+    "options": {
+      "A": "fahv",
+      "B": "poov",
+      "C": "foov",
+      "D": "pahv"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "fahv",
+        "onset": "f",
+        "vowel": "ah",
+        "coda": "v"
+      },
+      "B": {
+        "word": "poov",
+        "onset": "p",
+        "vowel": "oo",
+        "coda": "v"
+      },
+      "C": {
+        "word": "foov",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "v"
+      },
+      "D": {
+        "word": "pahv",
+        "onset": "p",
+        "vowel": "ah",
+        "coda": "v"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_032.wav",
+    "png": "pngs/R2/R2_032.png",
+    "dur_s": 0.491,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) fahv\nB) poov\nC) foov\nD) pahv\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) fahv\nB) poov\nC) foov\nD) pahv\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_033",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "B",
+    "ground_truth_word": "fawm",
+    "options": {
+      "A": "fem",
+      "B": "fawm",
+      "C": "sawm",
+      "D": "sem"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "fem",
+        "onset": "f",
+        "vowel": "e",
+        "coda": "m"
+      },
+      "B": {
+        "word": "fawm",
+        "onset": "f",
+        "vowel": "aw",
+        "coda": "m"
+      },
+      "C": {
+        "word": "sawm",
+        "onset": "s",
+        "vowel": "aw",
+        "coda": "m"
+      },
+      "D": {
+        "word": "sem",
+        "onset": "s",
+        "vowel": "e",
+        "coda": "m"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_033.wav",
+    "png": "pngs/R2/R2_033.png",
+    "dur_s": 0.521,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) fem\nB) fawm\nC) sawm\nD) sem\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) fem\nB) fawm\nC) sawm\nD) sem\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_034",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "A",
+    "ground_truth_word": "seb",
+    "options": {
+      "A": "seb",
+      "B": "sawb",
+      "C": "feb",
+      "D": "fawb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "seb",
+        "onset": "s",
+        "vowel": "e",
+        "coda": "b"
+      },
+      "B": {
+        "word": "sawb",
+        "onset": "s",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "C": {
+        "word": "feb",
+        "onset": "f",
+        "vowel": "e",
+        "coda": "b"
+      },
+      "D": {
+        "word": "fawb",
+        "onset": "f",
+        "vowel": "aw",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_034.wav",
+    "png": "pngs/R2/R2_034.png",
+    "dur_s": 0.463,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) seb\nB) sawb\nC) feb\nD) fawb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) seb\nB) sawb\nC) feb\nD) fawb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_035",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "A",
+    "ground_truth_word": "sheez",
+    "options": {
+      "A": "sheez",
+      "B": "cheez",
+      "C": "chooz",
+      "D": "shooz"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "sheez",
+        "onset": "sh",
+        "vowel": "ee",
+        "coda": "z"
+      },
+      "B": {
+        "word": "cheez",
+        "onset": "ch",
+        "vowel": "ee",
+        "coda": "z"
+      },
+      "C": {
+        "word": "chooz",
+        "onset": "ch",
+        "vowel": "oo",
+        "coda": "z"
+      },
+      "D": {
+        "word": "shooz",
+        "onset": "sh",
+        "vowel": "oo",
+        "coda": "z"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_035.wav",
+    "png": "pngs/R2/R2_035.png",
+    "dur_s": 0.527,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) sheez\nB) cheez\nC) chooz\nD) shooz\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) sheez\nB) cheez\nC) chooz\nD) shooz\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_036",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "D",
+    "ground_truth_word": "gooz",
+    "options": {
+      "A": "kawz",
+      "B": "gawz",
+      "C": "kooz",
+      "D": "gooz"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "kawz",
+        "onset": "k",
+        "vowel": "aw",
+        "coda": "z"
+      },
+      "B": {
+        "word": "gawz",
+        "onset": "g",
+        "vowel": "aw",
+        "coda": "z"
+      },
+      "C": {
+        "word": "kooz",
+        "onset": "k",
+        "vowel": "oo",
+        "coda": "z"
+      },
+      "D": {
+        "word": "gooz",
+        "onset": "g",
+        "vowel": "oo",
+        "coda": "z"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_036.wav",
+    "png": "pngs/R2/R2_036.png",
+    "dur_s": 0.489,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) kawz\nB) gawz\nC) kooz\nD) gooz\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) kawz\nB) gawz\nC) kooz\nD) gooz\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_037",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "C",
+    "ground_truth_word": "seez",
+    "options": {
+      "A": "sawz",
+      "B": "sheez",
+      "C": "seez",
+      "D": "shawz"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "sawz",
+        "onset": "s",
+        "vowel": "aw",
+        "coda": "z"
+      },
+      "B": {
+        "word": "sheez",
+        "onset": "sh",
+        "vowel": "ee",
+        "coda": "z"
+      },
+      "C": {
+        "word": "seez",
+        "onset": "s",
+        "vowel": "ee",
+        "coda": "z"
+      },
+      "D": {
+        "word": "shawz",
+        "onset": "sh",
+        "vowel": "aw",
+        "coda": "z"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_037.wav",
+    "png": "pngs/R2/R2_037.png",
+    "dur_s": 0.569,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) sawz\nB) sheez\nC) seez\nD) shawz\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) sawz\nB) sheez\nC) seez\nD) shawz\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_038",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "A",
+    "ground_truth_word": "vib",
+    "options": {
+      "A": "vib",
+      "B": "zib",
+      "C": "vob",
+      "D": "zob"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "vib",
+        "onset": "v",
+        "vowel": "i",
+        "coda": "b"
+      },
+      "B": {
+        "word": "zib",
+        "onset": "z",
+        "vowel": "i",
+        "coda": "b"
+      },
+      "C": {
+        "word": "vob",
+        "onset": "v",
+        "vowel": "o",
+        "coda": "b"
+      },
+      "D": {
+        "word": "zob",
+        "onset": "z",
+        "vowel": "o",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_038.wav",
+    "png": "pngs/R2/R2_038.png",
+    "dur_s": 0.385,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) vib\nB) zib\nC) vob\nD) zob\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) vib\nB) zib\nC) vob\nD) zob\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_039",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "A",
+    "ground_truth_word": "tem",
+    "options": {
+      "A": "tem",
+      "B": "tahm",
+      "C": "pem",
+      "D": "pahm"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "tem",
+        "onset": "t",
+        "vowel": "e",
+        "coda": "m"
+      },
+      "B": {
+        "word": "tahm",
+        "onset": "t",
+        "vowel": "ah",
+        "coda": "m"
+      },
+      "C": {
+        "word": "pem",
+        "onset": "p",
+        "vowel": "e",
+        "coda": "m"
+      },
+      "D": {
+        "word": "pahm",
+        "onset": "p",
+        "vowel": "ah",
+        "coda": "m"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_039.wav",
+    "png": "pngs/R2/R2_039.png",
+    "dur_s": 0.453,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) tem\nB) tahm\nC) pem\nD) pahm\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) tem\nB) tahm\nC) pem\nD) pahm\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_040",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "B",
+    "ground_truth_word": "chif",
+    "options": {
+      "A": "tif",
+      "B": "chif",
+      "C": "toof",
+      "D": "choof"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "tif",
+        "onset": "t",
+        "vowel": "i",
+        "coda": "f"
+      },
+      "B": {
+        "word": "chif",
+        "onset": "ch",
+        "vowel": "i",
+        "coda": "f"
+      },
+      "C": {
+        "word": "toof",
+        "onset": "t",
+        "vowel": "oo",
+        "coda": "f"
+      },
+      "D": {
+        "word": "choof",
+        "onset": "ch",
+        "vowel": "oo",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_040.wav",
+    "png": "pngs/R2/R2_040.png",
+    "dur_s": 0.484,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) tif\nB) chif\nC) toof\nD) choof\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) tif\nB) chif\nC) toof\nD) choof\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_041",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "D",
+    "ground_truth_word": "dep",
+    "options": {
+      "A": "bep",
+      "B": "bahp",
+      "C": "dahp",
+      "D": "dep"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "bep",
+        "onset": "b",
+        "vowel": "e",
+        "coda": "p"
+      },
+      "B": {
+        "word": "bahp",
+        "onset": "b",
+        "vowel": "ah",
+        "coda": "p"
+      },
+      "C": {
+        "word": "dahp",
+        "onset": "d",
+        "vowel": "ah",
+        "coda": "p"
+      },
+      "D": {
+        "word": "dep",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "p"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_041.wav",
+    "png": "pngs/R2/R2_041.png",
+    "dur_s": 0.333,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) bep\nB) bahp\nC) dahp\nD) dep\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) bep\nB) bahp\nC) dahp\nD) dep\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_042",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "shaf",
+    "options": {
+      "A": "saf",
+      "B": "sof",
+      "C": "shaf",
+      "D": "shof"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "saf",
+        "onset": "s",
+        "vowel": "a",
+        "coda": "f"
+      },
+      "B": {
+        "word": "sof",
+        "onset": "s",
+        "vowel": "o",
+        "coda": "f"
+      },
+      "C": {
+        "word": "shaf",
+        "onset": "sh",
+        "vowel": "a",
+        "coda": "f"
+      },
+      "D": {
+        "word": "shof",
+        "onset": "sh",
+        "vowel": "o",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_042.wav",
+    "png": "pngs/R2/R2_042.png",
+    "dur_s": 0.649,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) saf\nB) sof\nC) shaf\nD) shof\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) saf\nB) sof\nC) shaf\nD) shof\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_043",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "D",
+    "ground_truth_word": "kahm",
+    "options": {
+      "A": "peem",
+      "B": "pahm",
+      "C": "keem",
+      "D": "kahm"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "peem",
+        "onset": "p",
+        "vowel": "ee",
+        "coda": "m"
+      },
+      "B": {
+        "word": "pahm",
+        "onset": "p",
+        "vowel": "ah",
+        "coda": "m"
+      },
+      "C": {
+        "word": "keem",
+        "onset": "k",
+        "vowel": "ee",
+        "coda": "m"
+      },
+      "D": {
+        "word": "kahm",
+        "onset": "k",
+        "vowel": "ah",
+        "coda": "m"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_043.wav",
+    "png": "pngs/R2/R2_043.png",
+    "dur_s": 0.489,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) peem\nB) pahm\nC) keem\nD) kahm\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) peem\nB) pahm\nC) keem\nD) kahm\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_044",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "C",
+    "ground_truth_word": "teeb",
+    "options": {
+      "A": "keeb",
+      "B": "kawb",
+      "C": "teeb",
+      "D": "tawb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "keeb",
+        "onset": "k",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "B": {
+        "word": "kawb",
+        "onset": "k",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "C": {
+        "word": "teeb",
+        "onset": "t",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "D": {
+        "word": "tawb",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_044.wav",
+    "png": "pngs/R2/R2_044.png",
+    "dur_s": 0.458,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) keeb\nB) kawb\nC) teeb\nD) tawb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) keeb\nB) kawb\nC) teeb\nD) tawb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_045",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "D",
+    "ground_truth_word": "bawz",
+    "options": {
+      "A": "vawz",
+      "B": "beez",
+      "C": "veez",
+      "D": "bawz"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "vawz",
+        "onset": "v",
+        "vowel": "aw",
+        "coda": "z"
+      },
+      "B": {
+        "word": "beez",
+        "onset": "b",
+        "vowel": "ee",
+        "coda": "z"
+      },
+      "C": {
+        "word": "veez",
+        "onset": "v",
+        "vowel": "ee",
+        "coda": "z"
+      },
+      "D": {
+        "word": "bawz",
+        "onset": "b",
+        "vowel": "aw",
+        "coda": "z"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_045.wav",
+    "png": "pngs/R2/R2_045.png",
+    "dur_s": 0.46,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) vawz\nB) beez\nC) veez\nD) bawz\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) vawz\nB) beez\nC) veez\nD) bawz\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_046",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "dek",
+    "options": {
+      "A": "gahk",
+      "B": "dahk",
+      "C": "dek",
+      "D": "gek"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "gahk",
+        "onset": "g",
+        "vowel": "ah",
+        "coda": "k"
+      },
+      "B": {
+        "word": "dahk",
+        "onset": "d",
+        "vowel": "ah",
+        "coda": "k"
+      },
+      "C": {
+        "word": "dek",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "k"
+      },
+      "D": {
+        "word": "gek",
+        "onset": "g",
+        "vowel": "e",
+        "coda": "k"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_046.wav",
+    "png": "pngs/R2/R2_046.png",
+    "dur_s": 0.512,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) gahk\nB) dahk\nC) dek\nD) gek\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) gahk\nB) dahk\nC) dek\nD) gek\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_047",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "B",
+    "ground_truth_word": "bawm",
+    "options": {
+      "A": "pem",
+      "B": "bawm",
+      "C": "pawm",
+      "D": "bem"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "pem",
+        "onset": "p",
+        "vowel": "e",
+        "coda": "m"
+      },
+      "B": {
+        "word": "bawm",
+        "onset": "b",
+        "vowel": "aw",
+        "coda": "m"
+      },
+      "C": {
+        "word": "pawm",
+        "onset": "p",
+        "vowel": "aw",
+        "coda": "m"
+      },
+      "D": {
+        "word": "bem",
+        "onset": "b",
+        "vowel": "e",
+        "coda": "m"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_047.wav",
+    "png": "pngs/R2/R2_047.png",
+    "dur_s": 0.41,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) pem\nB) bawm\nC) pawm\nD) bem\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) pem\nB) bawm\nC) pawm\nD) bem\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_048",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "D",
+    "ground_truth_word": "faf",
+    "options": {
+      "A": "feef",
+      "B": "paf",
+      "C": "peef",
+      "D": "faf"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "feef",
+        "onset": "f",
+        "vowel": "ee",
+        "coda": "f"
+      },
+      "B": {
+        "word": "paf",
+        "onset": "p",
+        "vowel": "a",
+        "coda": "f"
+      },
+      "C": {
+        "word": "peef",
+        "onset": "p",
+        "vowel": "ee",
+        "coda": "f"
+      },
+      "D": {
+        "word": "faf",
+        "onset": "f",
+        "vowel": "a",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_048.wav",
+    "png": "pngs/R2/R2_048.png",
+    "dur_s": 0.642,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) feef\nB) paf\nC) peef\nD) faf\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) feef\nB) paf\nC) peef\nD) faf\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_049",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "D",
+    "ground_truth_word": "tem",
+    "options": {
+      "A": "tawm",
+      "B": "dem",
+      "C": "dawm",
+      "D": "tem"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "tawm",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "m"
+      },
+      "B": {
+        "word": "dem",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "m"
+      },
+      "C": {
+        "word": "dawm",
+        "onset": "d",
+        "vowel": "aw",
+        "coda": "m"
+      },
+      "D": {
+        "word": "tem",
+        "onset": "t",
+        "vowel": "e",
+        "coda": "m"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_049.wav",
+    "png": "pngs/R2/R2_049.png",
+    "dur_s": 0.658,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) tawm\nB) dem\nC) dawm\nD) tem\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) tawm\nB) dem\nC) dawm\nD) tem\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_050",
+    "task": "R2",
+    "subtask": "vowel_x_onset",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "B",
+    "ground_truth_word": "tek",
+    "options": {
+      "A": "tahk",
+      "B": "tek",
+      "C": "pahk",
+      "D": "pek"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "tahk",
+        "onset": "t",
+        "vowel": "ah",
+        "coda": "k"
+      },
+      "B": {
+        "word": "tek",
+        "onset": "t",
+        "vowel": "e",
+        "coda": "k"
+      },
+      "C": {
+        "word": "pahk",
+        "onset": "p",
+        "vowel": "ah",
+        "coda": "k"
+      },
+      "D": {
+        "word": "pek",
+        "onset": "p",
+        "vowel": "e",
+        "coda": "k"
+      }
+    },
+    "has_vowel_contrast": true,
+    "has_onset_contrast": true,
+    "has_coda_contrast": false,
+    "wav": "wavs/R2/R2_050.wav",
+    "png": "pngs/R2/R2_050.png",
+    "dur_s": 0.516,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) tahk\nB) tek\nC) pahk\nD) pek\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) tahk\nB) tek\nC) pahk\nD) pek\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_051",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "A",
+    "ground_truth_word": "toys",
+    "options": {
+      "A": "toys",
+      "B": "toysh",
+      "C": "poysh",
+      "D": "poys"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "toys",
+        "onset": "t",
+        "vowel": "oy",
+        "coda": "s"
+      },
+      "B": {
+        "word": "toysh",
+        "onset": "t",
+        "vowel": "oy",
+        "coda": "sh"
+      },
+      "C": {
+        "word": "poysh",
+        "onset": "p",
+        "vowel": "oy",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "poys",
+        "onset": "p",
+        "vowel": "oy",
+        "coda": "s"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_051.wav",
+    "png": "pngs/R2/R2_051.png",
+    "dur_s": 0.5,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) toys\nB) toysh\nC) poysh\nD) poys\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) toys\nB) toysh\nC) poysh\nD) poys\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_052",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "B",
+    "ground_truth_word": "moyv",
+    "options": {
+      "A": "moyz",
+      "B": "moyv",
+      "C": "noyv",
+      "D": "noyz"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "moyz",
+        "onset": "m",
+        "vowel": "oy",
+        "coda": "z"
+      },
+      "B": {
+        "word": "moyv",
+        "onset": "m",
+        "vowel": "oy",
+        "coda": "v"
+      },
+      "C": {
+        "word": "noyv",
+        "onset": "n",
+        "vowel": "oy",
+        "coda": "v"
+      },
+      "D": {
+        "word": "noyz",
+        "onset": "n",
+        "vowel": "oy",
+        "coda": "z"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_052.wav",
+    "png": "pngs/R2/R2_052.png",
+    "dur_s": 0.512,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) moyz\nB) moyv\nC) noyv\nD) noyz\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) moyz\nB) moyv\nC) noyv\nD) noyz\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_053",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "C",
+    "ground_truth_word": "mees",
+    "options": {
+      "A": "nees",
+      "B": "neef",
+      "C": "mees",
+      "D": "meef"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "nees",
+        "onset": "n",
+        "vowel": "ee",
+        "coda": "s"
+      },
+      "B": {
+        "word": "neef",
+        "onset": "n",
+        "vowel": "ee",
+        "coda": "f"
+      },
+      "C": {
+        "word": "mees",
+        "onset": "m",
+        "vowel": "ee",
+        "coda": "s"
+      },
+      "D": {
+        "word": "meef",
+        "onset": "m",
+        "vowel": "ee",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_053.wav",
+    "png": "pngs/R2/R2_053.png",
+    "dur_s": 0.502,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) nees\nB) neef\nC) mees\nD) meef\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) nees\nB) neef\nC) mees\nD) meef\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_054",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "D",
+    "ground_truth_word": "sawd",
+    "options": {
+      "A": "sawg",
+      "B": "zawg",
+      "C": "zawd",
+      "D": "sawd"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "sawg",
+        "onset": "s",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "B": {
+        "word": "zawg",
+        "onset": "z",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "C": {
+        "word": "zawd",
+        "onset": "z",
+        "vowel": "aw",
+        "coda": "d"
+      },
+      "D": {
+        "word": "sawd",
+        "onset": "s",
+        "vowel": "aw",
+        "coda": "d"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_054.wav",
+    "png": "pngs/R2/R2_054.png",
+    "dur_s": 0.542,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) sawg\nB) zawg\nC) zawd\nD) sawd\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) sawg\nB) zawg\nC) zawd\nD) sawd\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_055",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "B",
+    "ground_truth_word": "fawp",
+    "options": {
+      "A": "fawb",
+      "B": "fawp",
+      "C": "pawb",
+      "D": "pawp"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "fawb",
+        "onset": "f",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "B": {
+        "word": "fawp",
+        "onset": "f",
+        "vowel": "aw",
+        "coda": "p"
+      },
+      "C": {
+        "word": "pawb",
+        "onset": "p",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "D": {
+        "word": "pawp",
+        "onset": "p",
+        "vowel": "aw",
+        "coda": "p"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_055.wav",
+    "png": "pngs/R2/R2_055.png",
+    "dur_s": 0.551,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) fawb\nB) fawp\nC) pawb\nD) pawp\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) fawb\nB) fawp\nC) pawb\nD) pawp\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_056",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "A",
+    "ground_truth_word": "shoysh",
+    "options": {
+      "A": "shoysh",
+      "B": "shoych",
+      "C": "soysh",
+      "D": "soych"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "shoysh",
+        "onset": "sh",
+        "vowel": "oy",
+        "coda": "sh"
+      },
+      "B": {
+        "word": "shoych",
+        "onset": "sh",
+        "vowel": "oy",
+        "coda": "ch"
+      },
+      "C": {
+        "word": "soysh",
+        "onset": "s",
+        "vowel": "oy",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "soych",
+        "onset": "s",
+        "vowel": "oy",
+        "coda": "ch"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_056.wav",
+    "png": "pngs/R2/R2_056.png",
+    "dur_s": 0.692,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) shoysh\nB) shoych\nC) soysh\nD) soych\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) shoysh\nB) shoych\nC) soysh\nD) soych\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_057",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "D",
+    "ground_truth_word": "pas",
+    "options": {
+      "A": "paf",
+      "B": "tas",
+      "C": "taf",
+      "D": "pas"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "paf",
+        "onset": "p",
+        "vowel": "a",
+        "coda": "f"
+      },
+      "B": {
+        "word": "tas",
+        "onset": "t",
+        "vowel": "a",
+        "coda": "s"
+      },
+      "C": {
+        "word": "taf",
+        "onset": "t",
+        "vowel": "a",
+        "coda": "f"
+      },
+      "D": {
+        "word": "pas",
+        "onset": "p",
+        "vowel": "a",
+        "coda": "s"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_057.wav",
+    "png": "pngs/R2/R2_057.png",
+    "dur_s": 0.448,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) paf\nB) tas\nC) taf\nD) pas\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) paf\nB) tas\nC) taf\nD) pas\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_058",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "D",
+    "ground_truth_word": "tok",
+    "options": {
+      "A": "tof",
+      "B": "dof",
+      "C": "dok",
+      "D": "tok"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "tof",
+        "onset": "t",
+        "vowel": "o",
+        "coda": "f"
+      },
+      "B": {
+        "word": "dof",
+        "onset": "d",
+        "vowel": "o",
+        "coda": "f"
+      },
+      "C": {
+        "word": "dok",
+        "onset": "d",
+        "vowel": "o",
+        "coda": "k"
+      },
+      "D": {
+        "word": "tok",
+        "onset": "t",
+        "vowel": "o",
+        "coda": "k"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_058.wav",
+    "png": "pngs/R2/R2_058.png",
+    "dur_s": 0.527,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) tof\nB) dof\nC) dok\nD) tok\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) tof\nB) dof\nC) dok\nD) tok\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_059",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "A",
+    "ground_truth_word": "tawg",
+    "options": {
+      "A": "tawg",
+      "B": "pawd",
+      "C": "pawg",
+      "D": "tawd"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "tawg",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "B": {
+        "word": "pawd",
+        "onset": "p",
+        "vowel": "aw",
+        "coda": "d"
+      },
+      "C": {
+        "word": "pawg",
+        "onset": "p",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "D": {
+        "word": "tawd",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "d"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_059.wav",
+    "png": "pngs/R2/R2_059.png",
+    "dur_s": 0.465,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) tawg\nB) pawd\nC) pawg\nD) tawd\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) tawg\nB) pawd\nC) pawg\nD) tawd\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_060",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "D",
+    "ground_truth_word": "choyf",
+    "options": {
+      "A": "shoyf",
+      "B": "shoys",
+      "C": "choys",
+      "D": "choyf"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "shoyf",
+        "onset": "sh",
+        "vowel": "oy",
+        "coda": "f"
+      },
+      "B": {
+        "word": "shoys",
+        "onset": "sh",
+        "vowel": "oy",
+        "coda": "s"
+      },
+      "C": {
+        "word": "choys",
+        "onset": "ch",
+        "vowel": "oy",
+        "coda": "s"
+      },
+      "D": {
+        "word": "choyf",
+        "onset": "ch",
+        "vowel": "oy",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_060.wav",
+    "png": "pngs/R2/R2_060.png",
+    "dur_s": 0.6,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) shoyf\nB) shoys\nC) choys\nD) choyf\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) shoyf\nB) shoys\nC) choys\nD) choyf\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_061",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "C",
+    "ground_truth_word": "feesh",
+    "options": {
+      "A": "veech",
+      "B": "veesh",
+      "C": "feesh",
+      "D": "feech"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "veech",
+        "onset": "v",
+        "vowel": "ee",
+        "coda": "ch"
+      },
+      "B": {
+        "word": "veesh",
+        "onset": "v",
+        "vowel": "ee",
+        "coda": "sh"
+      },
+      "C": {
+        "word": "feesh",
+        "onset": "f",
+        "vowel": "ee",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "feech",
+        "onset": "f",
+        "vowel": "ee",
+        "coda": "ch"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_061.wav",
+    "png": "pngs/R2/R2_061.png",
+    "dur_s": 0.584,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) veech\nB) veesh\nC) feesh\nD) feech\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) veech\nB) veesh\nC) feesh\nD) feech\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_062",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "D",
+    "ground_truth_word": "vawp",
+    "options": {
+      "A": "bawk",
+      "B": "bawp",
+      "C": "vawk",
+      "D": "vawp"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "bawk",
+        "onset": "b",
+        "vowel": "aw",
+        "coda": "k"
+      },
+      "B": {
+        "word": "bawp",
+        "onset": "b",
+        "vowel": "aw",
+        "coda": "p"
+      },
+      "C": {
+        "word": "vawk",
+        "onset": "v",
+        "vowel": "aw",
+        "coda": "k"
+      },
+      "D": {
+        "word": "vawp",
+        "onset": "v",
+        "vowel": "aw",
+        "coda": "p"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_062.wav",
+    "png": "pngs/R2/R2_062.png",
+    "dur_s": 0.475,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) bawk\nB) bawp\nC) vawk\nD) vawp\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) bawk\nB) bawp\nC) vawk\nD) vawp\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_063",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "A",
+    "ground_truth_word": "besh",
+    "options": {
+      "A": "besh",
+      "B": "desh",
+      "C": "bech",
+      "D": "dech"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "besh",
+        "onset": "b",
+        "vowel": "e",
+        "coda": "sh"
+      },
+      "B": {
+        "word": "desh",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "sh"
+      },
+      "C": {
+        "word": "bech",
+        "onset": "b",
+        "vowel": "e",
+        "coda": "ch"
+      },
+      "D": {
+        "word": "dech",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "ch"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_063.wav",
+    "png": "pngs/R2/R2_063.png",
+    "dur_s": 0.423,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) besh\nB) desh\nC) bech\nD) dech\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) besh\nB) desh\nC) bech\nD) dech\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_064",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "A",
+    "ground_truth_word": "poys",
+    "options": {
+      "A": "poys",
+      "B": "boysh",
+      "C": "poysh",
+      "D": "boys"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "poys",
+        "onset": "p",
+        "vowel": "oy",
+        "coda": "s"
+      },
+      "B": {
+        "word": "boysh",
+        "onset": "b",
+        "vowel": "oy",
+        "coda": "sh"
+      },
+      "C": {
+        "word": "poysh",
+        "onset": "p",
+        "vowel": "oy",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "boys",
+        "onset": "b",
+        "vowel": "oy",
+        "coda": "s"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_064.wav",
+    "png": "pngs/R2/R2_064.png",
+    "dur_s": 0.552,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) poys\nB) boysh\nC) poysh\nD) boys\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) poys\nB) boysh\nC) poysh\nD) boys\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_065",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "C",
+    "ground_truth_word": "toyf",
+    "options": {
+      "A": "doyp",
+      "B": "doyf",
+      "C": "toyf",
+      "D": "toyp"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "doyp",
+        "onset": "d",
+        "vowel": "oy",
+        "coda": "p"
+      },
+      "B": {
+        "word": "doyf",
+        "onset": "d",
+        "vowel": "oy",
+        "coda": "f"
+      },
+      "C": {
+        "word": "toyf",
+        "onset": "t",
+        "vowel": "oy",
+        "coda": "f"
+      },
+      "D": {
+        "word": "toyp",
+        "onset": "t",
+        "vowel": "oy",
+        "coda": "p"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_065.wav",
+    "png": "pngs/R2/R2_065.png",
+    "dur_s": 0.477,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) doyp\nB) doyf\nC) toyf\nD) toyp\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) doyp\nB) doyf\nC) toyf\nD) toyp\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_066",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "fas",
+    "options": {
+      "A": "faf",
+      "B": "pas",
+      "C": "fas",
+      "D": "paf"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "faf",
+        "onset": "f",
+        "vowel": "a",
+        "coda": "f"
+      },
+      "B": {
+        "word": "pas",
+        "onset": "p",
+        "vowel": "a",
+        "coda": "s"
+      },
+      "C": {
+        "word": "fas",
+        "onset": "f",
+        "vowel": "a",
+        "coda": "s"
+      },
+      "D": {
+        "word": "paf",
+        "onset": "p",
+        "vowel": "a",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_066.wav",
+    "png": "pngs/R2/R2_066.png",
+    "dur_s": 0.693,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) faf\nB) pas\nC) fas\nD) paf\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) faf\nB) pas\nC) fas\nD) paf\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_067",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "C",
+    "ground_truth_word": "vooch",
+    "options": {
+      "A": "zooch",
+      "B": "zoosh",
+      "C": "vooch",
+      "D": "voosh"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zooch",
+        "onset": "z",
+        "vowel": "oo",
+        "coda": "ch"
+      },
+      "B": {
+        "word": "zoosh",
+        "onset": "z",
+        "vowel": "oo",
+        "coda": "sh"
+      },
+      "C": {
+        "word": "vooch",
+        "onset": "v",
+        "vowel": "oo",
+        "coda": "ch"
+      },
+      "D": {
+        "word": "voosh",
+        "onset": "v",
+        "vowel": "oo",
+        "coda": "sh"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_067.wav",
+    "png": "pngs/R2/R2_067.png",
+    "dur_s": 0.536,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zooch\nB) zoosh\nC) vooch\nD) voosh\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zooch\nB) zoosh\nC) vooch\nD) voosh\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_068",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "B",
+    "ground_truth_word": "voos",
+    "options": {
+      "A": "voosh",
+      "B": "voos",
+      "C": "zoosh",
+      "D": "zoos"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "voosh",
+        "onset": "v",
+        "vowel": "oo",
+        "coda": "sh"
+      },
+      "B": {
+        "word": "voos",
+        "onset": "v",
+        "vowel": "oo",
+        "coda": "s"
+      },
+      "C": {
+        "word": "zoosh",
+        "onset": "z",
+        "vowel": "oo",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "zoos",
+        "onset": "z",
+        "vowel": "oo",
+        "coda": "s"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_068.wav",
+    "png": "pngs/R2/R2_068.png",
+    "dur_s": 0.57,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) voosh\nB) voos\nC) zoosh\nD) zoos\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) voosh\nB) voos\nC) zoosh\nD) zoos\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_069",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "A",
+    "ground_truth_word": "thak",
+    "options": {
+      "A": "thak",
+      "B": "fak",
+      "C": "thaf",
+      "D": "faf"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "thak",
+        "onset": "th",
+        "vowel": "a",
+        "coda": "k"
+      },
+      "B": {
+        "word": "fak",
+        "onset": "f",
+        "vowel": "a",
+        "coda": "k"
+      },
+      "C": {
+        "word": "thaf",
+        "onset": "th",
+        "vowel": "a",
+        "coda": "f"
+      },
+      "D": {
+        "word": "faf",
+        "onset": "f",
+        "vowel": "a",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_069.wav",
+    "png": "pngs/R2/R2_069.png",
+    "dur_s": 0.47,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) thak\nB) fak\nC) thaf\nD) faf\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) thak\nB) fak\nC) thaf\nD) faf\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_070",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "D",
+    "ground_truth_word": "voyp",
+    "options": {
+      "A": "zoyt",
+      "B": "zoyp",
+      "C": "voyt",
+      "D": "voyp"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zoyt",
+        "onset": "z",
+        "vowel": "oy",
+        "coda": "t"
+      },
+      "B": {
+        "word": "zoyp",
+        "onset": "z",
+        "vowel": "oy",
+        "coda": "p"
+      },
+      "C": {
+        "word": "voyt",
+        "onset": "v",
+        "vowel": "oy",
+        "coda": "t"
+      },
+      "D": {
+        "word": "voyp",
+        "onset": "v",
+        "vowel": "oy",
+        "coda": "p"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_070.wav",
+    "png": "pngs/R2/R2_070.png",
+    "dur_s": 0.363,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zoyt\nB) zoyp\nC) voyt\nD) voyp\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zoyt\nB) zoyp\nC) voyt\nD) voyp\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_071",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "D",
+    "ground_truth_word": "gawb",
+    "options": {
+      "A": "kawp",
+      "B": "gawp",
+      "C": "kawb",
+      "D": "gawb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "kawp",
+        "onset": "k",
+        "vowel": "aw",
+        "coda": "p"
+      },
+      "B": {
+        "word": "gawp",
+        "onset": "g",
+        "vowel": "aw",
+        "coda": "p"
+      },
+      "C": {
+        "word": "kawb",
+        "onset": "k",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "D": {
+        "word": "gawb",
+        "onset": "g",
+        "vowel": "aw",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_071.wav",
+    "png": "pngs/R2/R2_071.png",
+    "dur_s": 0.437,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) kawp\nB) gawp\nC) kawb\nD) gawb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) kawp\nB) gawp\nC) kawb\nD) gawb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_072",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "A",
+    "ground_truth_word": "sos",
+    "options": {
+      "A": "sos",
+      "B": "sof",
+      "C": "shos",
+      "D": "shof"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "sos",
+        "onset": "s",
+        "vowel": "o",
+        "coda": "s"
+      },
+      "B": {
+        "word": "sof",
+        "onset": "s",
+        "vowel": "o",
+        "coda": "f"
+      },
+      "C": {
+        "word": "shos",
+        "onset": "sh",
+        "vowel": "o",
+        "coda": "s"
+      },
+      "D": {
+        "word": "shof",
+        "onset": "sh",
+        "vowel": "o",
+        "coda": "f"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_072.wav",
+    "png": "pngs/R2/R2_072.png",
+    "dur_s": 0.904,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) sos\nB) sof\nC) shos\nD) shof\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) sos\nB) sof\nC) shos\nD) shof\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_073",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "B",
+    "ground_truth_word": "choyf",
+    "options": {
+      "A": "toyp",
+      "B": "choyf",
+      "C": "toyf",
+      "D": "choyp"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "toyp",
+        "onset": "t",
+        "vowel": "oy",
+        "coda": "p"
+      },
+      "B": {
+        "word": "choyf",
+        "onset": "ch",
+        "vowel": "oy",
+        "coda": "f"
+      },
+      "C": {
+        "word": "toyf",
+        "onset": "t",
+        "vowel": "oy",
+        "coda": "f"
+      },
+      "D": {
+        "word": "choyp",
+        "onset": "ch",
+        "vowel": "oy",
+        "coda": "p"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_073.wav",
+    "png": "pngs/R2/R2_073.png",
+    "dur_s": 0.487,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) toyp\nB) choyf\nC) toyf\nD) choyp\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) toyp\nB) choyf\nC) toyf\nD) choyp\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_074",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "B",
+    "ground_truth_word": "poyv",
+    "options": {
+      "A": "foyv",
+      "B": "poyv",
+      "C": "foyz",
+      "D": "poyz"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "foyv",
+        "onset": "f",
+        "vowel": "oy",
+        "coda": "v"
+      },
+      "B": {
+        "word": "poyv",
+        "onset": "p",
+        "vowel": "oy",
+        "coda": "v"
+      },
+      "C": {
+        "word": "foyz",
+        "onset": "f",
+        "vowel": "oy",
+        "coda": "z"
+      },
+      "D": {
+        "word": "poyz",
+        "onset": "p",
+        "vowel": "oy",
+        "coda": "z"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_074.wav",
+    "png": "pngs/R2/R2_074.png",
+    "dur_s": 0.393,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) foyv\nB) poyv\nC) foyz\nD) poyz\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) foyv\nB) poyv\nC) foyz\nD) poyz\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_075",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "B",
+    "ground_truth_word": "dek",
+    "options": {
+      "A": "bef",
+      "B": "dek",
+      "C": "def",
+      "D": "bek"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "bef",
+        "onset": "b",
+        "vowel": "e",
+        "coda": "f"
+      },
+      "B": {
+        "word": "dek",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "k"
+      },
+      "C": {
+        "word": "def",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "f"
+      },
+      "D": {
+        "word": "bek",
+        "onset": "b",
+        "vowel": "e",
+        "coda": "k"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_075.wav",
+    "png": "pngs/R2/R2_075.png",
+    "dur_s": 0.383,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) bef\nB) dek\nC) def\nD) bek\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) bef\nB) dek\nC) def\nD) bek\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_076",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "D",
+    "ground_truth_word": "foosh",
+    "options": {
+      "A": "vooch",
+      "B": "fooch",
+      "C": "voosh",
+      "D": "foosh"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "vooch",
+        "onset": "v",
+        "vowel": "oo",
+        "coda": "ch"
+      },
+      "B": {
+        "word": "fooch",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "ch"
+      },
+      "C": {
+        "word": "voosh",
+        "onset": "v",
+        "vowel": "oo",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "foosh",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "sh"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_076.wav",
+    "png": "pngs/R2/R2_076.png",
+    "dur_s": 0.561,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) vooch\nB) fooch\nC) voosh\nD) foosh\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) vooch\nB) fooch\nC) voosh\nD) foosh\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_077",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "B",
+    "ground_truth_word": "fahd",
+    "options": {
+      "A": "vahb",
+      "B": "fahd",
+      "C": "fahb",
+      "D": "vahd"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "vahb",
+        "onset": "v",
+        "vowel": "ah",
+        "coda": "b"
+      },
+      "B": {
+        "word": "fahd",
+        "onset": "f",
+        "vowel": "ah",
+        "coda": "d"
+      },
+      "C": {
+        "word": "fahb",
+        "onset": "f",
+        "vowel": "ah",
+        "coda": "b"
+      },
+      "D": {
+        "word": "vahd",
+        "onset": "v",
+        "vowel": "ah",
+        "coda": "d"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_077.wav",
+    "png": "pngs/R2/R2_077.png",
+    "dur_s": 0.463,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) vahb\nB) fahd\nC) fahb\nD) vahd\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) vahb\nB) fahd\nC) fahb\nD) vahd\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_078",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "B",
+    "ground_truth_word": "choob",
+    "options": {
+      "A": "toog",
+      "B": "choob",
+      "C": "choog",
+      "D": "toob"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "toog",
+        "onset": "t",
+        "vowel": "oo",
+        "coda": "g"
+      },
+      "B": {
+        "word": "choob",
+        "onset": "ch",
+        "vowel": "oo",
+        "coda": "b"
+      },
+      "C": {
+        "word": "choog",
+        "onset": "ch",
+        "vowel": "oo",
+        "coda": "g"
+      },
+      "D": {
+        "word": "toob",
+        "onset": "t",
+        "vowel": "oo",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_078.wav",
+    "png": "pngs/R2/R2_078.png",
+    "dur_s": 0.484,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) toog\nB) choob\nC) choog\nD) toob\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) toog\nB) choob\nC) choog\nD) toob\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_079",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "A",
+    "ground_truth_word": "kood",
+    "options": {
+      "A": "kood",
+      "B": "poog",
+      "C": "koog",
+      "D": "pood"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "kood",
+        "onset": "k",
+        "vowel": "oo",
+        "coda": "d"
+      },
+      "B": {
+        "word": "poog",
+        "onset": "p",
+        "vowel": "oo",
+        "coda": "g"
+      },
+      "C": {
+        "word": "koog",
+        "onset": "k",
+        "vowel": "oo",
+        "coda": "g"
+      },
+      "D": {
+        "word": "pood",
+        "onset": "p",
+        "vowel": "oo",
+        "coda": "d"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_079.wav",
+    "png": "pngs/R2/R2_079.png",
+    "dur_s": 0.454,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) kood\nB) poog\nC) koog\nD) pood\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) kood\nB) poog\nC) koog\nD) pood\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_080",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "C",
+    "ground_truth_word": "tawg",
+    "options": {
+      "A": "tawk",
+      "B": "kawg",
+      "C": "tawg",
+      "D": "kawk"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "tawk",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "k"
+      },
+      "B": {
+        "word": "kawg",
+        "onset": "k",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "C": {
+        "word": "tawg",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "D": {
+        "word": "kawk",
+        "onset": "k",
+        "vowel": "aw",
+        "coda": "k"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_080.wav",
+    "png": "pngs/R2/R2_080.png",
+    "dur_s": 0.488,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) tawk\nB) kawg\nC) tawg\nD) kawk\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) tawk\nB) kawg\nC) tawg\nD) kawk\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_081",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "A",
+    "ground_truth_word": "dahp",
+    "options": {
+      "A": "dahp",
+      "B": "zahk",
+      "C": "dahk",
+      "D": "zahp"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "dahp",
+        "onset": "d",
+        "vowel": "ah",
+        "coda": "p"
+      },
+      "B": {
+        "word": "zahk",
+        "onset": "z",
+        "vowel": "ah",
+        "coda": "k"
+      },
+      "C": {
+        "word": "dahk",
+        "onset": "d",
+        "vowel": "ah",
+        "coda": "k"
+      },
+      "D": {
+        "word": "zahp",
+        "onset": "z",
+        "vowel": "ah",
+        "coda": "p"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_081.wav",
+    "png": "pngs/R2/R2_081.png",
+    "dur_s": 0.364,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) dahp\nB) zahk\nC) dahk\nD) zahp\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) dahp\nB) zahk\nC) dahk\nD) zahp\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_082",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "voop",
+    "options": {
+      "A": "voob",
+      "B": "foob",
+      "C": "voop",
+      "D": "foop"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "voob",
+        "onset": "v",
+        "vowel": "oo",
+        "coda": "b"
+      },
+      "B": {
+        "word": "foob",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "b"
+      },
+      "C": {
+        "word": "voop",
+        "onset": "v",
+        "vowel": "oo",
+        "coda": "p"
+      },
+      "D": {
+        "word": "foop",
+        "onset": "f",
+        "vowel": "oo",
+        "coda": "p"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_082.wav",
+    "png": "pngs/R2/R2_082.png",
+    "dur_s": 0.365,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) voob\nB) foob\nC) voop\nD) foop\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) voob\nB) foob\nC) voop\nD) foop\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_083",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "B",
+    "ground_truth_word": "beeb",
+    "options": {
+      "A": "deeg",
+      "B": "beeb",
+      "C": "deeb",
+      "D": "beeg"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "deeg",
+        "onset": "d",
+        "vowel": "ee",
+        "coda": "g"
+      },
+      "B": {
+        "word": "beeb",
+        "onset": "b",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "C": {
+        "word": "deeb",
+        "onset": "d",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "D": {
+        "word": "beeg",
+        "onset": "b",
+        "vowel": "ee",
+        "coda": "g"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_083.wav",
+    "png": "pngs/R2/R2_083.png",
+    "dur_s": 0.4,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) deeg\nB) beeb\nC) deeb\nD) beeg\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) deeg\nB) beeb\nC) deeb\nD) beeg\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_084",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "C",
+    "ground_truth_word": "shawd",
+    "options": {
+      "A": "sawg",
+      "B": "shawg",
+      "C": "shawd",
+      "D": "sawd"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "sawg",
+        "onset": "s",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "B": {
+        "word": "shawg",
+        "onset": "sh",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "C": {
+        "word": "shawd",
+        "onset": "sh",
+        "vowel": "aw",
+        "coda": "d"
+      },
+      "D": {
+        "word": "sawd",
+        "onset": "s",
+        "vowel": "aw",
+        "coda": "d"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_084.wav",
+    "png": "pngs/R2/R2_084.png",
+    "dur_s": 0.587,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) sawg\nB) shawg\nC) shawd\nD) sawd\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) sawg\nB) shawg\nC) shawd\nD) sawd\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_085",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "A",
+    "ground_truth_word": "bahp",
+    "options": {
+      "A": "bahp",
+      "B": "dahp",
+      "C": "dahk",
+      "D": "bahk"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "bahp",
+        "onset": "b",
+        "vowel": "ah",
+        "coda": "p"
+      },
+      "B": {
+        "word": "dahp",
+        "onset": "d",
+        "vowel": "ah",
+        "coda": "p"
+      },
+      "C": {
+        "word": "dahk",
+        "onset": "d",
+        "vowel": "ah",
+        "coda": "k"
+      },
+      "D": {
+        "word": "bahk",
+        "onset": "b",
+        "vowel": "ah",
+        "coda": "k"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_085.wav",
+    "png": "pngs/R2/R2_085.png",
+    "dur_s": 0.363,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) bahp\nB) dahp\nC) dahk\nD) bahk\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) bahp\nB) dahp\nC) dahk\nD) bahk\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_086",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "zeesh",
+    "options": {
+      "A": "deesh",
+      "B": "zees",
+      "C": "zeesh",
+      "D": "dees"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "deesh",
+        "onset": "d",
+        "vowel": "ee",
+        "coda": "sh"
+      },
+      "B": {
+        "word": "zees",
+        "onset": "z",
+        "vowel": "ee",
+        "coda": "s"
+      },
+      "C": {
+        "word": "zeesh",
+        "onset": "z",
+        "vowel": "ee",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "dees",
+        "onset": "d",
+        "vowel": "ee",
+        "coda": "s"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_086.wav",
+    "png": "pngs/R2/R2_086.png",
+    "dur_s": 0.652,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) deesh\nB) zees\nC) zeesh\nD) dees\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) deesh\nB) zees\nC) zeesh\nD) dees\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_087",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "D",
+    "ground_truth_word": "tep",
+    "options": {
+      "A": "det",
+      "B": "tet",
+      "C": "dep",
+      "D": "tep"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "det",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "t"
+      },
+      "B": {
+        "word": "tet",
+        "onset": "t",
+        "vowel": "e",
+        "coda": "t"
+      },
+      "C": {
+        "word": "dep",
+        "onset": "d",
+        "vowel": "e",
+        "coda": "p"
+      },
+      "D": {
+        "word": "tep",
+        "onset": "t",
+        "vowel": "e",
+        "coda": "p"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_087.wav",
+    "png": "pngs/R2/R2_087.png",
+    "dur_s": 0.424,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) det\nB) tet\nC) dep\nD) tep\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) det\nB) tet\nC) dep\nD) tep\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_088",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "B",
+    "ground_truth_word": "cheed",
+    "options": {
+      "A": "sheeb",
+      "B": "cheed",
+      "C": "cheeb",
+      "D": "sheed"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "sheeb",
+        "onset": "sh",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "B": {
+        "word": "cheed",
+        "onset": "ch",
+        "vowel": "ee",
+        "coda": "d"
+      },
+      "C": {
+        "word": "cheeb",
+        "onset": "ch",
+        "vowel": "ee",
+        "coda": "b"
+      },
+      "D": {
+        "word": "sheed",
+        "onset": "sh",
+        "vowel": "ee",
+        "coda": "d"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_088.wav",
+    "png": "pngs/R2/R2_088.png",
+    "dur_s": 0.507,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) sheeb\nB) cheed\nC) cheeb\nD) sheed\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) sheeb\nB) cheed\nC) cheeb\nD) sheed\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_089",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "A",
+    "ground_truth_word": "dawg",
+    "options": {
+      "A": "dawg",
+      "B": "tawg",
+      "C": "tawd",
+      "D": "dawd"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "dawg",
+        "onset": "d",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "B": {
+        "word": "tawg",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "g"
+      },
+      "C": {
+        "word": "tawd",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "d"
+      },
+      "D": {
+        "word": "dawd",
+        "onset": "d",
+        "vowel": "aw",
+        "coda": "d"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_089.wav",
+    "png": "pngs/R2/R2_089.png",
+    "dur_s": 0.394,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) dawg\nB) tawg\nC) tawd\nD) dawd\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) dawg\nB) tawg\nC) tawd\nD) dawd\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_090",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "shesh",
+    "options": {
+      "A": "chesh",
+      "B": "ches",
+      "C": "shesh",
+      "D": "shes"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "chesh",
+        "onset": "ch",
+        "vowel": "e",
+        "coda": "sh"
+      },
+      "B": {
+        "word": "ches",
+        "onset": "ch",
+        "vowel": "e",
+        "coda": "s"
+      },
+      "C": {
+        "word": "shesh",
+        "onset": "sh",
+        "vowel": "e",
+        "coda": "sh"
+      },
+      "D": {
+        "word": "shes",
+        "onset": "sh",
+        "vowel": "e",
+        "coda": "s"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_090.wav",
+    "png": "pngs/R2/R2_090.png",
+    "dur_s": 0.659,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) chesh\nB) ches\nC) shesh\nD) shes\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) chesh\nB) ches\nC) shesh\nD) shes\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_091",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "D",
+    "ground_truth_word": "zeb",
+    "options": {
+      "A": "zek",
+      "B": "seb",
+      "C": "sek",
+      "D": "zeb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zek",
+        "onset": "z",
+        "vowel": "e",
+        "coda": "k"
+      },
+      "B": {
+        "word": "seb",
+        "onset": "s",
+        "vowel": "e",
+        "coda": "b"
+      },
+      "C": {
+        "word": "sek",
+        "onset": "s",
+        "vowel": "e",
+        "coda": "k"
+      },
+      "D": {
+        "word": "zeb",
+        "onset": "z",
+        "vowel": "e",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_091.wav",
+    "png": "pngs/R2/R2_091.png",
+    "dur_s": 0.472,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zek\nB) seb\nC) sek\nD) zeb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zek\nB) seb\nC) sek\nD) zeb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_092",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "A",
+    "ground_truth_word": "tawd",
+    "options": {
+      "A": "tawd",
+      "B": "dawb",
+      "C": "dawd",
+      "D": "tawb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "tawd",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "d"
+      },
+      "B": {
+        "word": "dawb",
+        "onset": "d",
+        "vowel": "aw",
+        "coda": "b"
+      },
+      "C": {
+        "word": "dawd",
+        "onset": "d",
+        "vowel": "aw",
+        "coda": "d"
+      },
+      "D": {
+        "word": "tawb",
+        "onset": "t",
+        "vowel": "aw",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_092.wav",
+    "png": "pngs/R2/R2_092.png",
+    "dur_s": 0.493,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) tawd\nB) dawb\nC) dawd\nD) tawb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) tawd\nB) dawb\nC) dawd\nD) tawb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_093",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "C",
+    "ground_truth_word": "dahn",
+    "options": {
+      "A": "zahm",
+      "B": "zahn",
+      "C": "dahn",
+      "D": "dahm"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zahm",
+        "onset": "z",
+        "vowel": "ah",
+        "coda": "m"
+      },
+      "B": {
+        "word": "zahn",
+        "onset": "z",
+        "vowel": "ah",
+        "coda": "n"
+      },
+      "C": {
+        "word": "dahn",
+        "onset": "d",
+        "vowel": "ah",
+        "coda": "n"
+      },
+      "D": {
+        "word": "dahm",
+        "onset": "d",
+        "vowel": "ah",
+        "coda": "m"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_093.wav",
+    "png": "pngs/R2/R2_093.png",
+    "dur_s": 0.429,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zahm\nB) zahn\nC) dahn\nD) dahm\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zahm\nB) zahn\nC) dahn\nD) dahm\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_094",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "D",
+    "ground_truth_word": "vek",
+    "options": {
+      "A": "zek",
+      "B": "veb",
+      "C": "zeb",
+      "D": "vek"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zek",
+        "onset": "z",
+        "vowel": "e",
+        "coda": "k"
+      },
+      "B": {
+        "word": "veb",
+        "onset": "v",
+        "vowel": "e",
+        "coda": "b"
+      },
+      "C": {
+        "word": "zeb",
+        "onset": "z",
+        "vowel": "e",
+        "coda": "b"
+      },
+      "D": {
+        "word": "vek",
+        "onset": "v",
+        "vowel": "e",
+        "coda": "k"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_094.wav",
+    "png": "pngs/R2/R2_094.png",
+    "dur_s": 0.524,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zek\nB) veb\nC) zeb\nD) vek\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zek\nB) veb\nC) zeb\nD) vek\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_095",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "D",
+    "ground_truth_word": "sooz",
+    "options": {
+      "A": "zoov",
+      "B": "zooz",
+      "C": "soov",
+      "D": "sooz"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zoov",
+        "onset": "z",
+        "vowel": "oo",
+        "coda": "v"
+      },
+      "B": {
+        "word": "zooz",
+        "onset": "z",
+        "vowel": "oo",
+        "coda": "z"
+      },
+      "C": {
+        "word": "soov",
+        "onset": "s",
+        "vowel": "oo",
+        "coda": "v"
+      },
+      "D": {
+        "word": "sooz",
+        "onset": "s",
+        "vowel": "oo",
+        "coda": "z"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_095.wav",
+    "png": "pngs/R2/R2_095.png",
+    "dur_s": 0.563,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zoov\nB) zooz\nC) soov\nD) sooz\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zoov\nB) zooz\nC) soov\nD) sooz\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_096",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "D",
+    "ground_truth_word": "koob",
+    "options": {
+      "A": "poob",
+      "B": "koog",
+      "C": "poog",
+      "D": "koob"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "poob",
+        "onset": "p",
+        "vowel": "oo",
+        "coda": "b"
+      },
+      "B": {
+        "word": "koog",
+        "onset": "k",
+        "vowel": "oo",
+        "coda": "g"
+      },
+      "C": {
+        "word": "poog",
+        "onset": "p",
+        "vowel": "oo",
+        "coda": "g"
+      },
+      "D": {
+        "word": "koob",
+        "onset": "k",
+        "vowel": "oo",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_096.wav",
+    "png": "pngs/R2/R2_096.png",
+    "dur_s": 0.475,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) poob\nB) koog\nC) poog\nD) koob\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) poob\nB) koog\nC) poog\nD) koob\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_097",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Samantha",
+    "ground_truth": "C",
+    "ground_truth_word": "thahz",
+    "options": {
+      "A": "fahz",
+      "B": "thahv",
+      "C": "thahz",
+      "D": "fahv"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "fahz",
+        "onset": "f",
+        "vowel": "ah",
+        "coda": "z"
+      },
+      "B": {
+        "word": "thahv",
+        "onset": "th",
+        "vowel": "ah",
+        "coda": "v"
+      },
+      "C": {
+        "word": "thahz",
+        "onset": "th",
+        "vowel": "ah",
+        "coda": "z"
+      },
+      "D": {
+        "word": "fahv",
+        "onset": "f",
+        "vowel": "ah",
+        "coda": "v"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_097.wav",
+    "png": "pngs/R2/R2_097.png",
+    "dur_s": 0.517,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) fahz\nB) thahv\nC) thahz\nD) fahv\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) fahz\nB) thahv\nC) thahz\nD) fahv\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_098",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Daniel",
+    "ground_truth": "C",
+    "ground_truth_word": "sahb",
+    "options": {
+      "A": "shahd",
+      "B": "shahb",
+      "C": "sahb",
+      "D": "sahd"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "shahd",
+        "onset": "sh",
+        "vowel": "ah",
+        "coda": "d"
+      },
+      "B": {
+        "word": "shahb",
+        "onset": "sh",
+        "vowel": "ah",
+        "coda": "b"
+      },
+      "C": {
+        "word": "sahb",
+        "onset": "s",
+        "vowel": "ah",
+        "coda": "b"
+      },
+      "D": {
+        "word": "sahd",
+        "onset": "s",
+        "vowel": "ah",
+        "coda": "d"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_098.wav",
+    "png": "pngs/R2/R2_098.png",
+    "dur_s": 0.496,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) shahd\nB) shahb\nC) sahb\nD) sahd\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) shahd\nB) shahb\nC) sahb\nD) sahd\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_099",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Karen",
+    "ground_truth": "B",
+    "ground_truth_word": "tahg",
+    "options": {
+      "A": "kahb",
+      "B": "tahg",
+      "C": "kahg",
+      "D": "tahb"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "kahb",
+        "onset": "k",
+        "vowel": "ah",
+        "coda": "b"
+      },
+      "B": {
+        "word": "tahg",
+        "onset": "t",
+        "vowel": "ah",
+        "coda": "g"
+      },
+      "C": {
+        "word": "kahg",
+        "onset": "k",
+        "vowel": "ah",
+        "coda": "g"
+      },
+      "D": {
+        "word": "tahb",
+        "onset": "t",
+        "vowel": "ah",
+        "coda": "b"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_099.wav",
+    "png": "pngs/R2/R2_099.png",
+    "dur_s": 0.465,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) kahb\nB) tahg\nC) kahg\nD) tahb\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) kahb\nB) tahg\nC) kahg\nD) tahb\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  },
+  {
+    "id": "R2_100",
+    "task": "R2",
+    "subtask": "onset_x_coda",
+    "task_type": "mc4",
+    "voice": "Moira",
+    "ground_truth": "B",
+    "ground_truth_word": "vid",
+    "options": {
+      "A": "zib",
+      "B": "vid",
+      "C": "vib",
+      "D": "zid"
+    },
+    "opt_parsed": {
+      "A": {
+        "word": "zib",
+        "onset": "z",
+        "vowel": "i",
+        "coda": "b"
+      },
+      "B": {
+        "word": "vid",
+        "onset": "v",
+        "vowel": "i",
+        "coda": "d"
+      },
+      "C": {
+        "word": "vib",
+        "onset": "v",
+        "vowel": "i",
+        "coda": "b"
+      },
+      "D": {
+        "word": "zid",
+        "onset": "z",
+        "vowel": "i",
+        "coda": "d"
+      }
+    },
+    "has_vowel_contrast": false,
+    "has_onset_contrast": true,
+    "has_coda_contrast": true,
+    "wav": "wavs/R2/R2_100.wav",
+    "png": "pngs/R2/R2_100.png",
+    "dur_s": 0.372,
+    "prompt": "This wideband spectrogram (0-8 kHz, no waveform) shows one spoken English-like nonsense syllable (CVC).\nChoose the exact spoken syllable from these four phonetically symmetric options:\nA) zib\nB) vid\nC) vib\nD) zid\nAnalyze the consonant onset/coda cues and vowel F1/F2 formants concisely (under 120 words), then end with a single line: FINAL_ANSWER: <A|B|C|D>",
+    "prompt_text_only": "Without any audio or image, choose one option from these four phonetically symmetric nonsense syllables:\nA) zib\nB) vid\nC) vib\nD) zid\nEnd with a single line: FINAL_ANSWER: <A|B|C|D>"
+  }
+]

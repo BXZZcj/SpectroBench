@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "D1_001",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "cat",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"cat\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_002",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "fish",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"fish\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_003",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "boat",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"boat\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_004",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "rain",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"rain\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_005",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "moon",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"moon\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_006",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "star",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"star\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_007",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "bird",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"bird\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_008",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "frog",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"frog\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_009",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "milk",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"milk\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_010",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "cake",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"cake\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_011",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "lamp",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"lamp\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_012",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "spoon",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"spoon\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_013",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "train",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"train\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_014",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "clock",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"clock\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_015",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "shark",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"shark\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_016",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "grape",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"grape\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_017",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "crown",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"crown\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_018",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "flame",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"flame\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_019",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "ghost",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"ghost\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_020",
+    "task": "D1",
+    "subtask": "1syl",
+    "task_type": "draw_code",
+    "ground_truth": "brick",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"brick\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 0.8s to 1.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_021",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "coffee",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"coffee\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_022",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "silver",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"silver\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_023",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "tiger",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"tiger\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_024",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "garden",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"garden\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_025",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "window",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"window\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_026",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "market",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"market\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_027",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "shadow",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"shadow\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_028",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "castle",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"castle\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_029",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "winter",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"winter\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_030",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "summer",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"summer\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_031",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "rocket",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"rocket\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_032",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "lemon",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"lemon\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_033",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "basket",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"basket\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_034",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "planet",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"planet\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_035",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "candle",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"candle\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_036",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "forest",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"forest\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_037",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "pillow",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"pillow\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_038",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "mirror",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"mirror\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_039",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "dragon",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"dragon\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_040",
+    "task": "D1",
+    "subtask": "2syl",
+    "task_type": "draw_code",
+    "ground_truth": "pencil",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"pencil\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.0s to 1.4s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_041",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "banana",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"banana\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_042",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "elephant",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"elephant\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_043",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "calendar",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"calendar\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_044",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "butterfly",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"butterfly\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_045",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "umbrella",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"umbrella\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_046",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "hospital",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"hospital\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_047",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "dinosaur",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"dinosaur\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_048",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "tomato",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"tomato\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_049",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "piano",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"piano\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_050",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "volcano",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"volcano\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_051",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "octopus",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"octopus\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_052",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "pyramid",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"pyramid\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_053",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "strawberry",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"strawberry\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_054",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "chocolate",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"chocolate\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_055",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "kangaroo",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"kangaroo\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_056",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "submarine",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"submarine\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_057",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "crocodile",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"crocodile\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_058",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "microphone",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"microphone\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_059",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "telescope",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"telescope\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D1_060",
+    "task": "D1",
+    "subtask": "3syl",
+    "task_type": "draw_code",
+    "ground_truth": "bicycle",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English word: **\"bicycle\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.2s to 1.6s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_001",
+    "task": "D2",
+    "subtask": "2w",
+    "task_type": "draw_code",
+    "nwords": 2,
+    "ground_truth": "purple bridge",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 2-word phrase: **\"purple bridge\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.5s to 2.1s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_002",
+    "task": "D2",
+    "subtask": "2w",
+    "task_type": "draw_code",
+    "nwords": 2,
+    "ground_truth": "frozen pocket",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 2-word phrase: **\"frozen pocket\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.5s to 2.1s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_003",
+    "task": "D2",
+    "subtask": "2w",
+    "task_type": "draw_code",
+    "nwords": 2,
+    "ground_truth": "velvet hammer",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 2-word phrase: **\"velvet hammer\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.5s to 2.1s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_004",
+    "task": "D2",
+    "subtask": "2w",
+    "task_type": "draw_code",
+    "nwords": 2,
+    "ground_truth": "hollow lantern",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 2-word phrase: **\"hollow lantern\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.5s to 2.1s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_005",
+    "task": "D2",
+    "subtask": "2w",
+    "task_type": "draw_code",
+    "nwords": 2,
+    "ground_truth": "bitter anchor",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 2-word phrase: **\"bitter anchor\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 1.5s to 2.1s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_006",
+    "task": "D2",
+    "subtask": "3w",
+    "task_type": "draw_code",
+    "nwords": 3,
+    "ground_truth": "four wooden drums",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 3-word phrase: **\"four wooden drums\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.0s to 2.7s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_007",
+    "task": "D2",
+    "subtask": "3w",
+    "task_type": "draw_code",
+    "nwords": 3,
+    "ground_truth": "eight copper buckets",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 3-word phrase: **\"eight copper buckets\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.0s to 2.7s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_008",
+    "task": "D2",
+    "subtask": "3w",
+    "task_type": "draw_code",
+    "nwords": 3,
+    "ground_truth": "tiny marble clocks",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 3-word phrase: **\"tiny marble clocks\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.0s to 2.7s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_009",
+    "task": "D2",
+    "subtask": "3w",
+    "task_type": "draw_code",
+    "nwords": 3,
+    "ground_truth": "rusty iron baskets",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 3-word phrase: **\"rusty iron baskets\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.0s to 2.7s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_010",
+    "task": "D2",
+    "subtask": "3w",
+    "task_type": "draw_code",
+    "nwords": 3,
+    "ground_truth": "heavy silver spoons",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 3-word phrase: **\"heavy silver spoons\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.0s to 2.7s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_011",
+    "task": "D2",
+    "subtask": "4w",
+    "task_type": "draw_code",
+    "nwords": 4,
+    "ground_truth": "yellow spiders weave ropes",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 4-word phrase: **\"yellow spiders weave ropes\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.4s to 3.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_012",
+    "task": "D2",
+    "subtask": "4w",
+    "task_type": "draw_code",
+    "nwords": 4,
+    "ground_truth": "clever monkeys carry ladders",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 4-word phrase: **\"clever monkeys carry ladders\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.4s to 3.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_013",
+    "task": "D2",
+    "subtask": "4w",
+    "task_type": "draw_code",
+    "nwords": 4,
+    "ground_truth": "silent turtles climb hills",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 4-word phrase: **\"silent turtles climb hills\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.4s to 3.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_014",
+    "task": "D2",
+    "subtask": "4w",
+    "task_type": "draw_code",
+    "nwords": 4,
+    "ground_truth": "hungry penguins trade shells",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 4-word phrase: **\"hungry penguins trade shells\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.4s to 3.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_015",
+    "task": "D2",
+    "subtask": "4w",
+    "task_type": "draw_code",
+    "nwords": 4,
+    "ground_truth": "gentle camels cross dunes",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 4-word phrase: **\"gentle camels cross dunes\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.4s to 3.2s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_016",
+    "task": "D2",
+    "subtask": "5w",
+    "task_type": "draw_code",
+    "nwords": 5,
+    "ground_truth": "eight wooden lanterns warm tents",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 5-word phrase: **\"eight wooden lanterns warm tents\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.9s to 3.8s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_017",
+    "task": "D2",
+    "subtask": "5w",
+    "task_type": "draw_code",
+    "nwords": 5,
+    "ground_truth": "tiny copper robots polish glass",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 5-word phrase: **\"tiny copper robots polish glass\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.9s to 3.8s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_018",
+    "task": "D2",
+    "subtask": "5w",
+    "task_type": "draw_code",
+    "nwords": 5,
+    "ground_truth": "frozen purple berries fill bowls",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 5-word phrase: **\"frozen purple berries fill bowls\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.9s to 3.8s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_019",
+    "task": "D2",
+    "subtask": "5w",
+    "task_type": "draw_code",
+    "nwords": 5,
+    "ground_truth": "clever donkeys pull heavy carts",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 5-word phrase: **\"clever donkeys pull heavy carts\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.9s to 3.8s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D2_020",
+    "task": "D2",
+    "subtask": "5w",
+    "task_type": "draw_code",
+    "nwords": 5,
+    "ground_truth": "silent whales follow bright ships",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, T)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, frequency bins `0..8000 Hz` linearly spaced) for the target spoken English 5-word phrase: **\"silent whales follow bright ships\"**.\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, wave, or any audio/signal/TTS library.\n2. Do NOT synthesize any 1D time-domain waveform and do NOT compute any FFT/DFT (`np.fft`, manual cos/sin DFT).\n3. Paint ALL acoustic cues (vowel F1/F2/F3 formant bands, voiced pitch harmonics, fricative noise bands, stop closures/bursts, transitions) directly on the 2D `(freq_bin, time_frame)` matrix.\n4. Recommended duration: 2.9s to 3.8s (so `T = int(dur * 16000 / 128) + 1`).\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_001",
+    "task": "D3",
+    "subtask": "4notes",
+    "task_type": "draw_code",
+    "n_notes": 4,
+    "note_durs": [
+      0.6,
+      0.4,
+      0.8,
+      0.4
+    ],
+    "total_dur_s": 2.2,
+    "n_frames": 276,
+    "notes": [
+      "F5",
+      "A4",
+      "D5",
+      "F#5"
+    ],
+    "ground_truth": "F5 A4 D5 F#5",
+    "ceiling_wav": "wavs/D3_ceiling/D3_001.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 276)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `2.20s`) for the following 4-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (F5, 0.60s), (A4, 0.40s), (D5, 0.80s), (F#5, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_002",
+    "task": "D3",
+    "subtask": "4notes",
+    "task_type": "draw_code",
+    "n_notes": 4,
+    "note_durs": [
+      0.6,
+      0.8,
+      0.4,
+      0.4
+    ],
+    "total_dur_s": 2.2,
+    "n_frames": 276,
+    "notes": [
+      "C#5",
+      "Bb4",
+      "C#5",
+      "C5"
+    ],
+    "ground_truth": "C#5 Bb4 C#5 C5",
+    "ceiling_wav": "wavs/D3_ceiling/D3_002.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 276)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `2.20s`) for the following 4-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (C#5, 0.60s), (Bb4, 0.80s), (C#5, 0.40s), (C5, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_003",
+    "task": "D3",
+    "subtask": "4notes",
+    "task_type": "draw_code",
+    "n_notes": 4,
+    "note_durs": [
+      0.4,
+      0.2,
+      0.2,
+      0.4
+    ],
+    "total_dur_s": 1.2,
+    "n_frames": 151,
+    "notes": [
+      "E4",
+      "Eb4",
+      "F4",
+      "A4"
+    ],
+    "ground_truth": "E4 Eb4 F4 A4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_003.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 151)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `1.20s`) for the following 4-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (E4, 0.40s), (Eb4, 0.20s), (F4, 0.20s), (A4, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_004",
+    "task": "D3",
+    "subtask": "4notes",
+    "task_type": "draw_code",
+    "n_notes": 4,
+    "note_durs": [
+      0.4,
+      0.4,
+      0.6,
+      0.2
+    ],
+    "total_dur_s": 1.6,
+    "n_frames": 201,
+    "notes": [
+      "F4",
+      "G4",
+      "F#4",
+      "C4"
+    ],
+    "ground_truth": "F4 G4 F#4 C4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_004.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 201)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `1.60s`) for the following 4-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (F4, 0.40s), (G4, 0.40s), (F#4, 0.60s), (C4, 0.20s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_005",
+    "task": "D3",
+    "subtask": "4notes",
+    "task_type": "draw_code",
+    "n_notes": 4,
+    "note_durs": [
+      0.6,
+      0.8,
+      0.4,
+      0.6
+    ],
+    "total_dur_s": 2.4,
+    "n_frames": 301,
+    "notes": [
+      "F5",
+      "C#5",
+      "D5",
+      "A4"
+    ],
+    "ground_truth": "F5 C#5 D5 A4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_005.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 301)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `2.40s`) for the following 4-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (F5, 0.60s), (C#5, 0.80s), (D5, 0.40s), (A4, 0.60s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_006",
+    "task": "D3",
+    "subtask": "8notes",
+    "task_type": "draw_code",
+    "n_notes": 8,
+    "note_durs": [
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.8,
+      0.6,
+      0.4
+    ],
+    "total_dur_s": 3.8,
+    "n_frames": 476,
+    "notes": [
+      "F5",
+      "Eb5",
+      "E5",
+      "Bb4",
+      "E4",
+      "C#4",
+      "G4",
+      "C5"
+    ],
+    "ground_truth": "F5 Eb5 E5 Bb4 E4 C#4 G4 C5",
+    "ceiling_wav": "wavs/D3_ceiling/D3_006.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 476)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `3.80s`) for the following 8-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (F5, 0.40s), (Eb5, 0.40s), (E5, 0.40s), (Bb4, 0.40s), (E4, 0.40s), (C#4, 0.80s), (G4, 0.60s), (C5, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_007",
+    "task": "D3",
+    "subtask": "8notes",
+    "task_type": "draw_code",
+    "n_notes": 8,
+    "note_durs": [
+      0.2,
+      0.2,
+      0.4,
+      0.2,
+      0.6,
+      0.4,
+      0.6,
+      0.2
+    ],
+    "total_dur_s": 2.8,
+    "n_frames": 351,
+    "notes": [
+      "Bb4",
+      "Ab4",
+      "B4",
+      "G4",
+      "C#4",
+      "E4",
+      "A4",
+      "Bb4"
+    ],
+    "ground_truth": "Bb4 Ab4 B4 G4 C#4 E4 A4 Bb4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_007.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 351)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `2.80s`) for the following 8-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (Bb4, 0.20s), (Ab4, 0.20s), (B4, 0.40s), (G4, 0.20s), (C#4, 0.60s), (E4, 0.40s), (A4, 0.60s), (Bb4, 0.20s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_008",
+    "task": "D3",
+    "subtask": "8notes",
+    "task_type": "draw_code",
+    "n_notes": 8,
+    "note_durs": [
+      0.4,
+      0.4,
+      0.2,
+      0.8,
+      0.2,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "total_dur_s": 3.2,
+    "n_frames": 401,
+    "notes": [
+      "Ab3",
+      "C#4",
+      "A4",
+      "E5",
+      "A4",
+      "C5",
+      "G4",
+      "Ab4"
+    ],
+    "ground_truth": "Ab3 C#4 A4 E5 A4 C5 G4 Ab4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_008.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 401)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `3.20s`) for the following 8-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (Ab3, 0.40s), (C#4, 0.40s), (A4, 0.20s), (E5, 0.80s), (A4, 0.20s), (C5, 0.40s), (G4, 0.40s), (Ab4, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_009",
+    "task": "D3",
+    "subtask": "8notes",
+    "task_type": "draw_code",
+    "n_notes": 8,
+    "note_durs": [
+      0.4,
+      0.6,
+      0.2,
+      0.2,
+      0.4,
+      0.6,
+      0.6,
+      0.4
+    ],
+    "total_dur_s": 3.4,
+    "n_frames": 426,
+    "notes": [
+      "C4",
+      "D4",
+      "F4",
+      "Eb4",
+      "A3",
+      "Eb4",
+      "Bb3",
+      "D4"
+    ],
+    "ground_truth": "C4 D4 F4 Eb4 A3 Eb4 Bb3 D4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_009.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 426)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `3.40s`) for the following 8-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (C4, 0.40s), (D4, 0.60s), (F4, 0.20s), (Eb4, 0.20s), (A3, 0.40s), (Eb4, 0.60s), (Bb3, 0.60s), (D4, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_010",
+    "task": "D3",
+    "subtask": "8notes",
+    "task_type": "draw_code",
+    "n_notes": 8,
+    "note_durs": [
+      0.4,
+      0.8,
+      0.2,
+      0.8,
+      0.4,
+      0.4,
+      0.4,
+      0.8
+    ],
+    "total_dur_s": 4.2,
+    "n_frames": 526,
+    "notes": [
+      "G3",
+      "C#4",
+      "D4",
+      "B3",
+      "D4",
+      "E4",
+      "C4",
+      "G3"
+    ],
+    "ground_truth": "G3 C#4 D4 B3 D4 E4 C4 G3",
+    "ceiling_wav": "wavs/D3_ceiling/D3_010.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 526)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `4.20s`) for the following 8-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (G3, 0.40s), (C#4, 0.80s), (D4, 0.20s), (B3, 0.80s), (D4, 0.40s), (E4, 0.40s), (C4, 0.40s), (G3, 0.80s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_011",
+    "task": "D3",
+    "subtask": "12notes",
+    "task_type": "draw_code",
+    "n_notes": 12,
+    "note_durs": [
+      0.8,
+      0.4,
+      0.6,
+      0.4,
+      0.8,
+      0.4,
+      0.4,
+      0.4,
+      0.2,
+      0.4,
+      0.6,
+      0.4
+    ],
+    "total_dur_s": 5.8,
+    "n_frames": 726,
+    "notes": [
+      "F5",
+      "Eb5",
+      "A4",
+      "G4",
+      "F#4",
+      "Bb3",
+      "E4",
+      "C5",
+      "Bb4",
+      "D5",
+      "F#5",
+      "E5"
+    ],
+    "ground_truth": "F5 Eb5 A4 G4 F#4 Bb3 E4 C5 Bb4 D5 F#5 E5",
+    "ceiling_wav": "wavs/D3_ceiling/D3_011.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 726)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `5.80s`) for the following 12-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (F5, 0.80s), (Eb5, 0.40s), (A4, 0.60s), (G4, 0.40s), (F#4, 0.80s), (Bb3, 0.40s), (E4, 0.40s), (C5, 0.40s), (Bb4, 0.20s), (D5, 0.40s), (F#5, 0.60s), (E5, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_012",
+    "task": "D3",
+    "subtask": "12notes",
+    "task_type": "draw_code",
+    "n_notes": 12,
+    "note_durs": [
+      0.4,
+      0.8,
+      0.2,
+      0.2,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      0.6,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "total_dur_s": 5.4,
+    "n_frames": 676,
+    "notes": [
+      "F5",
+      "F#5",
+      "Bb4",
+      "C#5",
+      "Bb4",
+      "Ab4",
+      "F#4",
+      "E4",
+      "Bb4",
+      "E5",
+      "A4",
+      "G4"
+    ],
+    "ground_truth": "F5 F#5 Bb4 C#5 Bb4 Ab4 F#4 E4 Bb4 E5 A4 G4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_012.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 676)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `5.40s`) for the following 12-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (F5, 0.40s), (F#5, 0.80s), (Bb4, 0.20s), (C#5, 0.20s), (Bb4, 0.20s), (Ab4, 0.40s), (F#4, 0.60s), (E4, 0.80s), (Bb4, 0.60s), (E5, 0.40s), (A4, 0.40s), (G4, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_013",
+    "task": "D3",
+    "subtask": "12notes",
+    "task_type": "draw_code",
+    "n_notes": 12,
+    "note_durs": [
+      0.8,
+      0.4,
+      0.4,
+      0.4,
+      0.8,
+      0.4,
+      0.6,
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.8
+    ],
+    "total_dur_s": 6.2,
+    "n_frames": 776,
+    "notes": [
+      "F#5",
+      "E5",
+      "Eb5",
+      "C5",
+      "F#5",
+      "Bb4",
+      "D5",
+      "A4",
+      "F#4",
+      "B4",
+      "Bb4",
+      "F5"
+    ],
+    "ground_truth": "F#5 E5 Eb5 C5 F#5 Bb4 D5 A4 F#4 B4 Bb4 F5",
+    "ceiling_wav": "wavs/D3_ceiling/D3_013.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 776)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `6.20s`) for the following 12-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (F#5, 0.80s), (E5, 0.40s), (Eb5, 0.40s), (C5, 0.40s), (F#5, 0.80s), (Bb4, 0.40s), (D5, 0.60s), (A4, 0.40s), (F#4, 0.40s), (B4, 0.40s), (Bb4, 0.40s), (F5, 0.80s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_014",
+    "task": "D3",
+    "subtask": "12notes",
+    "task_type": "draw_code",
+    "n_notes": 12,
+    "note_durs": [
+      0.4,
+      0.8,
+      0.4,
+      0.6,
+      0.4,
+      0.4,
+      0.4,
+      0.6,
+      0.4,
+      0.8,
+      0.4,
+      0.6
+    ],
+    "total_dur_s": 6.2,
+    "n_frames": 776,
+    "notes": [
+      "C#5",
+      "F#5",
+      "C#5",
+      "F#4",
+      "D4",
+      "Eb4",
+      "F#4",
+      "C#5",
+      "Ab4",
+      "E5",
+      "F#5",
+      "F5"
+    ],
+    "ground_truth": "C#5 F#5 C#5 F#4 D4 Eb4 F#4 C#5 Ab4 E5 F#5 F5",
+    "ceiling_wav": "wavs/D3_ceiling/D3_014.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 776)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `6.20s`) for the following 12-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (C#5, 0.40s), (F#5, 0.80s), (C#5, 0.40s), (F#4, 0.60s), (D4, 0.40s), (Eb4, 0.40s), (F#4, 0.40s), (C#5, 0.60s), (Ab4, 0.40s), (E5, 0.80s), (F#5, 0.40s), (F5, 0.60s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_015",
+    "task": "D3",
+    "subtask": "12notes",
+    "task_type": "draw_code",
+    "n_notes": 12,
+    "note_durs": [
+      0.2,
+      0.8,
+      0.2,
+      0.6,
+      0.8,
+      0.8,
+      0.4,
+      0.2,
+      0.6,
+      0.6,
+      0.4,
+      0.4
+    ],
+    "total_dur_s": 6.0,
+    "n_frames": 751,
+    "notes": [
+      "Ab3",
+      "C4",
+      "Ab4",
+      "D5",
+      "F#5",
+      "F5",
+      "Eb5",
+      "G4",
+      "Eb5",
+      "F#5",
+      "E5",
+      "A4"
+    ],
+    "ground_truth": "Ab3 C4 Ab4 D5 F#5 F5 Eb5 G4 Eb5 F#5 E5 A4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_015.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 751)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `6.00s`) for the following 12-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (Ab3, 0.20s), (C4, 0.80s), (Ab4, 0.20s), (D5, 0.60s), (F#5, 0.80s), (F5, 0.80s), (Eb5, 0.40s), (G4, 0.20s), (Eb5, 0.60s), (F#5, 0.60s), (E5, 0.40s), (A4, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_016",
+    "task": "D3",
+    "subtask": "16notes",
+    "task_type": "draw_code",
+    "n_notes": 16,
+    "note_durs": [
+      0.4,
+      0.6,
+      0.4,
+      0.6,
+      0.6,
+      0.4,
+      0.4,
+      0.8,
+      0.8,
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.6,
+      0.4,
+      0.4
+    ],
+    "total_dur_s": 8.0,
+    "n_frames": 1001,
+    "notes": [
+      "C5",
+      "C#5",
+      "F5",
+      "E5",
+      "Bb4",
+      "Ab4",
+      "G4",
+      "C#4",
+      "F4",
+      "A3",
+      "Ab3",
+      "E4",
+      "C5",
+      "Ab4",
+      "F#4",
+      "F4"
+    ],
+    "ground_truth": "C5 C#5 F5 E5 Bb4 Ab4 G4 C#4 F4 A3 Ab3 E4 C5 Ab4 F#4 F4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_016.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 1001)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `8.00s`) for the following 16-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (C5, 0.40s), (C#5, 0.60s), (F5, 0.40s), (E5, 0.60s), (Bb4, 0.60s), (Ab4, 0.40s), (G4, 0.40s), (C#4, 0.80s), (F4, 0.80s), (A3, 0.40s), (Ab3, 0.40s), (E4, 0.40s), (C5, 0.40s), (Ab4, 0.60s), (F#4, 0.40s), (F4, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_017",
+    "task": "D3",
+    "subtask": "16notes",
+    "task_type": "draw_code",
+    "n_notes": 16,
+    "note_durs": [
+      0.8,
+      0.8,
+      0.2,
+      0.4,
+      0.4,
+      0.8,
+      0.8,
+      0.4,
+      0.4,
+      0.2,
+      0.2,
+      0.4,
+      0.4,
+      0.8,
+      0.8,
+      0.2
+    ],
+    "total_dur_s": 8.0,
+    "n_frames": 1001,
+    "notes": [
+      "F5",
+      "B4",
+      "D5",
+      "A4",
+      "G4",
+      "C#5",
+      "F#5",
+      "Eb5",
+      "Ab4",
+      "Bb4",
+      "Ab4",
+      "C#4",
+      "Eb4",
+      "Bb3",
+      "A3",
+      "B3"
+    ],
+    "ground_truth": "F5 B4 D5 A4 G4 C#5 F#5 Eb5 Ab4 Bb4 Ab4 C#4 Eb4 Bb3 A3 B3",
+    "ceiling_wav": "wavs/D3_ceiling/D3_017.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 1001)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `8.00s`) for the following 16-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (F5, 0.80s), (B4, 0.80s), (D5, 0.20s), (A4, 0.40s), (G4, 0.40s), (C#5, 0.80s), (F#5, 0.80s), (Eb5, 0.40s), (Ab4, 0.40s), (Bb4, 0.20s), (Ab4, 0.20s), (C#4, 0.40s), (Eb4, 0.40s), (Bb3, 0.80s), (A3, 0.80s), (B3, 0.20s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_018",
+    "task": "D3",
+    "subtask": "16notes",
+    "task_type": "draw_code",
+    "n_notes": 16,
+    "note_durs": [
+      0.4,
+      0.6,
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.6,
+      0.4,
+      0.8,
+      0.6,
+      0.2,
+      0.6,
+      0.2,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "total_dur_s": 7.2,
+    "n_frames": 901,
+    "notes": [
+      "A3",
+      "Eb4",
+      "C4",
+      "F#4",
+      "F4",
+      "C5",
+      "D5",
+      "F#4",
+      "C#5",
+      "Bb4",
+      "G4",
+      "Eb4",
+      "B3",
+      "A3",
+      "Eb4",
+      "A3"
+    ],
+    "ground_truth": "A3 Eb4 C4 F#4 F4 C5 D5 F#4 C#5 Bb4 G4 Eb4 B3 A3 Eb4 A3",
+    "ceiling_wav": "wavs/D3_ceiling/D3_018.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 901)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `7.20s`) for the following 16-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (A3, 0.40s), (Eb4, 0.60s), (C4, 0.40s), (F#4, 0.40s), (F4, 0.40s), (C5, 0.40s), (D5, 0.60s), (F#4, 0.40s), (C#5, 0.80s), (Bb4, 0.60s), (G4, 0.20s), (Eb4, 0.60s), (B3, 0.20s), (A3, 0.40s), (Eb4, 0.40s), (A3, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_019",
+    "task": "D3",
+    "subtask": "16notes",
+    "task_type": "draw_code",
+    "n_notes": 16,
+    "note_durs": [
+      0.2,
+      0.6,
+      0.2,
+      0.4,
+      0.6,
+      0.4,
+      0.2,
+      0.6,
+      0.4,
+      0.4,
+      0.6,
+      0.8,
+      0.8,
+      0.2,
+      0.6,
+      0.4
+    ],
+    "total_dur_s": 7.4,
+    "n_frames": 926,
+    "notes": [
+      "D5",
+      "F#5",
+      "D5",
+      "B4",
+      "A4",
+      "C5",
+      "A4",
+      "F5",
+      "Eb5",
+      "Ab4",
+      "E5",
+      "F5",
+      "F#5",
+      "C5",
+      "F4",
+      "Ab4"
+    ],
+    "ground_truth": "D5 F#5 D5 B4 A4 C5 A4 F5 Eb5 Ab4 E5 F5 F#5 C5 F4 Ab4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_019.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 926)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `7.40s`) for the following 16-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (D5, 0.20s), (F#5, 0.60s), (D5, 0.20s), (B4, 0.40s), (A4, 0.60s), (C5, 0.40s), (A4, 0.20s), (F5, 0.60s), (Eb5, 0.40s), (Ab4, 0.40s), (E5, 0.60s), (F5, 0.80s), (F#5, 0.80s), (C5, 0.20s), (F4, 0.60s), (Ab4, 0.40s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  },
+  {
+    "id": "D3_020",
+    "task": "D3",
+    "subtask": "16notes",
+    "task_type": "draw_code",
+    "n_notes": 16,
+    "note_durs": [
+      0.4,
+      0.4,
+      0.8,
+      0.8,
+      0.2,
+      0.6,
+      0.4,
+      0.6,
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.2,
+      0.4,
+      0.4,
+      0.8
+    ],
+    "total_dur_s": 7.6,
+    "n_frames": 951,
+    "notes": [
+      "G4",
+      "C5",
+      "Eb5",
+      "D5",
+      "Bb4",
+      "E5",
+      "Eb5",
+      "F#5",
+      "C5",
+      "Ab4",
+      "E4",
+      "Ab3",
+      "B3",
+      "Bb3",
+      "C4",
+      "F#4"
+    ],
+    "ground_truth": "G4 C5 Eb5 D5 Bb4 E5 Eb5 F#5 C5 Ab4 E4 Ab3 B3 Bb3 C4 F#4",
+    "ceiling_wav": "wavs/D3_ceiling/D3_020.wav",
+    "prompt": "Write a pure Python function `paint_spectrogram()` that constructs a 2D STFT magnitude spectrogram directly in dB (shape `(513, 951)`, float64, values in `[-80.0, 0.0]`, sample rate `16000 Hz`, `n_fft=1024`, `hop_length=128`, total duration `7.60s`) for the following 16-note chromatic melody with **exact mixed note durations** (zero leading silence, standard A4=440 Hz equal temperament):\nTarget (note, duration) sequence: (G4, 0.40s), (C5, 0.40s), (Eb5, 0.80s), (D5, 0.80s), (Bb4, 0.20s), (E5, 0.60s), (Eb5, 0.40s), (F#5, 0.60s), (C5, 0.40s), (Ab4, 0.40s), (E4, 0.40s), (Ab3, 0.40s), (B3, 0.20s), (Bb3, 0.40s), (C4, 0.40s), (F#4, 0.80s)\nSTRICT ZERO-DSP SANDBOX RULES:\n1. Import ONLY `numpy` and `math`. Do NOT import scipy, librosa, torch, or any audio/DSP library.\n2. Do NOT synthesize any 1D waveform and do NOT call FFT/DFT.\n3. Compute equal-temperament frequencies from A4=440 Hz and paint crisp harmonic partials (f0 + harmonics 2..6 with natural decay) directly on the 2D `(freq_bin, time_frame)` matrix at each note's exact scheduled time window.\nReturn a single ```python ... ``` code block defining `paint_spectrogram() -> np.ndarray`."
+  }
+]

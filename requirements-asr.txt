@@ -1,0 +1,3 @@
+# Speech recognizers used to score drawings and to filter recordings
+torch>=2.1
+transformers>=4.40

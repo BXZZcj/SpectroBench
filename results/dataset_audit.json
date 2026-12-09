@@ -1,0 +1,179 @@
+{
+  "counts": {
+    "total": 500,
+    "by_task": {
+      "R1": 100,
+      "R2": 100,
+      "R3": 100,
+      "R4": 100,
+      "D1": 60,
+      "D2": 20,
+      "D3": 20
+    }
+  },
+  "eval_calls_per_model": {
+    "R1_open": 100,
+    "R1_mc10": 100,
+    "R1_mc10_text_only": 100,
+    "R2": 100,
+    "R2_text_only": 100,
+    "R3": 100,
+    "R4_tone": 50,
+    "R4_chord": 25,
+    "R4_chord_text_only": 25,
+    "R4_melody": 25,
+    "D1": 60,
+    "D2": 20,
+    "D3": 20,
+    "total_calls_per_model": 825,
+    "total_text_only_controls": 225
+  },
+  "R1_checks": {
+    "unique_words": 100,
+    "unique_speakers": 100,
+    "speech_commands_35_overlap": [],
+    "dual_asr_exact_count": 100,
+    "syllable_dist": {
+      "1syl": 34,
+      "2syl": 33,
+      "3syl": 33
+    },
+    "mc10_label_dist": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 10,
+      "E": 10,
+      "F": 10,
+      "G": 10,
+      "H": 10,
+      "I": 10,
+      "J": 10
+    },
+    "accent_dist_top5": [
+      [
+        "",
+        40
+      ],
+      [
+        "United States English",
+        25
+      ],
+      [
+        "England English",
+        12
+      ],
+      [
+        "Canadian English",
+        5
+      ],
+      [
+        "India and South Asia (India, Pakistan, Sri Lanka)",
+        2
+      ]
+    ],
+    "gender_dist": {
+      "male_masculine": 39,
+      "female_feminine": 13,
+      "": 48
+    }
+  },
+  "R2_checks": {
+    "subtask_dist": {
+      "vowel_x_onset": 50,
+      "onset_x_coda": 50
+    },
+    "label_dist": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "voice_dist": {
+      "Samantha": 25,
+      "Daniel": 25,
+      "Karen": 25,
+      "Moira": 25
+    },
+    "active_decisions": {
+      "vowel": 50,
+      "onset": 100,
+      "coda": 50,
+      "consonant": 150,
+      "total": 200
+    }
+  },
+  "R3_checks": {
+    "length_dist": {
+      "2w": 25,
+      "3w": 25,
+      "4w": 25,
+      "5w": 25
+    },
+    "dual_asr_exact_count": 97,
+    "voice_dist": {
+      "Samantha": 28,
+      "Moira": 28,
+      "Daniel": 19,
+      "Karen": 25
+    },
+    "total_words": 350
+  },
+  "R4_checks": {
+    "tone_n": 50,
+    "tone_total_syllables": 200,
+    "chord_n": 25,
+    "chord_label_dist": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6
+    },
+    "chord_qualities": {
+      "": 25
+    },
+    "melody_n": 25,
+    "melody_total_notes": 172,
+    "melody_len_dist": {
+      "4": 7,
+      "6": 6,
+      "8": 6,
+      "10": 6
+    }
+  },
+  "Drawing_checks": {
+    "D1_n": 60,
+    "D1_unique_words": 60,
+    "D1_syllable_dist": {
+      "1syl": 20,
+      "2syl": 20,
+      "3syl": 20
+    },
+    "D1_R1_word_overlap": [],
+    "D2_n": 20,
+    "D2_len_dist": {
+      "2w": 5,
+      "3w": 5,
+      "4w": 5,
+      "5w": 5
+    },
+    "D2_total_words": 70,
+    "D3_n": 20,
+    "D3_len_dist": {
+      "12notes": 5,
+      "16notes": 5,
+      "4notes": 5,
+      "8notes": 5
+    },
+    "D3_total_notes": 200
+  },
+  "leakage_and_files": {
+    "missing_pngs": [],
+    "local_items_not_generated_yet": 250,
+    "non_opaque_pngs": [],
+    "duplicate_ids": []
+  },
+  "sha256": {
+    "voicebench_500.json": "651c578d59fad5593a655d6dd9bacc5f23851e926244061f52e476971ddb66b0"
+  }
+}

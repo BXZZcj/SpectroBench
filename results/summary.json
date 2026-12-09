@@ -1,0 +1,3567 @@
+{
+  "models": {
+    "gemini-4-neon": {
+      "model_versions": [
+        "gemini-4-neon"
+      ],
+      "total_ok_calls": 825,
+      "read_draw_tt_pos_count": 278,
+      "billing_sources": [
+        "None",
+        "gemini_chat",
+        "oai_chat"
+      ],
+      "median_read_think_tokens": 0.0,
+      "reading": {
+        "R1_open": {
+          "k": 11,
+          "n": 100,
+          "acc": 0.11,
+          "ci95": [
+            0.0625,
+            0.1863
+          ],
+          "valid_n": 98,
+          "valid_rate": 0.98,
+          "mean_s": 111.2,
+          "mean_think_tok": 3205.9,
+          "by_subtask": {
+            "1syl": {
+              "k": 3,
+              "n": 34,
+              "acc": 0.0882
+            },
+            "2syl": {
+              "k": 5,
+              "n": 33,
+              "acc": 0.1515
+            },
+            "3syl": {
+              "k": 3,
+              "n": 33,
+              "acc": 0.0909
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 11,
+              "n": 100,
+              "acc": 0.11
+            }
+          }
+        },
+        "R1_mc10": {
+          "k": 76,
+          "n": 100,
+          "acc": 0.76,
+          "ci95": [
+            0.6677,
+            0.8331
+          ],
+          "valid_n": 98,
+          "valid_rate": 0.98,
+          "mean_s": 40.8,
+          "mean_think_tok": 841.1,
+          "by_subtask": {
+            "1syl": {
+              "k": 28,
+              "n": 34,
+              "acc": 0.8235
+            },
+            "2syl": {
+              "k": 23,
+              "n": 33,
+              "acc": 0.697
+            },
+            "3syl": {
+              "k": 25,
+              "n": 33,
+              "acc": 0.7576
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 76,
+              "n": 100,
+              "acc": 0.76
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 7,
+            "vis_only_right": 69,
+            "txt_only_right": 1,
+            "both_wrong": 23,
+            "delta_pp": 68.0,
+            "mcnemar_p_2sided": 0.0,
+            "mcnemar_p_greater": 0.0
+          }
+        },
+        "R1_mc10_text_only": {
+          "k": 8,
+          "n": 100,
+          "acc": 0.08,
+          "ci95": [
+            0.0411,
+            0.15
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 4.7,
+          "mean_think_tok": 25.2,
+          "by_subtask": {
+            "1syl": {
+              "k": 4,
+              "n": 34,
+              "acc": 0.1176
+            },
+            "2syl": {
+              "k": 3,
+              "n": 33,
+              "acc": 0.0909
+            },
+            "3syl": {
+              "k": 1,
+              "n": 33,
+              "acc": 0.0303
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 8,
+              "n": 100,
+              "acc": 0.08
+            }
+          }
+        },
+        "R2": {
+          "k": 72,
+          "n": 100,
+          "acc": 0.72,
+          "ci95": [
+            0.6251,
+            0.7986
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 44.6,
+          "mean_think_tok": 3208.3,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 34,
+              "n": 50,
+              "acc": 0.68
+            },
+            "vowel_x_onset": {
+              "k": 38,
+              "n": 50,
+              "acc": 0.76
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 72,
+              "n": 100,
+              "acc": 0.72
+            }
+          },
+          "decisions": {
+            "vowel": {
+              "k": 44,
+              "n": 50,
+              "acc": 0.88,
+              "ci95": [
+                0.762,
+                0.9438
+              ],
+              "p_1sided": 0.0
+            },
+            "onset": {
+              "k": 86,
+              "n": 100,
+              "acc": 0.86
+            },
+            "coda": {
+              "k": 38,
+              "n": 50,
+              "acc": 0.76
+            },
+            "consonant": {
+              "k": 124,
+              "n": 150,
+              "acc": 0.8267,
+              "ci95": [
+                0.7581,
+                0.8789
+              ],
+              "p_1sided": 0.0
+            },
+            "all": {
+              "k": 168,
+              "n": 200,
+              "acc": 0.84,
+              "ci95": [
+                0.7829,
+                0.8843
+              ],
+              "p_1sided": 0.0
+            },
+            "paired_vowel_vs_onset_n50": {
+              "vowel_only": 6,
+              "onset_only": 5,
+              "mcnemar_p_2sided": 1.0
+            },
+            "paired_onset_vs_coda_n50": {
+              "onset_only": 9,
+              "coda_only": 4,
+              "mcnemar_p_2sided": 0.2668
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 21,
+            "vis_only_right": 51,
+            "txt_only_right": 6,
+            "both_wrong": 22,
+            "delta_pp": 45.0,
+            "mcnemar_p_2sided": 0.0,
+            "mcnemar_p_greater": 0.0
+          }
+        },
+        "R2_text_only": {
+          "k": 27,
+          "n": 100,
+          "acc": 0.27,
+          "ci95": [
+            0.1927,
+            0.3643
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 15.0,
+          "mean_think_tok": 246.0,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 11,
+              "n": 50,
+              "acc": 0.22
+            },
+            "vowel_x_onset": {
+              "k": 16,
+              "n": 50,
+              "acc": 0.32
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 27,
+              "n": 100,
+              "acc": 0.27
+            }
+          }
+        },
+        "R3": {
+          "n": 100,
+          "micro_wer": 0.9714,
+          "macro_wer": 1.0007,
+          "word_acc_1_minus_wer": 0.0286,
+          "exact_k": 1,
+          "exact_acc": 0.01,
+          "valid_rate": 1.0,
+          "by_subtask": {
+            "2w": {
+              "n": 25,
+              "micro_wer": 1.2,
+              "exact_acc": 0.0
+            },
+            "3w": {
+              "n": 25,
+              "micro_wer": 0.9467,
+              "exact_acc": 0.04
+            },
+            "4w": {
+              "n": 25,
+              "micro_wer": 0.92,
+              "exact_acc": 0.0
+            },
+            "5w": {
+              "n": 25,
+              "micro_wer": 0.936,
+              "exact_acc": 0.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "n": 100,
+              "micro_wer": 0.9714,
+              "exact_acc": 0.01
+            }
+          }
+        },
+        "R4_tone": {
+          "n_items": 50,
+          "tone_k": 158,
+          "tone_n": 200,
+          "per_tone_acc": 0.79,
+          "ci95": [
+            0.7284,
+            0.8407
+          ],
+          "exact_seq_k": 30,
+          "exact_seq_acc": 0.6,
+          "valid_rate": 1.0,
+          "by_split": {
+            "all": {
+              "k": 158,
+              "n": 200,
+              "acc": 0.79
+            }
+          }
+        },
+        "R4_chord": {
+          "k": 25,
+          "n": 25,
+          "acc": 1.0,
+          "ci95": [
+            0.8668,
+            1.0
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 17.8,
+          "mean_think_tok": 1347.0,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 25,
+              "n": 25,
+              "acc": 1.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 25,
+              "n": 25,
+              "acc": 1.0
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 25,
+            "both_right": 7,
+            "vis_only_right": 18,
+            "txt_only_right": 0,
+            "both_wrong": 0,
+            "delta_pp": 72.0,
+            "mcnemar_p_2sided": 8e-06,
+            "mcnemar_p_greater": 4e-06
+          }
+        },
+        "R4_chord_text_only": {
+          "k": 7,
+          "n": 25,
+          "acc": 0.28,
+          "ci95": [
+            0.1428,
+            0.4758
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 5.8,
+          "mean_think_tok": 129.7,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 7,
+              "n": 25,
+              "acc": 0.28
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 7,
+              "n": 25,
+              "acc": 0.28
+            }
+          }
+        },
+        "R4_melody": {
+          "n_items": 25,
+          "note_k": 172,
+          "note_n": 172,
+          "per_note_acc": 1.0,
+          "ci95": [
+            0.9782,
+            1.0
+          ],
+          "exact_seq_k": 25,
+          "exact_seq_acc": 1.0,
+          "valid_rate": 1.0,
+          "by_length": {
+            "10notes": {
+              "k": 60,
+              "n": 60,
+              "acc": 1.0
+            },
+            "4notes": {
+              "k": 28,
+              "n": 28,
+              "acc": 1.0
+            },
+            "6notes": {
+              "k": 36,
+              "n": 36,
+              "acc": 1.0
+            },
+            "8notes": {
+              "k": 48,
+              "n": 48,
+              "acc": 1.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 172,
+              "n": 172,
+              "acc": 1.0
+            }
+          }
+        },
+        "R4_macro": 0.93,
+        "Read_macro": 0.5097,
+        "Read_macro_by_split": {
+          "public": 0.0,
+          "private": 0.0
+        }
+      },
+      "drawing": {
+        "n_total": 100,
+        "ast_zero_dsp_pass": 100,
+        "ast_pass_rate": 1.0,
+        "exec_pass": 98,
+        "exec_pass_rate": 0.98,
+        "D1": {
+          "n": 60,
+          "whisper_exact_k": 37,
+          "whisper_exact_acc": 0.6167,
+          "whisper_ci95": [
+            0.4902,
+            0.7291
+          ],
+          "wav2vec2_exact_k": 30,
+          "wav2vec2_exact_acc": 0.5,
+          "wav2vec2_ci95": [
+            0.3774,
+            0.6226
+          ],
+          "dual_exact_k": 21,
+          "dual_exact_acc": 0.35,
+          "dual_ci95": [
+            0.2417,
+            0.4764
+          ],
+          "by_subtask": {
+            "1syl": {
+              "n": 20,
+              "whisper_acc": 0.5,
+              "wav2vec2_acc": 0.4,
+              "dual_acc": 0.2
+            },
+            "2syl": {
+              "n": 20,
+              "whisper_acc": 0.55,
+              "wav2vec2_acc": 0.5,
+              "dual_acc": 0.35
+            },
+            "3syl": {
+              "n": 20,
+              "whisper_acc": 0.8,
+              "wav2vec2_acc": 0.6,
+              "dual_acc": 0.5
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 12,
+              "whisper_acc": 0.75,
+              "wav2vec2_acc": 0.5,
+              "dual_acc": 0.4167
+            },
+            "public": {
+              "n": 48,
+              "whisper_acc": 0.5833,
+              "wav2vec2_acc": 0.5,
+              "dual_acc": 0.3333
+            }
+          }
+        },
+        "D2": {
+          "n": 20,
+          "whisper_micro_wer": 0.3286,
+          "wav2vec2_micro_wer": 0.5143,
+          "by_subtask": {
+            "2w": {
+              "n": 5,
+              "whisper_wer": 0.4,
+              "wav2vec2_wer": 0.4
+            },
+            "3w": {
+              "n": 5,
+              "whisper_wer": 0.2,
+              "wav2vec2_wer": 0.2
+            },
+            "4w": {
+              "n": 5,
+              "whisper_wer": 0.3,
+              "wav2vec2_wer": 0.5
+            },
+            "5w": {
+              "n": 5,
+              "whisper_wer": 0.4,
+              "wav2vec2_wer": 0.76
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 4,
+              "whisper_wer": 0.3571,
+              "wav2vec2_wer": 0.5
+            },
+            "public": {
+              "n": 16,
+              "whisper_wer": 0.3214,
+              "wav2vec2_wer": 0.5179
+            }
+          }
+        },
+        "D3": {
+          "n_melodies": 20,
+          "notes_within_50c_k": 200,
+          "notes_total": 200,
+          "pct_within_50c": 1.0,
+          "ci95": [
+            0.9812,
+            1.0
+          ],
+          "mean_mae_cents": 1.68,
+          "mean_contour_r": 1.0,
+          "by_subtask": {
+            "12notes": {
+              "k": 60,
+              "n": 60,
+              "pct_within_50c": 1.0
+            },
+            "16notes": {
+              "k": 80,
+              "n": 80,
+              "pct_within_50c": 1.0
+            },
+            "4notes": {
+              "k": 20,
+              "n": 20,
+              "pct_within_50c": 1.0
+            },
+            "8notes": {
+              "k": 40,
+              "n": 40,
+              "pct_within_50c": 1.0
+            }
+          },
+          "by_split": {
+            "private": {
+              "k": 40,
+              "n": 40,
+              "pct_within_50c": 1.0
+            },
+            "public": {
+              "k": 160,
+              "n": 160,
+              "pct_within_50c": 1.0
+            }
+          }
+        },
+        "Draw_macro": 0.7123,
+        "Draw_macro_by_split": {
+          "public": 0.7073,
+          "private": 0.7321
+        }
+      }
+    },
+    "gpt-6.2-astra": {
+      "model_versions": [
+        "gpt-6.2-astra",
+        "gpt-6.2-astra-2026-11-17"
+      ],
+      "total_ok_calls": 825,
+      "read_draw_tt_pos_count": 550,
+      "billing_sources": [
+        "None"
+      ],
+      "median_read_think_tokens": 295.0,
+      "reading": {
+        "R1_open": {
+          "k": 6,
+          "n": 100,
+          "acc": 0.06,
+          "ci95": [
+            0.0278,
+            0.1248
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 24.0,
+          "mean_think_tok": 554.2,
+          "by_subtask": {
+            "1syl": {
+              "k": 2,
+              "n": 34,
+              "acc": 0.0588
+            },
+            "2syl": {
+              "k": 2,
+              "n": 33,
+              "acc": 0.0606
+            },
+            "3syl": {
+              "k": 2,
+              "n": 33,
+              "acc": 0.0606
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 6,
+              "n": 100,
+              "acc": 0.06
+            }
+          }
+        },
+        "R1_mc10": {
+          "k": 73,
+          "n": 100,
+          "acc": 0.73,
+          "ci95": [
+            0.6357,
+            0.8073
+          ],
+          "valid_n": 99,
+          "valid_rate": 0.99,
+          "mean_s": 15.2,
+          "mean_think_tok": 296.7,
+          "by_subtask": {
+            "1syl": {
+              "k": 24,
+              "n": 34,
+              "acc": 0.7059
+            },
+            "2syl": {
+              "k": 26,
+              "n": 33,
+              "acc": 0.7879
+            },
+            "3syl": {
+              "k": 23,
+              "n": 33,
+              "acc": 0.697
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 73,
+              "n": 100,
+              "acc": 0.73
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 7,
+            "vis_only_right": 66,
+            "txt_only_right": 1,
+            "both_wrong": 26,
+            "delta_pp": 65.0,
+            "mcnemar_p_2sided": 0.0,
+            "mcnemar_p_greater": 0.0
+          }
+        },
+        "R1_mc10_text_only": {
+          "k": 8,
+          "n": 100,
+          "acc": 0.08,
+          "ci95": [
+            0.0411,
+            0.15
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 2.4,
+          "mean_think_tok": 0.3,
+          "by_subtask": {
+            "1syl": {
+              "k": 2,
+              "n": 34,
+              "acc": 0.0588
+            },
+            "2syl": {
+              "k": 3,
+              "n": 33,
+              "acc": 0.0909
+            },
+            "3syl": {
+              "k": 3,
+              "n": 33,
+              "acc": 0.0909
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 8,
+              "n": 100,
+              "acc": 0.08
+            }
+          }
+        },
+        "R2": {
+          "k": 68,
+          "n": 100,
+          "acc": 0.68,
+          "ci95": [
+            0.5834,
+            0.7633
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 15.9,
+          "mean_think_tok": 118.0,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 31,
+              "n": 50,
+              "acc": 0.62
+            },
+            "vowel_x_onset": {
+              "k": 37,
+              "n": 50,
+              "acc": 0.74
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 68,
+              "n": 100,
+              "acc": 0.68
+            }
+          },
+          "decisions": {
+            "vowel": {
+              "k": 46,
+              "n": 50,
+              "acc": 0.92,
+              "ci95": [
+                0.8116,
+                0.9685
+              ],
+              "p_1sided": 0.0
+            },
+            "onset": {
+              "k": 80,
+              "n": 100,
+              "acc": 0.8
+            },
+            "coda": {
+              "k": 39,
+              "n": 50,
+              "acc": 0.78
+            },
+            "consonant": {
+              "k": 119,
+              "n": 150,
+              "acc": 0.7933,
+              "ci95": [
+                0.7216,
+                0.8504
+              ],
+              "p_1sided": 0.0
+            },
+            "all": {
+              "k": 165,
+              "n": 200,
+              "acc": 0.825,
+              "ci95": [
+                0.7664,
+                0.8714
+              ],
+              "p_1sided": 0.0
+            },
+            "paired_vowel_vs_onset_n50": {
+              "vowel_only": 9,
+              "onset_only": 4,
+              "mcnemar_p_2sided": 0.2668
+            },
+            "paired_onset_vs_coda_n50": {
+              "onset_only": 8,
+              "coda_only": 8,
+              "mcnemar_p_2sided": 1.0
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 17,
+            "vis_only_right": 51,
+            "txt_only_right": 5,
+            "both_wrong": 27,
+            "delta_pp": 46.0,
+            "mcnemar_p_2sided": 0.0,
+            "mcnemar_p_greater": 0.0
+          }
+        },
+        "R2_text_only": {
+          "k": 22,
+          "n": 100,
+          "acc": 0.22,
+          "ci95": [
+            0.15,
+            0.3107
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 7.8,
+          "mean_think_tok": 0.3,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 9,
+              "n": 50,
+              "acc": 0.18
+            },
+            "vowel_x_onset": {
+              "k": 13,
+              "n": 50,
+              "acc": 0.26
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 22,
+              "n": 100,
+              "acc": 0.22
+            }
+          }
+        },
+        "R3": {
+          "n": 100,
+          "micro_wer": 0.9229,
+          "macro_wer": 0.9313,
+          "word_acc_1_minus_wer": 0.0771,
+          "exact_k": 1,
+          "exact_acc": 0.01,
+          "valid_rate": 1.0,
+          "by_subtask": {
+            "2w": {
+              "n": 25,
+              "micro_wer": 1.0,
+              "exact_acc": 0.0
+            },
+            "3w": {
+              "n": 25,
+              "micro_wer": 0.8933,
+              "exact_acc": 0.04
+            },
+            "4w": {
+              "n": 25,
+              "micro_wer": 0.92,
+              "exact_acc": 0.0
+            },
+            "5w": {
+              "n": 25,
+              "micro_wer": 0.912,
+              "exact_acc": 0.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "n": 100,
+              "micro_wer": 0.9229,
+              "exact_acc": 0.01
+            }
+          }
+        },
+        "R4_tone": {
+          "n_items": 50,
+          "tone_k": 133,
+          "tone_n": 200,
+          "per_tone_acc": 0.665,
+          "ci95": [
+            0.597,
+            0.7268
+          ],
+          "exact_seq_k": 12,
+          "exact_seq_acc": 0.24,
+          "valid_rate": 1.0,
+          "by_split": {
+            "all": {
+              "k": 133,
+              "n": 200,
+              "acc": 0.665
+            }
+          }
+        },
+        "R4_chord": {
+          "k": 25,
+          "n": 25,
+          "acc": 1.0,
+          "ci95": [
+            0.8668,
+            1.0
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 4.8,
+          "mean_think_tok": 19.3,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 25,
+              "n": 25,
+              "acc": 1.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 25,
+              "n": 25,
+              "acc": 1.0
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 25,
+            "both_right": 8,
+            "vis_only_right": 17,
+            "txt_only_right": 0,
+            "both_wrong": 0,
+            "delta_pp": 68.0,
+            "mcnemar_p_2sided": 1.5e-05,
+            "mcnemar_p_greater": 8e-06
+          }
+        },
+        "R4_chord_text_only": {
+          "k": 8,
+          "n": 25,
+          "acc": 0.32,
+          "ci95": [
+            0.1721,
+            0.5159
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 2.0,
+          "mean_think_tok": 0.1,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 8,
+              "n": 25,
+              "acc": 0.32
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 8,
+              "n": 25,
+              "acc": 0.32
+            }
+          }
+        },
+        "R4_melody": {
+          "n_items": 25,
+          "note_k": 172,
+          "note_n": 172,
+          "per_note_acc": 1.0,
+          "ci95": [
+            0.9782,
+            1.0
+          ],
+          "exact_seq_k": 25,
+          "exact_seq_acc": 1.0,
+          "valid_rate": 1.0,
+          "by_length": {
+            "10notes": {
+              "k": 60,
+              "n": 60,
+              "acc": 1.0
+            },
+            "4notes": {
+              "k": 28,
+              "n": 28,
+              "acc": 1.0
+            },
+            "6notes": {
+              "k": 36,
+              "n": 36,
+              "acc": 1.0
+            },
+            "8notes": {
+              "k": 48,
+              "n": 48,
+              "acc": 1.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 172,
+              "n": 172,
+              "acc": 1.0
+            }
+          }
+        },
+        "R4_macro": 0.8883,
+        "Read_macro": 0.4871,
+        "Read_macro_by_split": {
+          "public": 0.0,
+          "private": 0.0
+        }
+      },
+      "drawing": {
+        "n_total": 100,
+        "ast_zero_dsp_pass": 100,
+        "ast_pass_rate": 1.0,
+        "exec_pass": 98,
+        "exec_pass_rate": 0.98,
+        "D1": {
+          "n": 60,
+          "whisper_exact_k": 34,
+          "whisper_exact_acc": 0.5667,
+          "whisper_ci95": [
+            0.441,
+            0.6843
+          ],
+          "wav2vec2_exact_k": 34,
+          "wav2vec2_exact_acc": 0.5667,
+          "wav2vec2_ci95": [
+            0.441,
+            0.6843
+          ],
+          "dual_exact_k": 18,
+          "dual_exact_acc": 0.3,
+          "dual_ci95": [
+            0.199,
+            0.4251
+          ],
+          "by_subtask": {
+            "1syl": {
+              "n": 20,
+              "whisper_acc": 0.45,
+              "wav2vec2_acc": 0.45,
+              "dual_acc": 0.2
+            },
+            "2syl": {
+              "n": 20,
+              "whisper_acc": 0.45,
+              "wav2vec2_acc": 0.75,
+              "dual_acc": 0.3
+            },
+            "3syl": {
+              "n": 20,
+              "whisper_acc": 0.8,
+              "wav2vec2_acc": 0.5,
+              "dual_acc": 0.4
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 12,
+              "whisper_acc": 0.5,
+              "wav2vec2_acc": 0.4167,
+              "dual_acc": 0.0833
+            },
+            "public": {
+              "n": 48,
+              "whisper_acc": 0.5833,
+              "wav2vec2_acc": 0.6042,
+              "dual_acc": 0.3542
+            }
+          }
+        },
+        "D2": {
+          "n": 20,
+          "whisper_micro_wer": 0.2286,
+          "wav2vec2_micro_wer": 0.3,
+          "by_subtask": {
+            "2w": {
+              "n": 5,
+              "whisper_wer": 0.1,
+              "wav2vec2_wer": 0.2
+            },
+            "3w": {
+              "n": 5,
+              "whisper_wer": 0.2,
+              "wav2vec2_wer": 0.2
+            },
+            "4w": {
+              "n": 5,
+              "whisper_wer": 0.1,
+              "wav2vec2_wer": 0.4
+            },
+            "5w": {
+              "n": 5,
+              "whisper_wer": 0.4,
+              "wav2vec2_wer": 0.32
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 4,
+              "whisper_wer": 0.0714,
+              "wav2vec2_wer": 0.2857
+            },
+            "public": {
+              "n": 16,
+              "whisper_wer": 0.2679,
+              "wav2vec2_wer": 0.3036
+            }
+          }
+        },
+        "D3": {
+          "n_melodies": 20,
+          "notes_within_50c_k": 200,
+          "notes_total": 200,
+          "pct_within_50c": 1.0,
+          "ci95": [
+            0.9812,
+            1.0
+          ],
+          "mean_mae_cents": 2.23,
+          "mean_contour_r": 0.9999,
+          "by_subtask": {
+            "12notes": {
+              "k": 60,
+              "n": 60,
+              "pct_within_50c": 1.0
+            },
+            "16notes": {
+              "k": 80,
+              "n": 80,
+              "pct_within_50c": 1.0
+            },
+            "4notes": {
+              "k": 20,
+              "n": 20,
+              "pct_within_50c": 1.0
+            },
+            "8notes": {
+              "k": 40,
+              "n": 40,
+              "pct_within_50c": 1.0
+            }
+          },
+          "by_split": {
+            "private": {
+              "k": 40,
+              "n": 40,
+              "pct_within_50c": 1.0
+            },
+            "public": {
+              "k": 160,
+              "n": 160,
+              "pct_within_50c": 1.0
+            }
+          }
+        },
+        "Draw_macro": 0.7675,
+        "Draw_macro_by_split": {
+          "public": 0.7693,
+          "private": 0.7599
+        }
+      }
+    },
+    "gemini-4-carbon": {
+      "model_versions": [
+        "gemini-4-carbon"
+      ],
+      "total_ok_calls": 825,
+      "read_draw_tt_pos_count": 64,
+      "billing_sources": [
+        "None",
+        "gemini_chat",
+        "oai_chat"
+      ],
+      "median_read_think_tokens": 0.0,
+      "reading": {
+        "R1_open": {
+          "k": 6,
+          "n": 100,
+          "acc": 0.06,
+          "ci95": [
+            0.0278,
+            0.1248
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 76.7,
+          "mean_think_tok": 1538.4,
+          "by_subtask": {
+            "1syl": {
+              "k": 1,
+              "n": 34,
+              "acc": 0.0294
+            },
+            "2syl": {
+              "k": 2,
+              "n": 33,
+              "acc": 0.0606
+            },
+            "3syl": {
+              "k": 3,
+              "n": 33,
+              "acc": 0.0909
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 6,
+              "n": 100,
+              "acc": 0.06
+            }
+          }
+        },
+        "R1_mc10": {
+          "k": 71,
+          "n": 100,
+          "acc": 0.71,
+          "ci95": [
+            0.6146,
+            0.7899
+          ],
+          "valid_n": 99,
+          "valid_rate": 0.99,
+          "mean_s": 33.4,
+          "mean_think_tok": 482.0,
+          "by_subtask": {
+            "1syl": {
+              "k": 24,
+              "n": 34,
+              "acc": 0.7059
+            },
+            "2syl": {
+              "k": 28,
+              "n": 33,
+              "acc": 0.8485
+            },
+            "3syl": {
+              "k": 19,
+              "n": 33,
+              "acc": 0.5758
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 71,
+              "n": 100,
+              "acc": 0.71
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 3,
+            "vis_only_right": 68,
+            "txt_only_right": 3,
+            "both_wrong": 26,
+            "delta_pp": 65.0,
+            "mcnemar_p_2sided": 0.0,
+            "mcnemar_p_greater": 0.0
+          }
+        },
+        "R1_mc10_text_only": {
+          "k": 6,
+          "n": 100,
+          "acc": 0.06,
+          "ci95": [
+            0.0278,
+            0.1248
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 7.5,
+          "mean_think_tok": 2.7,
+          "by_subtask": {
+            "1syl": {
+              "k": 2,
+              "n": 34,
+              "acc": 0.0588
+            },
+            "2syl": {
+              "k": 2,
+              "n": 33,
+              "acc": 0.0606
+            },
+            "3syl": {
+              "k": 2,
+              "n": 33,
+              "acc": 0.0606
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 6,
+              "n": 100,
+              "acc": 0.06
+            }
+          }
+        },
+        "R2": {
+          "k": 61,
+          "n": 100,
+          "acc": 0.61,
+          "ci95": [
+            0.512,
+            0.6998
+          ],
+          "valid_n": 99,
+          "valid_rate": 0.99,
+          "mean_s": 28.6,
+          "mean_think_tok": 162.2,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 30,
+              "n": 50,
+              "acc": 0.6
+            },
+            "vowel_x_onset": {
+              "k": 31,
+              "n": 50,
+              "acc": 0.62
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 61,
+              "n": 100,
+              "acc": 0.61
+            }
+          },
+          "decisions": {
+            "vowel": {
+              "k": 37,
+              "n": 50,
+              "acc": 0.74,
+              "ci95": [
+                0.6045,
+                0.8413
+              ],
+              "p_1sided": 0.000468
+            },
+            "onset": {
+              "k": 80,
+              "n": 100,
+              "acc": 0.8
+            },
+            "coda": {
+              "k": 37,
+              "n": 50,
+              "acc": 0.74
+            },
+            "consonant": {
+              "k": 117,
+              "n": 150,
+              "acc": 0.78,
+              "ci95": [
+                0.7072,
+                0.8388
+              ],
+              "p_1sided": 0.0
+            },
+            "all": {
+              "k": 154,
+              "n": 200,
+              "acc": 0.77,
+              "ci95": [
+                0.7069,
+                0.8229
+              ],
+              "p_1sided": 0.0
+            },
+            "paired_vowel_vs_onset_n50": {
+              "vowel_only": 6,
+              "onset_only": 10,
+              "mcnemar_p_2sided": 0.4545
+            },
+            "paired_onset_vs_coda_n50": {
+              "onset_only": 9,
+              "coda_only": 7,
+              "mcnemar_p_2sided": 0.8036
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 16,
+            "vis_only_right": 45,
+            "txt_only_right": 8,
+            "both_wrong": 31,
+            "delta_pp": 37.0,
+            "mcnemar_p_2sided": 0.0,
+            "mcnemar_p_greater": 0.0
+          }
+        },
+        "R2_text_only": {
+          "k": 24,
+          "n": 100,
+          "acc": 0.24,
+          "ci95": [
+            0.1669,
+            0.3323
+          ],
+          "valid_n": 99,
+          "valid_rate": 0.99,
+          "mean_s": 36.8,
+          "mean_think_tok": 38.4,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 11,
+              "n": 50,
+              "acc": 0.22
+            },
+            "vowel_x_onset": {
+              "k": 13,
+              "n": 50,
+              "acc": 0.26
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 24,
+              "n": 100,
+              "acc": 0.24
+            }
+          }
+        },
+        "R3": {
+          "n": 100,
+          "micro_wer": 0.9857,
+          "macro_wer": 1.0118,
+          "word_acc_1_minus_wer": 0.0143,
+          "exact_k": 1,
+          "exact_acc": 0.01,
+          "valid_rate": 1.0,
+          "by_subtask": {
+            "2w": {
+              "n": 25,
+              "micro_wer": 1.22,
+              "exact_acc": 0.0
+            },
+            "3w": {
+              "n": 25,
+              "micro_wer": 0.8933,
+              "exact_acc": 0.04
+            },
+            "4w": {
+              "n": 25,
+              "micro_wer": 0.99,
+              "exact_acc": 0.0
+            },
+            "5w": {
+              "n": 25,
+              "micro_wer": 0.944,
+              "exact_acc": 0.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "n": 100,
+              "micro_wer": 0.9857,
+              "exact_acc": 0.01
+            }
+          }
+        },
+        "R4_tone": {
+          "n_items": 50,
+          "tone_k": 141,
+          "tone_n": 200,
+          "per_tone_acc": 0.705,
+          "ci95": [
+            0.6384,
+            0.7639
+          ],
+          "exact_seq_k": 22,
+          "exact_seq_acc": 0.44,
+          "valid_rate": 1.0,
+          "by_split": {
+            "all": {
+              "k": 141,
+              "n": 200,
+              "acc": 0.705
+            }
+          }
+        },
+        "R4_chord": {
+          "k": 24,
+          "n": 25,
+          "acc": 0.96,
+          "ci95": [
+            0.8046,
+            0.9929
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 21.5,
+          "mean_think_tok": 0.0,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 24,
+              "n": 25,
+              "acc": 0.96
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 24,
+              "n": 25,
+              "acc": 0.96
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 25,
+            "both_right": 7,
+            "vis_only_right": 17,
+            "txt_only_right": 1,
+            "both_wrong": 0,
+            "delta_pp": 64.0,
+            "mcnemar_p_2sided": 0.000145,
+            "mcnemar_p_greater": 7.2e-05
+          }
+        },
+        "R4_chord_text_only": {
+          "k": 8,
+          "n": 25,
+          "acc": 0.32,
+          "ci95": [
+            0.1721,
+            0.5159
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 7.7,
+          "mean_think_tok": 0.0,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 8,
+              "n": 25,
+              "acc": 0.32
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 8,
+              "n": 25,
+              "acc": 0.32
+            }
+          }
+        },
+        "R4_melody": {
+          "n_items": 25,
+          "note_k": 172,
+          "note_n": 172,
+          "per_note_acc": 1.0,
+          "ci95": [
+            0.9782,
+            1.0
+          ],
+          "exact_seq_k": 25,
+          "exact_seq_acc": 1.0,
+          "valid_rate": 1.0,
+          "by_length": {
+            "10notes": {
+              "k": 60,
+              "n": 60,
+              "acc": 1.0
+            },
+            "4notes": {
+              "k": 28,
+              "n": 28,
+              "acc": 1.0
+            },
+            "6notes": {
+              "k": 36,
+              "n": 36,
+              "acc": 1.0
+            },
+            "8notes": {
+              "k": 48,
+              "n": 48,
+              "acc": 1.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 172,
+              "n": 172,
+              "acc": 1.0
+            }
+          }
+        },
+        "R4_macro": 0.8883,
+        "Read_macro": 0.4565,
+        "Read_macro_by_split": {
+          "public": 0.0,
+          "private": 0.0
+        }
+      },
+      "drawing": {
+        "n_total": 100,
+        "ast_zero_dsp_pass": 100,
+        "ast_pass_rate": 1.0,
+        "exec_pass": 99,
+        "exec_pass_rate": 0.99,
+        "D1": {
+          "n": 60,
+          "whisper_exact_k": 31,
+          "whisper_exact_acc": 0.5167,
+          "whisper_ci95": [
+            0.3931,
+            0.6382
+          ],
+          "wav2vec2_exact_k": 30,
+          "wav2vec2_exact_acc": 0.5,
+          "wav2vec2_ci95": [
+            0.3774,
+            0.6226
+          ],
+          "dual_exact_k": 20,
+          "dual_exact_acc": 0.3333,
+          "dual_ci95": [
+            0.2273,
+            0.4594
+          ],
+          "by_subtask": {
+            "1syl": {
+              "n": 20,
+              "whisper_acc": 0.35,
+              "wav2vec2_acc": 0.45,
+              "dual_acc": 0.25
+            },
+            "2syl": {
+              "n": 20,
+              "whisper_acc": 0.65,
+              "wav2vec2_acc": 0.6,
+              "dual_acc": 0.45
+            },
+            "3syl": {
+              "n": 20,
+              "whisper_acc": 0.55,
+              "wav2vec2_acc": 0.45,
+              "dual_acc": 0.3
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 12,
+              "whisper_acc": 0.4167,
+              "wav2vec2_acc": 0.5,
+              "dual_acc": 0.25
+            },
+            "public": {
+              "n": 48,
+              "whisper_acc": 0.5417,
+              "wav2vec2_acc": 0.5,
+              "dual_acc": 0.3542
+            }
+          }
+        },
+        "D2": {
+          "n": 20,
+          "whisper_micro_wer": 0.5857,
+          "wav2vec2_micro_wer": 0.6,
+          "by_subtask": {
+            "2w": {
+              "n": 5,
+              "whisper_wer": 0.7,
+              "wav2vec2_wer": 0.4
+            },
+            "3w": {
+              "n": 5,
+              "whisper_wer": 0.4667,
+              "wav2vec2_wer": 0.4667
+            },
+            "4w": {
+              "n": 5,
+              "whisper_wer": 0.8,
+              "wav2vec2_wer": 0.45
+            },
+            "5w": {
+              "n": 5,
+              "whisper_wer": 0.44,
+              "wav2vec2_wer": 0.88
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 4,
+              "whisper_wer": 0.5,
+              "wav2vec2_wer": 0.5714
+            },
+            "public": {
+              "n": 16,
+              "whisper_wer": 0.6071,
+              "wav2vec2_wer": 0.6071
+            }
+          }
+        },
+        "D3": {
+          "n_melodies": 20,
+          "notes_within_50c_k": 200,
+          "notes_total": 200,
+          "pct_within_50c": 1.0,
+          "ci95": [
+            0.9812,
+            1.0
+          ],
+          "mean_mae_cents": 1.41,
+          "mean_contour_r": 1.0,
+          "by_subtask": {
+            "12notes": {
+              "k": 60,
+              "n": 60,
+              "pct_within_50c": 1.0
+            },
+            "16notes": {
+              "k": 80,
+              "n": 80,
+              "pct_within_50c": 1.0
+            },
+            "4notes": {
+              "k": 20,
+              "n": 20,
+              "pct_within_50c": 1.0
+            },
+            "8notes": {
+              "k": 40,
+              "n": 40,
+              "pct_within_50c": 1.0
+            }
+          },
+          "by_split": {
+            "private": {
+              "k": 40,
+              "n": 40,
+              "pct_within_50c": 1.0
+            },
+            "public": {
+              "k": 160,
+              "n": 160,
+              "pct_within_50c": 1.0
+            }
+          }
+        },
+        "Draw_macro": 0.6385,
+        "Draw_macro_by_split": {
+          "public": 0.6379,
+          "private": 0.6409
+        }
+      }
+    },
+    "claude-opus-5-5": {
+      "model_versions": [
+        "claude-opus-5-5"
+      ],
+      "total_ok_calls": 825,
+      "read_draw_tt_pos_count": 600,
+      "billing_sources": [
+        "None"
+      ],
+      "median_read_think_tokens": 603.0,
+      "reading": {
+        "R1_open": {
+          "k": 6,
+          "n": 100,
+          "acc": 0.06,
+          "ci95": [
+            0.0278,
+            0.1248
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 27.9,
+          "mean_think_tok": 1038.2,
+          "by_subtask": {
+            "1syl": {
+              "k": 1,
+              "n": 34,
+              "acc": 0.0294
+            },
+            "2syl": {
+              "k": 4,
+              "n": 33,
+              "acc": 0.1212
+            },
+            "3syl": {
+              "k": 1,
+              "n": 33,
+              "acc": 0.0303
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 6,
+              "n": 100,
+              "acc": 0.06
+            }
+          }
+        },
+        "R1_mc10": {
+          "k": 64,
+          "n": 100,
+          "acc": 0.64,
+          "ci95": [
+            0.5424,
+            0.7273
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 21.3,
+          "mean_think_tok": 528.7,
+          "by_subtask": {
+            "1syl": {
+              "k": 22,
+              "n": 34,
+              "acc": 0.6471
+            },
+            "2syl": {
+              "k": 23,
+              "n": 33,
+              "acc": 0.697
+            },
+            "3syl": {
+              "k": 19,
+              "n": 33,
+              "acc": 0.5758
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 64,
+              "n": 100,
+              "acc": 0.64
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 7,
+            "vis_only_right": 57,
+            "txt_only_right": 3,
+            "both_wrong": 33,
+            "delta_pp": 54.0,
+            "mcnemar_p_2sided": 0.0,
+            "mcnemar_p_greater": 0.0
+          }
+        },
+        "R1_mc10_text_only": {
+          "k": 10,
+          "n": 100,
+          "acc": 0.1,
+          "ci95": [
+            0.0552,
+            0.1744
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 7.0,
+          "mean_think_tok": 28.5,
+          "by_subtask": {
+            "1syl": {
+              "k": 5,
+              "n": 34,
+              "acc": 0.1471
+            },
+            "2syl": {
+              "k": 4,
+              "n": 33,
+              "acc": 0.1212
+            },
+            "3syl": {
+              "k": 1,
+              "n": 33,
+              "acc": 0.0303
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 10,
+              "n": 100,
+              "acc": 0.1
+            }
+          }
+        },
+        "R2": {
+          "k": 58,
+          "n": 100,
+          "acc": 0.58,
+          "ci95": [
+            0.4821,
+            0.672
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 38.1,
+          "mean_think_tok": 361.5,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 26,
+              "n": 50,
+              "acc": 0.52
+            },
+            "vowel_x_onset": {
+              "k": 32,
+              "n": 50,
+              "acc": 0.64
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 58,
+              "n": 100,
+              "acc": 0.58
+            }
+          },
+          "decisions": {
+            "vowel": {
+              "k": 39,
+              "n": 50,
+              "acc": 0.78,
+              "ci95": [
+                0.6476,
+                0.8725
+              ],
+              "p_1sided": 4.5e-05
+            },
+            "onset": {
+              "k": 77,
+              "n": 100,
+              "acc": 0.77
+            },
+            "coda": {
+              "k": 33,
+              "n": 50,
+              "acc": 0.66
+            },
+            "consonant": {
+              "k": 110,
+              "n": 150,
+              "acc": 0.7333,
+              "ci95": [
+                0.6574,
+                0.7976
+              ],
+              "p_1sided": 0.0
+            },
+            "all": {
+              "k": 149,
+              "n": 200,
+              "acc": 0.745,
+              "ci95": [
+                0.6804,
+                0.8004
+              ],
+              "p_1sided": 0.0
+            },
+            "paired_vowel_vs_onset_n50": {
+              "vowel_only": 7,
+              "onset_only": 8,
+              "mcnemar_p_2sided": 1.0
+            },
+            "paired_onset_vs_coda_n50": {
+              "onset_only": 11,
+              "coda_only": 7,
+              "mcnemar_p_2sided": 0.4807
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 18,
+            "vis_only_right": 40,
+            "txt_only_right": 8,
+            "both_wrong": 34,
+            "delta_pp": 32.0,
+            "mcnemar_p_2sided": 3e-06,
+            "mcnemar_p_greater": 2e-06
+          }
+        },
+        "R2_text_only": {
+          "k": 26,
+          "n": 100,
+          "acc": 0.26,
+          "ci95": [
+            0.184,
+            0.3537
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 18.7,
+          "mean_think_tok": 44.4,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 13,
+              "n": 50,
+              "acc": 0.26
+            },
+            "vowel_x_onset": {
+              "k": 13,
+              "n": 50,
+              "acc": 0.26
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 26,
+              "n": 100,
+              "acc": 0.26
+            }
+          }
+        },
+        "R3": {
+          "n": 100,
+          "micro_wer": 0.9514,
+          "macro_wer": 0.975,
+          "word_acc_1_minus_wer": 0.0486,
+          "exact_k": 0,
+          "exact_acc": 0.0,
+          "valid_rate": 1.0,
+          "by_subtask": {
+            "2w": {
+              "n": 25,
+              "micro_wer": 1.14,
+              "exact_acc": 0.0
+            },
+            "3w": {
+              "n": 25,
+              "micro_wer": 0.92,
+              "exact_acc": 0.0
+            },
+            "4w": {
+              "n": 25,
+              "micro_wer": 0.92,
+              "exact_acc": 0.0
+            },
+            "5w": {
+              "n": 25,
+              "micro_wer": 0.92,
+              "exact_acc": 0.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "n": 100,
+              "micro_wer": 0.9514,
+              "exact_acc": 0.0
+            }
+          }
+        },
+        "R4_tone": {
+          "n_items": 50,
+          "tone_k": 140,
+          "tone_n": 200,
+          "per_tone_acc": 0.7,
+          "ci95": [
+            0.6332,
+            0.7593
+          ],
+          "exact_seq_k": 20,
+          "exact_seq_acc": 0.4,
+          "valid_rate": 1.0,
+          "by_split": {
+            "all": {
+              "k": 140,
+              "n": 200,
+              "acc": 0.7
+            }
+          }
+        },
+        "R4_chord": {
+          "k": 24,
+          "n": 25,
+          "acc": 0.96,
+          "ci95": [
+            0.8046,
+            0.9929
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 19.2,
+          "mean_think_tok": 541.2,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 24,
+              "n": 25,
+              "acc": 0.96
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 24,
+              "n": 25,
+              "acc": 0.96
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 25,
+            "both_right": 7,
+            "vis_only_right": 17,
+            "txt_only_right": 0,
+            "both_wrong": 1,
+            "delta_pp": 68.0,
+            "mcnemar_p_2sided": 1.5e-05,
+            "mcnemar_p_greater": 8e-06
+          }
+        },
+        "R4_chord_text_only": {
+          "k": 7,
+          "n": 25,
+          "acc": 0.28,
+          "ci95": [
+            0.1428,
+            0.4758
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 7.5,
+          "mean_think_tok": 61.1,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 7,
+              "n": 25,
+              "acc": 0.28
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 7,
+              "n": 25,
+              "acc": 0.28
+            }
+          }
+        },
+        "R4_melody": {
+          "n_items": 25,
+          "note_k": 172,
+          "note_n": 172,
+          "per_note_acc": 1.0,
+          "ci95": [
+            0.9782,
+            1.0
+          ],
+          "exact_seq_k": 25,
+          "exact_seq_acc": 1.0,
+          "valid_rate": 1.0,
+          "by_length": {
+            "10notes": {
+              "k": 60,
+              "n": 60,
+              "acc": 1.0
+            },
+            "4notes": {
+              "k": 28,
+              "n": 28,
+              "acc": 1.0
+            },
+            "6notes": {
+              "k": 36,
+              "n": 36,
+              "acc": 1.0
+            },
+            "8notes": {
+              "k": 48,
+              "n": 48,
+              "acc": 1.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 172,
+              "n": 172,
+              "acc": 1.0
+            }
+          }
+        },
+        "R4_macro": 0.8867,
+        "Read_macro": 0.4431,
+        "Read_macro_by_split": {
+          "public": 0.0,
+          "private": 0.0
+        }
+      },
+      "drawing": {
+        "n_total": 100,
+        "ast_zero_dsp_pass": 100,
+        "ast_pass_rate": 1.0,
+        "exec_pass": 99,
+        "exec_pass_rate": 0.99,
+        "D1": {
+          "n": 60,
+          "whisper_exact_k": 37,
+          "whisper_exact_acc": 0.6167,
+          "whisper_ci95": [
+            0.4902,
+            0.7291
+          ],
+          "wav2vec2_exact_k": 33,
+          "wav2vec2_exact_acc": 0.55,
+          "wav2vec2_ci95": [
+            0.4249,
+            0.6691
+          ],
+          "dual_exact_k": 23,
+          "dual_exact_acc": 0.3833,
+          "dual_ci95": [
+            0.2709,
+            0.5098
+          ],
+          "by_subtask": {
+            "1syl": {
+              "n": 20,
+              "whisper_acc": 0.4,
+              "wav2vec2_acc": 0.4,
+              "dual_acc": 0.15
+            },
+            "2syl": {
+              "n": 20,
+              "whisper_acc": 0.65,
+              "wav2vec2_acc": 0.65,
+              "dual_acc": 0.5
+            },
+            "3syl": {
+              "n": 20,
+              "whisper_acc": 0.8,
+              "wav2vec2_acc": 0.6,
+              "dual_acc": 0.5
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 12,
+              "whisper_acc": 0.5833,
+              "wav2vec2_acc": 0.5,
+              "dual_acc": 0.3333
+            },
+            "public": {
+              "n": 48,
+              "whisper_acc": 0.625,
+              "wav2vec2_acc": 0.5625,
+              "dual_acc": 0.3958
+            }
+          }
+        },
+        "D2": {
+          "n": 20,
+          "whisper_micro_wer": 0.3143,
+          "wav2vec2_micro_wer": 0.3857,
+          "by_subtask": {
+            "2w": {
+              "n": 5,
+              "whisper_wer": 0.2,
+              "wav2vec2_wer": 0.3
+            },
+            "3w": {
+              "n": 5,
+              "whisper_wer": 0.3333,
+              "wav2vec2_wer": 0.2
+            },
+            "4w": {
+              "n": 5,
+              "whisper_wer": 0.55,
+              "wav2vec2_wer": 0.5
+            },
+            "5w": {
+              "n": 5,
+              "whisper_wer": 0.16,
+              "wav2vec2_wer": 0.44
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 4,
+              "whisper_wer": 0.3571,
+              "wav2vec2_wer": 0.5
+            },
+            "public": {
+              "n": 16,
+              "whisper_wer": 0.3036,
+              "wav2vec2_wer": 0.3571
+            }
+          }
+        },
+        "D3": {
+          "n_melodies": 20,
+          "notes_within_50c_k": 200,
+          "notes_total": 200,
+          "pct_within_50c": 1.0,
+          "ci95": [
+            0.9812,
+            1.0
+          ],
+          "mean_mae_cents": 1.72,
+          "mean_contour_r": 1.0,
+          "by_subtask": {
+            "12notes": {
+              "k": 60,
+              "n": 60,
+              "pct_within_50c": 1.0
+            },
+            "16notes": {
+              "k": 80,
+              "n": 80,
+              "pct_within_50c": 1.0
+            },
+            "4notes": {
+              "k": 20,
+              "n": 20,
+              "pct_within_50c": 1.0
+            },
+            "8notes": {
+              "k": 40,
+              "n": 40,
+              "pct_within_50c": 1.0
+            }
+          },
+          "by_split": {
+            "private": {
+              "k": 40,
+              "n": 40,
+              "pct_within_50c": 1.0
+            },
+            "public": {
+              "k": 160,
+              "n": 160,
+              "pct_within_50c": 1.0
+            }
+          }
+        },
+        "Draw_macro": 0.7444,
+        "Draw_macro_by_split": {
+          "public": 0.7545,
+          "private": 0.7044
+        }
+      }
+    },
+    "minimax-m3": {
+      "model_versions": [
+        "MiniMax-M3"
+      ],
+      "total_ok_calls": 825,
+      "read_draw_tt_pos_count": 600,
+      "billing_sources": [
+        "oai_chat"
+      ],
+      "median_read_think_tokens": 12903.0,
+      "reading": {
+        "R1_open": {
+          "k": 0,
+          "n": 100,
+          "acc": 0.0,
+          "ci95": [
+            0.0,
+            0.037
+          ],
+          "valid_n": 45,
+          "valid_rate": 0.45,
+          "mean_s": 231.1,
+          "mean_think_tok": 20898.6,
+          "by_subtask": {
+            "1syl": {
+              "k": 0,
+              "n": 34,
+              "acc": 0.0
+            },
+            "2syl": {
+              "k": 0,
+              "n": 33,
+              "acc": 0.0
+            },
+            "3syl": {
+              "k": 0,
+              "n": 33,
+              "acc": 0.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 0,
+              "n": 100,
+              "acc": 0.0
+            }
+          }
+        },
+        "R1_mc10": {
+          "k": 26,
+          "n": 100,
+          "acc": 0.26,
+          "ci95": [
+            0.184,
+            0.3537
+          ],
+          "valid_n": 96,
+          "valid_rate": 0.96,
+          "mean_s": 133.2,
+          "mean_think_tok": 10949.0,
+          "by_subtask": {
+            "1syl": {
+              "k": 8,
+              "n": 34,
+              "acc": 0.2353
+            },
+            "2syl": {
+              "k": 10,
+              "n": 33,
+              "acc": 0.303
+            },
+            "3syl": {
+              "k": 8,
+              "n": 33,
+              "acc": 0.2424
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 26,
+              "n": 100,
+              "acc": 0.26
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 5,
+            "vis_only_right": 21,
+            "txt_only_right": 7,
+            "both_wrong": 67,
+            "delta_pp": 14.0,
+            "mcnemar_p_2sided": 0.012541,
+            "mcnemar_p_greater": 0.00627
+          }
+        },
+        "R1_mc10_text_only": {
+          "k": 12,
+          "n": 100,
+          "acc": 0.12,
+          "ci95": [
+            0.07,
+            0.1981
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 65.2,
+          "mean_think_tok": 904.5,
+          "by_subtask": {
+            "1syl": {
+              "k": 4,
+              "n": 34,
+              "acc": 0.1176
+            },
+            "2syl": {
+              "k": 6,
+              "n": 33,
+              "acc": 0.1818
+            },
+            "3syl": {
+              "k": 2,
+              "n": 33,
+              "acc": 0.0606
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 12,
+              "n": 100,
+              "acc": 0.12
+            }
+          }
+        },
+        "R2": {
+          "k": 40,
+          "n": 100,
+          "acc": 0.4,
+          "ci95": [
+            0.3094,
+            0.498
+          ],
+          "valid_n": 100,
+          "valid_rate": 1.0,
+          "mean_s": 92.6,
+          "mean_think_tok": 7379.1,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 19,
+              "n": 50,
+              "acc": 0.38
+            },
+            "vowel_x_onset": {
+              "k": 21,
+              "n": 50,
+              "acc": 0.42
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 40,
+              "n": 100,
+              "acc": 0.4
+            }
+          },
+          "decisions": {
+            "vowel": {
+              "k": 32,
+              "n": 50,
+              "acc": 0.64,
+              "ci95": [
+                0.5014,
+                0.7586
+              ],
+              "p_1sided": 0.032454
+            },
+            "onset": {
+              "k": 64,
+              "n": 100,
+              "acc": 0.64
+            },
+            "coda": {
+              "k": 32,
+              "n": 50,
+              "acc": 0.64
+            },
+            "consonant": {
+              "k": 96,
+              "n": 150,
+              "acc": 0.64,
+              "ci95": [
+                0.5606,
+                0.7124
+              ],
+              "p_1sided": 0.00038
+            },
+            "all": {
+              "k": 128,
+              "n": 200,
+              "acc": 0.64,
+              "ci95": [
+                0.5714,
+                0.7033
+              ],
+              "p_1sided": 4.6e-05
+            },
+            "paired_vowel_vs_onset_n50": {
+              "vowel_only": 11,
+              "onset_only": 12,
+              "mcnemar_p_2sided": 1.0
+            },
+            "paired_onset_vs_coda_n50": {
+              "onset_only": 12,
+              "coda_only": 13,
+              "mcnemar_p_2sided": 1.0
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 10,
+            "vis_only_right": 30,
+            "txt_only_right": 12,
+            "both_wrong": 48,
+            "delta_pp": 18.0,
+            "mcnemar_p_2sided": 0.007916,
+            "mcnemar_p_greater": 0.003958
+          }
+        },
+        "R2_text_only": {
+          "k": 22,
+          "n": 100,
+          "acc": 0.22,
+          "ci95": [
+            0.15,
+            0.3107
+          ],
+          "valid_n": 99,
+          "valid_rate": 0.99,
+          "mean_s": 80.4,
+          "mean_think_tok": 2985.5,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 12,
+              "n": 50,
+              "acc": 0.24
+            },
+            "vowel_x_onset": {
+              "k": 10,
+              "n": 50,
+              "acc": 0.2
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 22,
+              "n": 100,
+              "acc": 0.22
+            }
+          }
+        },
+        "R3": {
+          "n": 100,
+          "micro_wer": 1.0514,
+          "macro_wer": 1.073,
+          "word_acc_1_minus_wer": 0.0,
+          "exact_k": 0,
+          "exact_acc": 0.0,
+          "valid_rate": 0.38,
+          "by_subtask": {
+            "2w": {
+              "n": 25,
+              "micro_wer": 1.16,
+              "exact_acc": 0.0
+            },
+            "3w": {
+              "n": 25,
+              "micro_wer": 1.12,
+              "exact_acc": 0.0
+            },
+            "4w": {
+              "n": 25,
+              "micro_wer": 1.02,
+              "exact_acc": 0.0
+            },
+            "5w": {
+              "n": 25,
+              "micro_wer": 0.992,
+              "exact_acc": 0.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "n": 100,
+              "micro_wer": 1.0514,
+              "exact_acc": 0.0
+            }
+          }
+        },
+        "R4_tone": {
+          "n_items": 50,
+          "tone_k": 102,
+          "tone_n": 200,
+          "per_tone_acc": 0.51,
+          "ci95": [
+            0.4412,
+            0.5784
+          ],
+          "exact_seq_k": 10,
+          "exact_seq_acc": 0.2,
+          "valid_rate": 0.96,
+          "by_split": {
+            "all": {
+              "k": 102,
+              "n": 200,
+              "acc": 0.51
+            }
+          }
+        },
+        "R4_chord": {
+          "k": 16,
+          "n": 25,
+          "acc": 0.64,
+          "ci95": [
+            0.4452,
+            0.7975
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 180.9,
+          "mean_think_tok": 7953.7,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 16,
+              "n": 25,
+              "acc": 0.64
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 16,
+              "n": 25,
+              "acc": 0.64
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 25,
+            "both_right": 3,
+            "vis_only_right": 13,
+            "txt_only_right": 3,
+            "both_wrong": 6,
+            "delta_pp": 40.0,
+            "mcnemar_p_2sided": 0.021271,
+            "mcnemar_p_greater": 0.010635
+          }
+        },
+        "R4_chord_text_only": {
+          "k": 6,
+          "n": 25,
+          "acc": 0.24,
+          "ci95": [
+            0.115,
+            0.4343
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 4.6,
+          "mean_think_tok": 236.4,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 6,
+              "n": 25,
+              "acc": 0.24
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 6,
+              "n": 25,
+              "acc": 0.24
+            }
+          }
+        },
+        "R4_melody": {
+          "n_items": 25,
+          "note_k": 164,
+          "note_n": 172,
+          "per_note_acc": 0.9535,
+          "ci95": [
+            0.9109,
+            0.9762
+          ],
+          "exact_seq_k": 18,
+          "exact_seq_acc": 0.72,
+          "valid_rate": 1.0,
+          "by_length": {
+            "10notes": {
+              "k": 58,
+              "n": 60,
+              "acc": 0.9667
+            },
+            "4notes": {
+              "k": 26,
+              "n": 28,
+              "acc": 0.9286
+            },
+            "6notes": {
+              "k": 36,
+              "n": 36,
+              "acc": 1.0
+            },
+            "8notes": {
+              "k": 44,
+              "n": 48,
+              "acc": 0.9167
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 164,
+              "n": 172,
+              "acc": 0.9535
+            }
+          }
+        },
+        "R4_macro": 0.7012,
+        "Read_macro": 0.2722,
+        "Read_macro_by_split": {
+          "public": 0.0,
+          "private": 0.0
+        }
+      },
+      "drawing": {
+        "n_total": 100,
+        "ast_zero_dsp_pass": 86,
+        "ast_pass_rate": 0.86,
+        "exec_pass": 54,
+        "exec_pass_rate": 0.54,
+        "D1": {
+          "n": 60,
+          "whisper_exact_k": 2,
+          "whisper_exact_acc": 0.0333,
+          "whisper_ci95": [
+            0.0092,
+            0.1136
+          ],
+          "wav2vec2_exact_k": 1,
+          "wav2vec2_exact_acc": 0.0167,
+          "wav2vec2_ci95": [
+            0.0029,
+            0.0886
+          ],
+          "dual_exact_k": 0,
+          "dual_exact_acc": 0.0,
+          "dual_ci95": [
+            0.0,
+            0.0602
+          ],
+          "by_subtask": {
+            "1syl": {
+              "n": 20,
+              "whisper_acc": 0.0,
+              "wav2vec2_acc": 0.0,
+              "dual_acc": 0.0
+            },
+            "2syl": {
+              "n": 20,
+              "whisper_acc": 0.05,
+              "wav2vec2_acc": 0.05,
+              "dual_acc": 0.0
+            },
+            "3syl": {
+              "n": 20,
+              "whisper_acc": 0.05,
+              "wav2vec2_acc": 0.0,
+              "dual_acc": 0.0
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 12,
+              "whisper_acc": 0.0,
+              "wav2vec2_acc": 0.0,
+              "dual_acc": 0.0
+            },
+            "public": {
+              "n": 48,
+              "whisper_acc": 0.0417,
+              "wav2vec2_acc": 0.0208,
+              "dual_acc": 0.0
+            }
+          }
+        },
+        "D2": {
+          "n": 20,
+          "whisper_micro_wer": 0.9714,
+          "wav2vec2_micro_wer": 1.0,
+          "by_subtask": {
+            "2w": {
+              "n": 5,
+              "whisper_wer": 1.0,
+              "wav2vec2_wer": 1.0
+            },
+            "3w": {
+              "n": 5,
+              "whisper_wer": 0.8667,
+              "wav2vec2_wer": 1.0
+            },
+            "4w": {
+              "n": 5,
+              "whisper_wer": 1.0,
+              "wav2vec2_wer": 1.0
+            },
+            "5w": {
+              "n": 5,
+              "whisper_wer": 1.0,
+              "wav2vec2_wer": 1.0
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 4,
+              "whisper_wer": 0.8571,
+              "wav2vec2_wer": 1.0
+            },
+            "public": {
+              "n": 16,
+              "whisper_wer": 1.0,
+              "wav2vec2_wer": 1.0
+            }
+          }
+        },
+        "D3": {
+          "n_melodies": 20,
+          "notes_within_50c_k": 199,
+          "notes_total": 200,
+          "pct_within_50c": 0.995,
+          "ci95": [
+            0.9722,
+            0.9991
+          ],
+          "mean_mae_cents": 11.91,
+          "mean_contour_r": 0.9995,
+          "by_subtask": {
+            "12notes": {
+              "k": 60,
+              "n": 60,
+              "pct_within_50c": 1.0
+            },
+            "16notes": {
+              "k": 80,
+              "n": 80,
+              "pct_within_50c": 1.0
+            },
+            "4notes": {
+              "k": 20,
+              "n": 20,
+              "pct_within_50c": 1.0
+            },
+            "8notes": {
+              "k": 39,
+              "n": 40,
+              "pct_within_50c": 0.975
+            }
+          },
+          "by_split": {
+            "private": {
+              "k": 39,
+              "n": 40,
+              "pct_within_50c": 0.975
+            },
+            "public": {
+              "k": 160,
+              "n": 160,
+              "pct_within_50c": 1.0
+            }
+          }
+        },
+        "Draw_macro": 0.3448,
+        "Draw_macro_by_split": {
+          "public": 0.3438,
+          "private": 0.3488
+        }
+      }
+    },
+    "deepseek-v4-vision": {
+      "model_versions": [
+        "deepseek-v4-flash-vision-exp"
+      ],
+      "total_ok_calls": 825,
+      "read_draw_tt_pos_count": 600,
+      "billing_sources": [
+        "None"
+      ],
+      "median_read_think_tokens": 10832.5,
+      "reading": {
+        "R1_open": {
+          "k": 0,
+          "n": 100,
+          "acc": 0.0,
+          "ci95": [
+            0.0,
+            0.037
+          ],
+          "valid_n": 96,
+          "valid_rate": 0.96,
+          "mean_s": 124.6,
+          "mean_think_tok": 10930.0,
+          "by_subtask": {
+            "1syl": {
+              "k": 0,
+              "n": 34,
+              "acc": 0.0
+            },
+            "2syl": {
+              "k": 0,
+              "n": 33,
+              "acc": 0.0
+            },
+            "3syl": {
+              "k": 0,
+              "n": 33,
+              "acc": 0.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 0,
+              "n": 100,
+              "acc": 0.0
+            }
+          }
+        },
+        "R1_mc10": {
+          "k": 26,
+          "n": 100,
+          "acc": 0.26,
+          "ci95": [
+            0.184,
+            0.3537
+          ],
+          "valid_n": 87,
+          "valid_rate": 0.87,
+          "mean_s": 165.5,
+          "mean_think_tok": 13288.4,
+          "by_subtask": {
+            "1syl": {
+              "k": 11,
+              "n": 34,
+              "acc": 0.3235
+            },
+            "2syl": {
+              "k": 11,
+              "n": 33,
+              "acc": 0.3333
+            },
+            "3syl": {
+              "k": 4,
+              "n": 33,
+              "acc": 0.1212
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 26,
+              "n": 100,
+              "acc": 0.26
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 2,
+            "vis_only_right": 24,
+            "txt_only_right": 7,
+            "both_wrong": 67,
+            "delta_pp": 17.0,
+            "mcnemar_p_2sided": 0.003327,
+            "mcnemar_p_greater": 0.001663
+          }
+        },
+        "R1_mc10_text_only": {
+          "k": 9,
+          "n": 100,
+          "acc": 0.09,
+          "ci95": [
+            0.0481,
+            0.1623
+          ],
+          "valid_n": 80,
+          "valid_rate": 0.8,
+          "mean_s": 38.0,
+          "mean_think_tok": 2614.7,
+          "by_subtask": {
+            "1syl": {
+              "k": 3,
+              "n": 34,
+              "acc": 0.0882
+            },
+            "2syl": {
+              "k": 3,
+              "n": 33,
+              "acc": 0.0909
+            },
+            "3syl": {
+              "k": 3,
+              "n": 33,
+              "acc": 0.0909
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 9,
+              "n": 100,
+              "acc": 0.09
+            }
+          }
+        },
+        "R2": {
+          "k": 36,
+          "n": 100,
+          "acc": 0.36,
+          "ci95": [
+            0.2727,
+            0.4576
+          ],
+          "valid_n": 99,
+          "valid_rate": 0.99,
+          "mean_s": 87.7,
+          "mean_think_tok": 6386.6,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 17,
+              "n": 50,
+              "acc": 0.34
+            },
+            "vowel_x_onset": {
+              "k": 19,
+              "n": 50,
+              "acc": 0.38
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 36,
+              "n": 100,
+              "acc": 0.36
+            }
+          },
+          "decisions": {
+            "vowel": {
+              "k": 28,
+              "n": 50,
+              "acc": 0.56,
+              "ci95": [
+                0.4231,
+                0.6884
+              ],
+              "p_1sided": 0.239944
+            },
+            "onset": {
+              "k": 59,
+              "n": 100,
+              "acc": 0.59
+            },
+            "coda": {
+              "k": 31,
+              "n": 50,
+              "acc": 0.62
+            },
+            "consonant": {
+              "k": 90,
+              "n": 150,
+              "acc": 0.6,
+              "ci95": [
+                0.52,
+                0.675
+              ],
+              "p_1sided": 0.008799
+            },
+            "all": {
+              "k": 118,
+              "n": 200,
+              "acc": 0.59,
+              "ci95": [
+                0.5208,
+                0.6558
+              ],
+              "p_1sided": 0.006565
+            },
+            "paired_vowel_vs_onset_n50": {
+              "vowel_only": 9,
+              "onset_only": 13,
+              "mcnemar_p_2sided": 0.5235
+            },
+            "paired_onset_vs_coda_n50": {
+              "onset_only": 10,
+              "coda_only": 14,
+              "mcnemar_p_2sided": 0.5413
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 100,
+            "both_right": 4,
+            "vis_only_right": 32,
+            "txt_only_right": 10,
+            "both_wrong": 54,
+            "delta_pp": 22.0,
+            "mcnemar_p_2sided": 0.000941,
+            "mcnemar_p_greater": 0.00047
+          }
+        },
+        "R2_text_only": {
+          "k": 14,
+          "n": 100,
+          "acc": 0.14,
+          "ci95": [
+            0.0853,
+            0.2214
+          ],
+          "valid_n": 71,
+          "valid_rate": 0.71,
+          "mean_s": 31.1,
+          "mean_think_tok": 1510.8,
+          "by_subtask": {
+            "onset_x_coda": {
+              "k": 11,
+              "n": 50,
+              "acc": 0.22
+            },
+            "vowel_x_onset": {
+              "k": 3,
+              "n": 50,
+              "acc": 0.06
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 14,
+              "n": 100,
+              "acc": 0.14
+            }
+          }
+        },
+        "R3": {
+          "n": 100,
+          "micro_wer": 1.1171,
+          "macro_wer": 1.1827,
+          "word_acc_1_minus_wer": 0.0,
+          "exact_k": 0,
+          "exact_acc": 0.0,
+          "valid_rate": 0.54,
+          "by_subtask": {
+            "2w": {
+              "n": 25,
+              "micro_wer": 1.56,
+              "exact_acc": 0.0
+            },
+            "3w": {
+              "n": 25,
+              "micro_wer": 1.1467,
+              "exact_acc": 0.0
+            },
+            "4w": {
+              "n": 25,
+              "micro_wer": 1.04,
+              "exact_acc": 0.0
+            },
+            "5w": {
+              "n": 25,
+              "micro_wer": 0.984,
+              "exact_acc": 0.0
+            }
+          },
+          "by_split": {
+            "all": {
+              "n": 100,
+              "micro_wer": 1.1171,
+              "exact_acc": 0.0
+            }
+          }
+        },
+        "R4_tone": {
+          "n_items": 50,
+          "tone_k": 102,
+          "tone_n": 200,
+          "per_tone_acc": 0.51,
+          "ci95": [
+            0.4412,
+            0.5784
+          ],
+          "exact_seq_k": 11,
+          "exact_seq_acc": 0.22,
+          "valid_rate": 1.0,
+          "by_split": {
+            "all": {
+              "k": 102,
+              "n": 200,
+              "acc": 0.51
+            }
+          }
+        },
+        "R4_chord": {
+          "k": 6,
+          "n": 25,
+          "acc": 0.24,
+          "ci95": [
+            0.115,
+            0.4343
+          ],
+          "valid_n": 18,
+          "valid_rate": 0.72,
+          "mean_s": 200.1,
+          "mean_think_tok": 17688.5,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 6,
+              "n": 25,
+              "acc": 0.24
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 6,
+              "n": 25,
+              "acc": 0.24
+            }
+          },
+          "vs_text_only": {
+            "n_paired": 25,
+            "both_right": 3,
+            "vis_only_right": 3,
+            "txt_only_right": 5,
+            "both_wrong": 14,
+            "delta_pp": -8.0,
+            "mcnemar_p_2sided": 0.726562,
+            "mcnemar_p_greater": 0.855469
+          }
+        },
+        "R4_chord_text_only": {
+          "k": 8,
+          "n": 25,
+          "acc": 0.32,
+          "ci95": [
+            0.1721,
+            0.5159
+          ],
+          "valid_n": 25,
+          "valid_rate": 1.0,
+          "mean_s": 2.5,
+          "mean_think_tok": 0.0,
+          "by_subtask": {
+            "chord_mc4": {
+              "k": 8,
+              "n": 25,
+              "acc": 0.32
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 8,
+              "n": 25,
+              "acc": 0.32
+            }
+          }
+        },
+        "R4_melody": {
+          "n_items": 25,
+          "note_k": 96,
+          "note_n": 172,
+          "per_note_acc": 0.5581,
+          "ci95": [
+            0.4835,
+            0.6303
+          ],
+          "exact_seq_k": 12,
+          "exact_seq_acc": 0.48,
+          "valid_rate": 0.68,
+          "by_length": {
+            "10notes": {
+              "k": 19,
+              "n": 60,
+              "acc": 0.3167
+            },
+            "4notes": {
+              "k": 28,
+              "n": 28,
+              "acc": 1.0
+            },
+            "6notes": {
+              "k": 28,
+              "n": 36,
+              "acc": 0.7778
+            },
+            "8notes": {
+              "k": 21,
+              "n": 48,
+              "acc": 0.4375
+            }
+          },
+          "by_split": {
+            "all": {
+              "k": 96,
+              "n": 172,
+              "acc": 0.5581
+            }
+          }
+        },
+        "R4_macro": 0.436,
+        "Read_macro": 0.2112,
+        "Read_macro_by_split": {
+          "public": 0.0,
+          "private": 0.0
+        }
+      },
+      "drawing": {
+        "n_total": 100,
+        "ast_zero_dsp_pass": 94,
+        "ast_pass_rate": 0.94,
+        "exec_pass": 90,
+        "exec_pass_rate": 0.9,
+        "D1": {
+          "n": 60,
+          "whisper_exact_k": 6,
+          "whisper_exact_acc": 0.1,
+          "whisper_ci95": [
+            0.0466,
+            0.2015
+          ],
+          "wav2vec2_exact_k": 3,
+          "wav2vec2_exact_acc": 0.05,
+          "wav2vec2_ci95": [
+            0.0171,
+            0.137
+          ],
+          "dual_exact_k": 1,
+          "dual_exact_acc": 0.0167,
+          "dual_ci95": [
+            0.0029,
+            0.0886
+          ],
+          "by_subtask": {
+            "1syl": {
+              "n": 20,
+              "whisper_acc": 0.0,
+              "wav2vec2_acc": 0.05,
+              "dual_acc": 0.0
+            },
+            "2syl": {
+              "n": 20,
+              "whisper_acc": 0.15,
+              "wav2vec2_acc": 0.05,
+              "dual_acc": 0.05
+            },
+            "3syl": {
+              "n": 20,
+              "whisper_acc": 0.15,
+              "wav2vec2_acc": 0.05,
+              "dual_acc": 0.0
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 12,
+              "whisper_acc": 0.0,
+              "wav2vec2_acc": 0.0,
+              "dual_acc": 0.0
+            },
+            "public": {
+              "n": 48,
+              "whisper_acc": 0.125,
+              "wav2vec2_acc": 0.0625,
+              "dual_acc": 0.0208
+            }
+          }
+        },
+        "D2": {
+          "n": 20,
+          "whisper_micro_wer": 1.0143,
+          "wav2vec2_micro_wer": 0.9429,
+          "by_subtask": {
+            "2w": {
+              "n": 5,
+              "whisper_wer": 0.8,
+              "wav2vec2_wer": 0.9
+            },
+            "3w": {
+              "n": 5,
+              "whisper_wer": 0.9333,
+              "wav2vec2_wer": 0.8
+            },
+            "4w": {
+              "n": 5,
+              "whisper_wer": 1.0,
+              "wav2vec2_wer": 0.95
+            },
+            "5w": {
+              "n": 5,
+              "whisper_wer": 1.16,
+              "wav2vec2_wer": 1.04
+            }
+          },
+          "by_split": {
+            "private": {
+              "n": 4,
+              "whisper_wer": 1.0,
+              "wav2vec2_wer": 1.0
+            },
+            "public": {
+              "n": 16,
+              "whisper_wer": 1.0179,
+              "wav2vec2_wer": 0.9286
+            }
+          }
+        },
+        "D3": {
+          "n_melodies": 20,
+          "notes_within_50c_k": 180,
+          "notes_total": 200,
+          "pct_within_50c": 0.9,
+          "ci95": [
+            0.8506,
+            0.9343
+          ],
+          "mean_mae_cents": 9.63,
+          "mean_contour_r": 0.9994,
+          "by_subtask": {
+            "12notes": {
+              "k": 59,
+              "n": 60,
+              "pct_within_50c": 0.9833
+            },
+            "16notes": {
+              "k": 73,
+              "n": 80,
+              "pct_within_50c": 0.9125
+            },
+            "4notes": {
+              "k": 16,
+              "n": 20,
+              "pct_within_50c": 0.8
+            },
+            "8notes": {
+              "k": 32,
+              "n": 40,
+              "pct_within_50c": 0.8
+            }
+          },
+          "by_split": {
+            "private": {
+              "k": 40,
+              "n": 40,
+              "pct_within_50c": 1.0
+            },
+            "public": {
+              "k": 140,
+              "n": 160,
+              "pct_within_50c": 0.875
+            }
+          }
+        },
+        "Draw_macro": 0.3345,
+        "Draw_macro_by_split": {
+          "public": 0.3348,
+          "private": 0.3333
+        }
+      }
+    }
+  },
+  "correlations": {
+    "n_models": 6,
+    "models": [
+      "gemini-4-neon",
+      "gpt-6.2-astra",
+      "gemini-4-carbon",
+      "claude-opus-5-5",
+      "minimax-m3",
+      "deepseek-v4-vision"
+    ],
+    "read_macro": [
+      0.5097,
+      0.4871,
+      0.4565,
+      0.4431,
+      0.2722,
+      0.2112
+    ],
+    "draw_macro": [
+      0.7123,
+      0.7675,
+      0.6385,
+      0.7444,
+      0.3448,
+      0.3345
+    ],
+    "spearman_rho": 0.7143,
+    "spearman_p": 0.1108,
+    "pearson_r": 0.9569,
+    "pearson_p": 0.0027
+  },
+  "drawing_bounds": {
+    "lower_freq_shuffle": {
+      "D1_n": 79,
+      "D1_whisper_exact": 0.0,
+      "D1_wav2vec2_exact": 0.0,
+      "D2_n": 24,
+      "D2_whisper_micro_wer": 1.2292,
+      "D2_wav2vec2_micro_wer": 1.0,
+      "D3_n": 118,
+      "D3_pct_within_50c": 0.0415
+    },
+    "lower_cross_target_mismatch": {
+      "D1_n": 320,
+      "D1_whisper_exact": 0.0,
+      "D1_wav2vec2_exact": 0.0,
+      "D2_n": 100,
+      "D2_whisper_micro_wer": 1.1425,
+      "D2_wav2vec2_micro_wer": 1.1083,
+      "D3_n": 118,
+      "D3_pct_within_50c": 0.0618
+    },
+    "upper_stft_gl_ceiling": {
+      "R1_words_n": 100,
+      "R1_whisper_exact": 0.99,
+      "R1_wav2vec2_exact": 0.9,
+      "R3_phrases_n": 100,
+      "R3_whisper_exact": 0.99,
+      "R3_whisper_micro_wer_raw": 0.2229,
+      "R3_whisper_micro_wer_capped": 0.0114,
+      "R3_wav2vec2_exact": 0.8,
+      "R3_wav2vec2_micro_wer": 0.0714,
+      "D3_melodies_pct_within_50c": 1.0,
+      "D3_melodies_mae_cents": 1.82
+    }
+  }
+}

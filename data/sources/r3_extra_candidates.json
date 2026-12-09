@@ -1,0 +1,434 @@
+[
+ {
+  "cid": "R3E_2w_201",
+  "nwords": 2,
+  "text": "plastic candle",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_2w_202",
+  "nwords": 2,
+  "text": "yellow basket",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_2w_203",
+  "nwords": 2,
+  "text": "silver blanket",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_2w_204",
+  "nwords": 2,
+  "text": "wooden bucket",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_2w_205",
+  "nwords": 2,
+  "text": "frozen lemon",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_2w_206",
+  "nwords": 2,
+  "text": "copper kettle",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_2w_207",
+  "nwords": 2,
+  "text": "velvet ribbon",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_2w_208",
+  "nwords": 2,
+  "text": "hollow pumpkin",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_2w_209",
+  "nwords": 2,
+  "text": "broken compass",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_2w_210",
+  "nwords": 2,
+  "text": "purple cabbage",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_2w_211",
+  "nwords": 2,
+  "text": "gentle camel",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_2w_212",
+  "nwords": 2,
+  "text": "hidden tunnel",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_2w_213",
+  "nwords": 2,
+  "text": "heavy anchor",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_2w_214",
+  "nwords": 2,
+  "text": "narrow canyon",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_2w_215",
+  "nwords": 2,
+  "text": "silent dolphin",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_2w_216",
+  "nwords": 2,
+  "text": "bitter almond",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_3w_217",
+  "nwords": 3,
+  "text": "seven yellow baskets",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_3w_218",
+  "nwords": 3,
+  "text": "five wooden buckets",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_3w_219",
+  "nwords": 3,
+  "text": "twelve silver blankets",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_3w_220",
+  "nwords": 3,
+  "text": "six frozen lemons",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_3w_221",
+  "nwords": 3,
+  "text": "nine copper kettles",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_3w_222",
+  "nwords": 3,
+  "text": "three plastic candles",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_3w_223",
+  "nwords": 3,
+  "text": "ten velvet ribbons",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_3w_224",
+  "nwords": 3,
+  "text": "eleven hollow pumpkins",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_3w_225",
+  "nwords": 3,
+  "text": "seven broken compasses",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_3w_226",
+  "nwords": 3,
+  "text": "five purple cabbages",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_3w_227",
+  "nwords": 3,
+  "text": "six gentle camels",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_3w_228",
+  "nwords": 3,
+  "text": "nine hidden tunnels",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_3w_229",
+  "nwords": 3,
+  "text": "three heavy anchors",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_3w_230",
+  "nwords": 3,
+  "text": "ten narrow canyons",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_3w_231",
+  "nwords": 3,
+  "text": "twelve silent dolphins",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_3w_232",
+  "nwords": 3,
+  "text": "five bitter almonds",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_4w_233",
+  "nwords": 4,
+  "text": "yellow spiders carry baskets",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_4w_234",
+  "nwords": 4,
+  "text": "seven turtles cross bridges",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_4w_235",
+  "nwords": 4,
+  "text": "five monkeys open buckets",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_4w_236",
+  "nwords": 4,
+  "text": "twelve rabbits collect lemons",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_4w_237",
+  "nwords": 4,
+  "text": "six penguins follow dolphins",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_4w_238",
+  "nwords": 4,
+  "text": "nine camels climb canyons",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_4w_239",
+  "nwords": 4,
+  "text": "three beetles inspect candles",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_4w_240",
+  "nwords": 4,
+  "text": "ten lizards watch tunnels",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_4w_241",
+  "nwords": 4,
+  "text": "eleven donkeys pull blankets",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_4w_242",
+  "nwords": 4,
+  "text": "seven pigeons drop ribbons",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_4w_243",
+  "nwords": 4,
+  "text": "five squirrels hide almonds",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_4w_244",
+  "nwords": 4,
+  "text": "six otters push anchors",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_4w_245",
+  "nwords": 4,
+  "text": "nine pandas slice pumpkins",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_4w_246",
+  "nwords": 4,
+  "text": "three foxes guard kettles",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_4w_247",
+  "nwords": 4,
+  "text": "ten parrots taste cabbages",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_4w_248",
+  "nwords": 4,
+  "text": "twelve badgers dig pockets",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_4w_249",
+  "nwords": 4,
+  "text": "five eagles circle islands",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_4w_250",
+  "nwords": 4,
+  "text": "seven dolphins jump waves",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_4w_251",
+  "nwords": 4,
+  "text": "six turtles follow lanterns",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_4w_252",
+  "nwords": 4,
+  "text": "nine monkeys polish mirrors",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_5w_253",
+  "nwords": 5,
+  "text": "seven yellow turtles cross bridges",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_5w_254",
+  "nwords": 5,
+  "text": "five clever monkeys open buckets",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_5w_255",
+  "nwords": 5,
+  "text": "twelve quiet rabbits collect lemons",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_5w_256",
+  "nwords": 5,
+  "text": "six gentle penguins follow dolphins",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_5w_257",
+  "nwords": 5,
+  "text": "nine tall camels climb canyons",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_5w_258",
+  "nwords": 5,
+  "text": "three tiny beetles inspect candles",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_5w_259",
+  "nwords": 5,
+  "text": "ten green lizards watch tunnels",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_5w_260",
+  "nwords": 5,
+  "text": "eleven strong donkeys pull blankets",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_5w_261",
+  "nwords": 5,
+  "text": "seven gray pigeons drop ribbons",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_5w_262",
+  "nwords": 5,
+  "text": "five quick squirrels hide almonds",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_5w_263",
+  "nwords": 5,
+  "text": "six playful otters push anchors",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_5w_264",
+  "nwords": 5,
+  "text": "nine hungry pandas slice pumpkins",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_5w_265",
+  "nwords": 5,
+  "text": "three silent foxes guard kettles",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_5w_266",
+  "nwords": 5,
+  "text": "ten bright parrots taste cabbages",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_5w_267",
+  "nwords": 5,
+  "text": "twelve busy badgers dig pockets",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_5w_268",
+  "nwords": 5,
+  "text": "five giant eagles circle islands",
+  "voice": "Moira"
+ },
+ {
+  "cid": "R3E_5w_269",
+  "nwords": 5,
+  "text": "seven silver dolphins jump waves",
+  "voice": "Samantha"
+ },
+ {
+  "cid": "R3E_5w_270",
+  "nwords": 5,
+  "text": "six wooden boats carry lanterns",
+  "voice": "Daniel"
+ },
+ {
+  "cid": "R3E_5w_271",
+  "nwords": 5,
+  "text": "nine plastic robots polish mirrors",
+  "voice": "Karen"
+ },
+ {
+  "cid": "R3E_5w_272",
+  "nwords": 5,
+  "text": "three frozen apples fill baskets",
+  "voice": "Moira"
+ }
+]

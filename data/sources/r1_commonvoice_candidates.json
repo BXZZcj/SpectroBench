@@ -1,0 +1,1505 @@
+[
+ {
+  "word": "undefined",
+  "cv_clip": "common_voice_en_11770219.mp3",
+  "speaker": "spk_8259346c8798",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 1.868,
+  "total_dur_s": 2.028
+ },
+ {
+  "word": "lovely",
+  "cv_clip": "common_voice_en_39612630.mp3",
+  "speaker": "spk_9b4202d9d06f",
+  "accent": "Non Native - French speaker",
+  "gender": "",
+  "active_dur_s": 1.993,
+  "total_dur_s": 2.153
+ },
+ {
+  "word": "drought",
+  "cv_clip": "common_voice_en_32665193.mp3",
+  "speaker": "spk_6d07392aae7a",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.956,
+  "total_dur_s": 1.116
+ },
+ {
+  "word": "public",
+  "cv_clip": "common_voice_en_32274277.mp3",
+  "speaker": "spk_e343e5c98b52",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 2.028,
+  "total_dur_s": 2.188
+ },
+ {
+  "word": "abort",
+  "cv_clip": "common_voice_en_22712524.mp3",
+  "speaker": "spk_6f994153502c",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 0.657,
+  "total_dur_s": 0.817
+ },
+ {
+  "word": "trauma",
+  "cv_clip": "common_voice_en_32640378.mp3",
+  "speaker": "spk_6ec4fb0315cc",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.888,
+  "total_dur_s": 2.049
+ },
+ {
+  "word": "creed",
+  "cv_clip": "common_voice_en_34407405.mp3",
+  "speaker": "spk_a015c6cb374d",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 2.063,
+  "total_dur_s": 2.223
+ },
+ {
+  "word": "smile",
+  "cv_clip": "common_voice_en_24446125.mp3",
+  "speaker": "spk_34243d23cfe5",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.524,
+  "total_dur_s": 0.684
+ },
+ {
+  "word": "holly",
+  "cv_clip": "common_voice_en_32941924.mp3",
+  "speaker": "spk_cff068cb2015",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.376,
+  "total_dur_s": 1.536
+ },
+ {
+  "word": "little",
+  "cv_clip": "common_voice_en_31397122.mp3",
+  "speaker": "spk_fea635a74836",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.637,
+  "total_dur_s": 0.797
+ },
+ {
+  "word": "popcorn",
+  "cv_clip": "common_voice_en_32591001.mp3",
+  "speaker": "spk_3c6be32747a3",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.515,
+  "total_dur_s": 1.62
+ },
+ {
+  "word": "source",
+  "cv_clip": "common_voice_en_31807004.mp3",
+  "speaker": "spk_aef32eaf4f76",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.372,
+  "total_dur_s": 0.532
+ },
+ {
+  "word": "breathe",
+  "cv_clip": "common_voice_en_27660970.mp3",
+  "speaker": "spk_5f39b2987748",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.18,
+  "total_dur_s": 1.339
+ },
+ {
+  "word": "rose",
+  "cv_clip": "common_voice_en_30096582.mp3",
+  "speaker": "spk_b84d635d0937",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.986,
+  "total_dur_s": 1.145
+ },
+ {
+  "word": "inform",
+  "cv_clip": "common_voice_en_31460980.mp3",
+  "speaker": "spk_1fefe3b55189",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.04,
+  "total_dur_s": 1.2
+ },
+ {
+  "word": "sole",
+  "cv_clip": "common_voice_en_32190314.mp3",
+  "speaker": "spk_630ee2090855",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 1.016,
+  "total_dur_s": 1.176
+ },
+ {
+  "word": "proposition",
+  "cv_clip": "common_voice_en_33297099.mp3",
+  "speaker": "spk_fe92848c838c",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 2.119,
+  "total_dur_s": 2.255
+ },
+ {
+  "word": "circus",
+  "cv_clip": "common_voice_en_30549344.mp3",
+  "speaker": "spk_ce5a79d41dfa",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 1.202,
+  "total_dur_s": 1.362
+ },
+ {
+  "word": "jewelry",
+  "cv_clip": "common_voice_en_36304793.mp3",
+  "speaker": "spk_b795841de0e5",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 2.09,
+  "total_dur_s": 2.198
+ },
+ {
+  "word": "sorry",
+  "cv_clip": "common_voice_en_31822511.mp3",
+  "speaker": "spk_622713976646",
+  "accent": "India and South Asia (India, Pakistan, Sri Lanka)",
+  "gender": "",
+  "active_dur_s": 1.188,
+  "total_dur_s": 1.348
+ },
+ {
+  "word": "lieutenant",
+  "cv_clip": "common_voice_en_32816683.mp3",
+  "speaker": "spk_7b0ebe96b76d",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 0.951,
+  "total_dur_s": 1.111
+ },
+ {
+  "word": "hear",
+  "cv_clip": "common_voice_en_33000306.mp3",
+  "speaker": "spk_086b6fffb399",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.06,
+  "total_dur_s": 1.22
+ },
+ {
+  "word": "deception",
+  "cv_clip": "common_voice_en_32183016.mp3",
+  "speaker": "spk_89a494c40994",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.155,
+  "total_dur_s": 1.315
+ },
+ {
+  "word": "look",
+  "cv_clip": "common_voice_en_32246776.mp3",
+  "speaker": "spk_02650225c8fa",
+  "accent": "Slavic",
+  "gender": "female_feminine",
+  "active_dur_s": 0.332,
+  "total_dur_s": 0.492
+ },
+ {
+  "word": "maybe",
+  "cv_clip": "common_voice_en_30634959.mp3",
+  "speaker": "spk_06639433d156",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.448,
+  "total_dur_s": 0.608
+ },
+ {
+  "word": "marsh",
+  "cv_clip": "common_voice_en_31374415.mp3",
+  "speaker": "spk_d17bcdf797f4",
+  "accent": "England English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.82,
+  "total_dur_s": 0.98
+ },
+ {
+  "word": "pardon",
+  "cv_clip": "common_voice_en_27646864.mp3",
+  "speaker": "spk_e82a4e76f160",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 2.099,
+  "total_dur_s": 2.203
+ },
+ {
+  "word": "vendetta",
+  "cv_clip": "common_voice_en_32191547.mp3",
+  "speaker": "spk_b25964c6427d",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.886,
+  "total_dur_s": 2.046
+ },
+ {
+  "word": "previously",
+  "cv_clip": "common_voice_en_37622317.mp3",
+  "speaker": "spk_b926ef4ea775",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.777,
+  "total_dur_s": 0.937
+ },
+ {
+  "word": "talk",
+  "cv_clip": "common_voice_en_25935146.mp3",
+  "speaker": "spk_9ec48fddfcb7",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.554,
+  "total_dur_s": 0.714
+ },
+ {
+  "word": "swinging",
+  "cv_clip": "common_voice_en_30545337.mp3",
+  "speaker": "spk_788f69f330aa",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.004,
+  "total_dur_s": 1.164
+ },
+ {
+  "word": "everything",
+  "cv_clip": "common_voice_en_30702875.mp3",
+  "speaker": "spk_33dc69d59e7f",
+  "accent": "German English,England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.642,
+  "total_dur_s": 0.802
+ },
+ {
+  "word": "class",
+  "cv_clip": "common_voice_en_31923080.mp3",
+  "speaker": "spk_18b08084258c",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 1.0,
+  "total_dur_s": 1.16
+ },
+ {
+  "word": "reflect",
+  "cv_clip": "common_voice_en_31101281.mp3",
+  "speaker": "spk_290a6103cf53",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.69,
+  "total_dur_s": 0.851
+ },
+ {
+  "word": "football",
+  "cv_clip": "common_voice_en_33676582.mp3",
+  "speaker": "spk_78cf7c857abf",
+  "accent": "",
+  "gender": "female_feminine",
+  "active_dur_s": 0.735,
+  "total_dur_s": 0.895
+ },
+ {
+  "word": "instead",
+  "cv_clip": "common_voice_en_33050322.mp3",
+  "speaker": "spk_14ca3e8d22ac",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.588,
+  "total_dur_s": 0.748
+ },
+ {
+  "word": "amateur",
+  "cv_clip": "common_voice_en_31426664.mp3",
+  "speaker": "spk_3fbb16751d3e",
+  "accent": "United States English",
+  "gender": "",
+  "active_dur_s": 2.093,
+  "total_dur_s": 2.198
+ },
+ {
+  "word": "division",
+  "cv_clip": "common_voice_en_33719594.mp3",
+  "speaker": "spk_f736022f5704",
+  "accent": "Canadian English",
+  "gender": "",
+  "active_dur_s": 0.964,
+  "total_dur_s": 1.124
+ },
+ {
+  "word": "warped",
+  "cv_clip": "common_voice_en_30915207.mp3",
+  "speaker": "spk_a47b70f42685",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.534,
+  "total_dur_s": 0.694
+ },
+ {
+  "word": "open",
+  "cv_clip": "common_voice_en_35088777.mp3",
+  "speaker": "spk_ca28496b0169",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.912,
+  "total_dur_s": 2.016
+ },
+ {
+  "word": "framed",
+  "cv_clip": "common_voice_en_26053581.mp3",
+  "speaker": "spk_8ba5700710c1",
+  "accent": "England English",
+  "gender": "female_feminine",
+  "active_dur_s": 2.022,
+  "total_dur_s": 2.127
+ },
+ {
+  "word": "mood",
+  "cv_clip": "common_voice_en_32198433.mp3",
+  "speaker": "spk_1d7f3c254bc8",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.406,
+  "total_dur_s": 0.566
+ },
+ {
+  "word": "paddock",
+  "cv_clip": "common_voice_en_33850367.mp3",
+  "speaker": "spk_aceb911cbb37",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.426,
+  "total_dur_s": 0.586
+ },
+ {
+  "word": "colonel",
+  "cv_clip": "common_voice_en_40137572.mp3",
+  "speaker": "spk_b61ba1837fe7",
+  "accent": "India and South Asia (India, Pakistan, Sri Lanka)",
+  "gender": "male_masculine",
+  "active_dur_s": 1.806,
+  "total_dur_s": 1.911
+ },
+ {
+  "word": "please",
+  "cv_clip": "common_voice_en_32914569.mp3",
+  "speaker": "spk_84b56bef8916",
+  "accent": "United States English,Slight lisp",
+  "gender": "male_masculine",
+  "active_dur_s": 0.949,
+  "total_dur_s": 1.109
+ },
+ {
+  "word": "stupid",
+  "cv_clip": "common_voice_en_32756788.mp3",
+  "speaker": "spk_0684c3c2a730",
+  "accent": "Slavic,East European,polish",
+  "gender": "male_masculine",
+  "active_dur_s": 1.324,
+  "total_dur_s": 1.484
+ },
+ {
+  "word": "suite",
+  "cv_clip": "common_voice_en_37206393.mp3",
+  "speaker": "spk_0e31eae94377",
+  "accent": "Canadian English",
+  "gender": "female_feminine",
+  "active_dur_s": 1.016,
+  "total_dur_s": 1.176
+ },
+ {
+  "word": "skinner",
+  "cv_clip": "common_voice_en_39202692.mp3",
+  "speaker": "spk_b35c3720e0d7",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.54,
+  "total_dur_s": 0.701
+ },
+ {
+  "word": "pause",
+  "cv_clip": "common_voice_en_23640587.mp3",
+  "speaker": "spk_782b6637e243",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.572,
+  "total_dur_s": 0.732
+ },
+ {
+  "word": "finished",
+  "cv_clip": "common_voice_en_32158587.mp3",
+  "speaker": "spk_f4f2f4a0b4bd",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.809,
+  "total_dur_s": 1.969
+ },
+ {
+  "word": "staggers",
+  "cv_clip": "common_voice_en_30388294.mp3",
+  "speaker": "spk_8d98d05b90d2",
+  "accent": "Australian English",
+  "gender": "",
+  "active_dur_s": 0.612,
+  "total_dur_s": 0.772
+ },
+ {
+  "word": "welcome",
+  "cv_clip": "common_voice_en_26048941.mp3",
+  "speaker": "spk_982cece1993d",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.485,
+  "total_dur_s": 0.645
+ },
+ {
+  "word": "mason",
+  "cv_clip": "common_voice_en_32640255.mp3",
+  "speaker": "spk_4ebb0f89909e",
+  "accent": "United States English,England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.503,
+  "total_dur_s": 0.663
+ },
+ {
+  "word": "more",
+  "cv_clip": "common_voice_en_28440408.mp3",
+  "speaker": "spk_2747607875d3",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.42,
+  "total_dur_s": 0.58
+ },
+ {
+  "word": "worst",
+  "cv_clip": "common_voice_en_32322498.mp3",
+  "speaker": "spk_57be6b167f10",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.712,
+  "total_dur_s": 0.872
+ },
+ {
+  "word": "revolution",
+  "cv_clip": "common_voice_en_31493311.mp3",
+  "speaker": "spk_d15880a948f8",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 1.832,
+  "total_dur_s": 1.948
+ },
+ {
+  "word": "working",
+  "cv_clip": "common_voice_en_33321952.mp3",
+  "speaker": "spk_20a29ec3c8a1",
+  "accent": "United States English",
+  "gender": "",
+  "active_dur_s": 1.654,
+  "total_dur_s": 1.774
+ },
+ {
+  "word": "grant",
+  "cv_clip": "common_voice_en_31889893.mp3",
+  "speaker": "spk_b74a20888756",
+  "accent": "United States English",
+  "gender": "",
+  "active_dur_s": 1.476,
+  "total_dur_s": 1.621
+ },
+ {
+  "word": "legacy",
+  "cv_clip": "common_voice_en_32916313.mp3",
+  "speaker": "spk_5448ce8263af",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 1.754,
+  "total_dur_s": 1.915
+ },
+ {
+  "word": "reversible",
+  "cv_clip": "common_voice_en_36456014.mp3",
+  "speaker": "spk_59f302ce596d",
+  "accent": "Scottish English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.955,
+  "total_dur_s": 1.115
+ },
+ {
+  "word": "west",
+  "cv_clip": "common_voice_en_31335717.mp3",
+  "speaker": "spk_e082c65c8493",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.459,
+  "total_dur_s": 0.619
+ },
+ {
+  "word": "foster",
+  "cv_clip": "common_voice_en_31312032.mp3",
+  "speaker": "spk_d3f19e2266cc",
+  "accent": "Canadian English",
+  "gender": "",
+  "active_dur_s": 0.545,
+  "total_dur_s": 0.705
+ },
+ {
+  "word": "wardrobe",
+  "cv_clip": "common_voice_en_32172374.mp3",
+  "speaker": "spk_7db3e732cb36",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.901,
+  "total_dur_s": 2.043
+ },
+ {
+  "word": "associate",
+  "cv_clip": "common_voice_en_32110361.mp3",
+  "speaker": "spk_2b9410558e30",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.492,
+  "total_dur_s": 1.652
+ },
+ {
+  "word": "absolutely",
+  "cv_clip": "common_voice_en_27962180.mp3",
+  "speaker": "spk_7bb8bbce7ed7",
+  "accent": "United States English",
+  "gender": "",
+  "active_dur_s": 1.066,
+  "total_dur_s": 1.226
+ },
+ {
+  "word": "white",
+  "cv_clip": "common_voice_en_25947687.mp3",
+  "speaker": "spk_7b89049a7c8f",
+  "accent": "Filipino",
+  "gender": "male_masculine",
+  "active_dur_s": 0.282,
+  "total_dur_s": 0.442
+ },
+ {
+  "word": "innovation",
+  "cv_clip": "common_voice_en_30619738.mp3",
+  "speaker": "spk_b63afd38e42a",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.106,
+  "total_dur_s": 1.258
+ },
+ {
+  "word": "action",
+  "cv_clip": "common_voice_en_31166320.mp3",
+  "speaker": "spk_5b79955382ba",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 0.564,
+  "total_dur_s": 0.724
+ },
+ {
+  "word": "almost",
+  "cv_clip": "common_voice_en_18722007.mp3",
+  "speaker": "spk_465935f4c4c6",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.695,
+  "total_dur_s": 1.855
+ },
+ {
+  "word": "chemotherapy",
+  "cv_clip": "common_voice_en_33563626.mp3",
+  "speaker": "spk_bea64a768626",
+  "accent": "Canadian English",
+  "gender": "female_feminine",
+  "active_dur_s": 1.993,
+  "total_dur_s": 2.12
+ },
+ {
+  "word": "draw",
+  "cv_clip": "common_voice_en_33506175.mp3",
+  "speaker": "spk_7aad0070d20c",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.209,
+  "total_dur_s": 0.369
+ },
+ {
+  "word": "quick",
+  "cv_clip": "common_voice_en_26012924.mp3",
+  "speaker": "spk_44069d075274",
+  "accent": "England English",
+  "gender": "female_feminine",
+  "active_dur_s": 2.134,
+  "total_dur_s": 2.295
+ },
+ {
+  "word": "fore",
+  "cv_clip": "common_voice_en_31466337.mp3",
+  "speaker": "spk_4c2d3740d057",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.153,
+  "total_dur_s": 1.27
+ },
+ {
+  "word": "garrison",
+  "cv_clip": "common_voice_en_32209169.mp3",
+  "speaker": "spk_75803f0ae839",
+  "accent": "",
+  "gender": "female_feminine",
+  "active_dur_s": 1.589,
+  "total_dur_s": 1.749
+ },
+ {
+  "word": "fragile",
+  "cv_clip": "common_voice_en_31435453.mp3",
+  "speaker": "spk_ba6a0039b8cd",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.597,
+  "total_dur_s": 0.757
+ },
+ {
+  "word": "architecture",
+  "cv_clip": "common_voice_en_18675075.mp3",
+  "speaker": "spk_2649a65d1150",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.756,
+  "total_dur_s": 0.916
+ },
+ {
+  "word": "singleness",
+  "cv_clip": "common_voice_en_26021336.mp3",
+  "speaker": "spk_3d90a5ae6b35",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.885,
+  "total_dur_s": 1.019
+ },
+ {
+  "word": "sculpture",
+  "cv_clip": "common_voice_en_31939002.mp3",
+  "speaker": "spk_6289285b8a1e",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 1.872,
+  "total_dur_s": 2.003
+ },
+ {
+  "word": "pretty",
+  "cv_clip": "common_voice_en_33129688.mp3",
+  "speaker": "spk_6e7ef4963149",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.347,
+  "total_dur_s": 0.507
+ },
+ {
+  "word": "friendship",
+  "cv_clip": "common_voice_en_30704838.mp3",
+  "speaker": "spk_88ba77cef458",
+  "accent": "Irish English",
+  "gender": "",
+  "active_dur_s": 1.154,
+  "total_dur_s": 1.313
+ },
+ {
+  "word": "worth",
+  "cv_clip": "common_voice_en_30517633.mp3",
+  "speaker": "spk_ac1961149b21",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.368,
+  "total_dur_s": 1.528
+ },
+ {
+  "word": "father",
+  "cv_clip": "common_voice_en_36827354.mp3",
+  "speaker": "spk_fbc30e7219b9",
+  "accent": "Filipino",
+  "gender": "male_masculine",
+  "active_dur_s": 0.782,
+  "total_dur_s": 0.942
+ },
+ {
+  "word": "gamble",
+  "cv_clip": "common_voice_en_18711564.mp3",
+  "speaker": "spk_b60c9d165a73",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.6,
+  "total_dur_s": 0.76
+ },
+ {
+  "word": "overall",
+  "cv_clip": "common_voice_en_30328620.mp3",
+  "speaker": "spk_4bf89c4a34e1",
+  "accent": "Filipino",
+  "gender": "male_masculine",
+  "active_dur_s": 0.498,
+  "total_dur_s": 0.658
+ },
+ {
+  "word": "pandemic",
+  "cv_clip": "common_voice_en_30614016.mp3",
+  "speaker": "spk_2d3de1537907",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.882,
+  "total_dur_s": 1.042
+ },
+ {
+  "word": "crash",
+  "cv_clip": "common_voice_en_30590006.mp3",
+  "speaker": "spk_7e0d179e6173",
+  "accent": "United States English",
+  "gender": "",
+  "active_dur_s": 0.585,
+  "total_dur_s": 0.745
+ },
+ {
+  "word": "together",
+  "cv_clip": "common_voice_en_30499545.mp3",
+  "speaker": "spk_651986c26070",
+  "accent": "Canadian English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.442,
+  "total_dur_s": 0.602
+ },
+ {
+  "word": "staring",
+  "cv_clip": "common_voice_en_33308687.mp3",
+  "speaker": "spk_eb1f8947a686",
+  "accent": "Welsh English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.795,
+  "total_dur_s": 0.955
+ },
+ {
+  "word": "overview",
+  "cv_clip": "common_voice_en_32248770.mp3",
+  "speaker": "spk_28f2cd0f73fb",
+  "accent": "United States English,southern United States,New Orleans dialect",
+  "gender": "female_feminine",
+  "active_dur_s": 0.946,
+  "total_dur_s": 1.106
+ },
+ {
+  "word": "justice",
+  "cv_clip": "common_voice_en_29842969.mp3",
+  "speaker": "spk_0bf35562cfdd",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.632,
+  "total_dur_s": 0.792
+ },
+ {
+  "word": "therapy",
+  "cv_clip": "common_voice_en_32336113.mp3",
+  "speaker": "spk_9319516be30f",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.696,
+  "total_dur_s": 0.856
+ },
+ {
+  "word": "sing",
+  "cv_clip": "common_voice_en_35353471.mp3",
+  "speaker": "spk_686dcc5191c7",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 1.559,
+  "total_dur_s": 1.664
+ },
+ {
+  "word": "comment",
+  "cv_clip": "common_voice_en_18464987.mp3",
+  "speaker": "spk_a264b866872f",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.546,
+  "total_dur_s": 0.706
+ },
+ {
+  "word": "gross",
+  "cv_clip": "common_voice_en_31830536.mp3",
+  "speaker": "spk_327a02a70675",
+  "accent": "European English,French,Romanian",
+  "gender": "male_masculine",
+  "active_dur_s": 0.799,
+  "total_dur_s": 0.959
+ },
+ {
+  "word": "bigger",
+  "cv_clip": "common_voice_en_30390006.mp3",
+  "speaker": "spk_22cdce970708",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.412,
+  "total_dur_s": 1.526
+ },
+ {
+  "word": "daddy",
+  "cv_clip": "common_voice_en_32439370.mp3",
+  "speaker": "spk_511ad9f7c12c",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.44,
+  "total_dur_s": 1.566
+ },
+ {
+  "word": "river",
+  "cv_clip": "common_voice_en_32816940.mp3",
+  "speaker": "spk_9f8e24ec1024",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.645,
+  "total_dur_s": 1.805
+ },
+ {
+  "word": "marshal",
+  "cv_clip": "common_voice_en_32398771.mp3",
+  "speaker": "spk_c280fb525ff3",
+  "accent": "Canadian English",
+  "gender": "",
+  "active_dur_s": 1.018,
+  "total_dur_s": 1.178
+ },
+ {
+  "word": "then",
+  "cv_clip": "common_voice_en_33443393.mp3",
+  "speaker": "spk_301a96939ba2",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.978,
+  "total_dur_s": 1.138
+ },
+ {
+  "word": "never",
+  "cv_clip": "common_voice_en_30517378.mp3",
+  "speaker": "spk_05d8ad081b7e",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.828,
+  "total_dur_s": 0.988
+ },
+ {
+  "word": "honestly",
+  "cv_clip": "common_voice_en_27722148.mp3",
+  "speaker": "spk_93ec4c8e458a",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.578,
+  "total_dur_s": 0.738
+ },
+ {
+  "word": "apocalypse",
+  "cv_clip": "common_voice_en_33316794.mp3",
+  "speaker": "spk_4361f82c382a",
+  "accent": "England English",
+  "gender": "",
+  "active_dur_s": 2.061,
+  "total_dur_s": 2.217
+ },
+ {
+  "word": "blow",
+  "cv_clip": "common_voice_en_26026881.mp3",
+  "speaker": "spk_68f6724d2d3d",
+  "accent": "Canadian English",
+  "gender": "female_feminine",
+  "active_dur_s": 1.024,
+  "total_dur_s": 1.184
+ },
+ {
+  "word": "arch",
+  "cv_clip": "common_voice_en_31146703.mp3",
+  "speaker": "spk_6364db8f4fee",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.615,
+  "total_dur_s": 0.775
+ },
+ {
+  "word": "paper",
+  "cv_clip": "common_voice_en_32084343.mp3",
+  "speaker": "spk_bec0295afac4",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.403,
+  "total_dur_s": 0.563
+ },
+ {
+  "word": "unpublished",
+  "cv_clip": "common_voice_en_30536969.mp3",
+  "speaker": "spk_52135abe420f",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.087,
+  "total_dur_s": 1.203
+ },
+ {
+  "word": "recently",
+  "cv_clip": "common_voice_en_26073455.mp3",
+  "speaker": "spk_3998c147efbe",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.617,
+  "total_dur_s": 0.777
+ },
+ {
+  "word": "prop",
+  "cv_clip": "common_voice_en_32933908.mp3",
+  "speaker": "spk_42d39f0d4c09",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.355,
+  "total_dur_s": 0.515
+ },
+ {
+  "word": "plant",
+  "cv_clip": "common_voice_en_32166153.mp3",
+  "speaker": "spk_c50abea4d750",
+  "accent": "United States English",
+  "gender": "",
+  "active_dur_s": 1.237,
+  "total_dur_s": 1.397
+ },
+ {
+  "word": "music",
+  "cv_clip": "common_voice_en_38265369.mp3",
+  "speaker": "spk_dc04675bd72e",
+  "accent": "South African accent ,Southern African (South Africa, Zimbabwe, Namibia)",
+  "gender": "female_feminine",
+  "active_dur_s": 0.756,
+  "total_dur_s": 0.916
+ },
+ {
+  "word": "tech",
+  "cv_clip": "common_voice_en_31770157.mp3",
+  "speaker": "spk_b5357e87b228",
+  "accent": "Australian English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.301,
+  "total_dur_s": 0.461
+ },
+ {
+  "word": "movement",
+  "cv_clip": "common_voice_en_32863055.mp3",
+  "speaker": "spk_b8810401f774",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 1.039,
+  "total_dur_s": 1.199
+ },
+ {
+  "word": "hail",
+  "cv_clip": "common_voice_en_32238567.mp3",
+  "speaker": "spk_642af56d2d4a",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.251,
+  "total_dur_s": 1.382
+ },
+ {
+  "word": "smoke",
+  "cv_clip": "common_voice_en_32111689.mp3",
+  "speaker": "spk_afdb84b57b78",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.51,
+  "total_dur_s": 0.67
+ },
+ {
+  "word": "false",
+  "cv_clip": "common_voice_en_26220529.mp3",
+  "speaker": "spk_e3c8109520b4",
+  "accent": "Canadian English",
+  "gender": "",
+  "active_dur_s": 0.717,
+  "total_dur_s": 0.877
+ },
+ {
+  "word": "great",
+  "cv_clip": "common_voice_en_32369455.mp3",
+  "speaker": "spk_6f27ec53ae16",
+  "accent": "England English",
+  "gender": "",
+  "active_dur_s": 0.843,
+  "total_dur_s": 1.003
+ },
+ {
+  "word": "play",
+  "cv_clip": "common_voice_en_27170829.mp3",
+  "speaker": "spk_57b495e61cfd",
+  "accent": "India and South Asia (India, Pakistan, Sri Lanka)",
+  "gender": "female_feminine",
+  "active_dur_s": 0.284,
+  "total_dur_s": 0.444
+ },
+ {
+  "word": "camera",
+  "cv_clip": "common_voice_en_38512878.mp3",
+  "speaker": "spk_d80d2466eede",
+  "accent": "Southern African (South Africa, Zimbabwe, Namibia)",
+  "gender": "female_feminine",
+  "active_dur_s": 1.466,
+  "total_dur_s": 1.626
+ },
+ {
+  "word": "platinum",
+  "cv_clip": "common_voice_en_32497225.mp3",
+  "speaker": "spk_e8b4f9db0af5",
+  "accent": "New Zealand English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.661,
+  "total_dur_s": 0.821
+ },
+ {
+  "word": "grandma",
+  "cv_clip": "common_voice_en_32248675.mp3",
+  "speaker": "spk_5ccdd5c86840",
+  "accent": "England English",
+  "gender": "",
+  "active_dur_s": 1.978,
+  "total_dur_s": 2.138
+ },
+ {
+  "word": "waiting",
+  "cv_clip": "common_voice_en_30645644.mp3",
+  "speaker": "spk_90dd3391d97e",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.911,
+  "total_dur_s": 1.071
+ },
+ {
+  "word": "arcade",
+  "cv_clip": "common_voice_en_26001727.mp3",
+  "speaker": "spk_02c7481ae82e",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 1.074,
+  "total_dur_s": 1.234
+ },
+ {
+  "word": "alas",
+  "cv_clip": "common_voice_en_30420679.mp3",
+  "speaker": "spk_7d8691ad22b6",
+  "accent": "India and South Asia (India, Pakistan, Sri Lanka)",
+  "gender": "male_masculine",
+  "active_dur_s": 0.912,
+  "total_dur_s": 1.072
+ },
+ {
+  "word": "camp",
+  "cv_clip": "common_voice_en_34925928.mp3",
+  "speaker": "spk_5ea9d3c8af8d",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.483,
+  "total_dur_s": 0.643
+ },
+ {
+  "word": "beautiful",
+  "cv_clip": "common_voice_en_27929728.mp3",
+  "speaker": "spk_d4629112f7f1",
+  "accent": "United States English",
+  "gender": "",
+  "active_dur_s": 0.786,
+  "total_dur_s": 0.946
+ },
+ {
+  "word": "boom",
+  "cv_clip": "common_voice_en_33456881.mp3",
+  "speaker": "spk_1b4a8011db00",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.172,
+  "total_dur_s": 1.283
+ },
+ {
+  "word": "forthcoming",
+  "cv_clip": "common_voice_en_30113906.mp3",
+  "speaker": "spk_ab794938eac6",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.693,
+  "total_dur_s": 0.853
+ },
+ {
+  "word": "explain",
+  "cv_clip": "common_voice_en_32115423.mp3",
+  "speaker": "spk_2ca5c3f01b3a",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.865,
+  "total_dur_s": 1.025
+ },
+ {
+  "word": "good",
+  "cv_clip": "common_voice_en_27933371.mp3",
+  "speaker": "spk_0188b870f6c6",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.62,
+  "total_dur_s": 0.78
+ },
+ {
+  "word": "bose",
+  "cv_clip": "common_voice_en_31935601.mp3",
+  "speaker": "spk_20641fc4c317",
+  "accent": "United States English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.724,
+  "total_dur_s": 0.884
+ },
+ {
+  "word": "vengeance",
+  "cv_clip": "common_voice_en_26004705.mp3",
+  "speaker": "spk_5667584858c1",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 1.002,
+  "total_dur_s": 1.162
+ },
+ {
+  "word": "fascinating",
+  "cv_clip": "common_voice_en_29924482.mp3",
+  "speaker": "spk_23821183a407",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.893,
+  "total_dur_s": 1.053
+ },
+ {
+  "word": "literally",
+  "cv_clip": "common_voice_en_25914523.mp3",
+  "speaker": "spk_c0c9eb371e2a",
+  "accent": "United States English",
+  "gender": "",
+  "active_dur_s": 0.539,
+  "total_dur_s": 0.699
+ },
+ {
+  "word": "fine",
+  "cv_clip": "common_voice_en_30509539.mp3",
+  "speaker": "spk_95c4c16c8cd3",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.358,
+  "total_dur_s": 0.518
+ },
+ {
+  "word": "invest",
+  "cv_clip": "common_voice_en_29973617.mp3",
+  "speaker": "spk_34b31167f0b6",
+  "accent": "",
+  "gender": "female_feminine",
+  "active_dur_s": 0.692,
+  "total_dur_s": 0.852
+ },
+ {
+  "word": "development",
+  "cv_clip": "common_voice_en_33821913.mp3",
+  "speaker": "spk_78dc855ceb61",
+  "accent": "England English",
+  "gender": "",
+  "active_dur_s": 1.018,
+  "total_dur_s": 1.178
+ },
+ {
+  "word": "rock",
+  "cv_clip": "common_voice_en_32848762.mp3",
+  "speaker": "spk_20451d4ad8d4",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.345,
+  "total_dur_s": 1.505
+ },
+ {
+  "word": "company",
+  "cv_clip": "common_voice_en_30687021.mp3",
+  "speaker": "spk_6804fb305b7d",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.409,
+  "total_dur_s": 0.569
+ },
+ {
+  "word": "urban",
+  "cv_clip": "common_voice_en_37900333.mp3",
+  "speaker": "spk_b340fa03bcd8",
+  "accent": "Southern African (South Africa, Zimbabwe, Namibia)",
+  "gender": "female_feminine",
+  "active_dur_s": 0.684,
+  "total_dur_s": 0.844
+ },
+ {
+  "word": "harpoon",
+  "cv_clip": "common_voice_en_30316736.mp3",
+  "speaker": "spk_24b065e102d9",
+  "accent": "Canadian English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.788,
+  "total_dur_s": 0.948
+ },
+ {
+  "word": "sigh",
+  "cv_clip": "common_voice_en_29974410.mp3",
+  "speaker": "spk_9923f40cfdaf",
+  "accent": "Scottish English",
+  "gender": "female_feminine",
+  "active_dur_s": 0.613,
+  "total_dur_s": 0.773
+ },
+ {
+  "word": "speed",
+  "cv_clip": "common_voice_en_18699233.mp3",
+  "speaker": "spk_63f045800aac",
+  "accent": "Australian English",
+  "gender": "",
+  "active_dur_s": 1.198,
+  "total_dur_s": 1.327
+ },
+ {
+  "word": "earthquake",
+  "cv_clip": "common_voice_en_27567581.mp3",
+  "speaker": "spk_ea6f5bab25dd",
+  "accent": "Northern Irish",
+  "gender": "male_masculine",
+  "active_dur_s": 0.572,
+  "total_dur_s": 0.732
+ },
+ {
+  "word": "hitchhike",
+  "cv_clip": "common_voice_en_30548508.mp3",
+  "speaker": "spk_dec59e6cd284",
+  "accent": "England English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.377,
+  "total_dur_s": 1.524
+ },
+ {
+  "word": "what",
+  "cv_clip": "common_voice_en_24602089.mp3",
+  "speaker": "spk_18b5268ce3fd",
+  "accent": "Canadian English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.546,
+  "total_dur_s": 0.706
+ },
+ {
+  "word": "volunteer",
+  "cv_clip": "common_voice_en_25892018.mp3",
+  "speaker": "spk_ff3dc29cdfae",
+  "accent": "German English,Non native speaker",
+  "gender": "male_masculine",
+  "active_dur_s": 1.293,
+  "total_dur_s": 1.453
+ },
+ {
+  "word": "wall",
+  "cv_clip": "common_voice_en_30661755.mp3",
+  "speaker": "spk_92178f4921bd",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.551,
+  "total_dur_s": 1.711
+ },
+ {
+  "word": "theirs",
+  "cv_clip": "common_voice_en_26244830.mp3",
+  "speaker": "spk_4276321350cd",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.76,
+  "total_dur_s": 0.92
+ },
+ {
+  "word": "cobra",
+  "cv_clip": "common_voice_en_31802343.mp3",
+  "speaker": "spk_f0e910d334d5",
+  "accent": "United States English",
+  "gender": "",
+  "active_dur_s": 1.01,
+  "total_dur_s": 1.121
+ },
+ {
+  "word": "bees",
+  "cv_clip": "common_voice_en_31818730.mp3",
+  "speaker": "spk_ed5843fd8bd9",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.134,
+  "total_dur_s": 1.294
+ },
+ {
+  "word": "solar",
+  "cv_clip": "common_voice_en_31523520.mp3",
+  "speaker": "spk_1a47f355dbaa",
+  "accent": "",
+  "gender": "male_masculine",
+  "active_dur_s": 0.612,
+  "total_dur_s": 0.772
+ },
+ {
+  "word": "badly",
+  "cv_clip": "common_voice_en_32932436.mp3",
+  "speaker": "spk_4728a6404b12",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.974,
+  "total_dur_s": 1.134
+ },
+ {
+  "word": "weird",
+  "cv_clip": "common_voice_en_30361009.mp3",
+  "speaker": "spk_edf64333312b",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.495,
+  "total_dur_s": 0.655
+ },
+ {
+  "word": "overrun",
+  "cv_clip": "common_voice_en_32327363.mp3",
+  "speaker": "spk_e93e442dc50f",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.97,
+  "total_dur_s": 1.13
+ },
+ {
+  "word": "hello",
+  "cv_clip": "common_voice_en_31097702.mp3",
+  "speaker": "spk_0cb41f781f13",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.967,
+  "total_dur_s": 1.127
+ },
+ {
+  "word": "pride",
+  "cv_clip": "common_voice_en_30694640.mp3",
+  "speaker": "spk_a94f8ee4c1c6",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.401,
+  "total_dur_s": 1.547
+ },
+ {
+  "word": "hand",
+  "cv_clip": "common_voice_en_30146016.mp3",
+  "speaker": "spk_b00c02a46146",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.587,
+  "total_dur_s": 0.747
+ },
+ {
+  "word": "vision",
+  "cv_clip": "common_voice_en_18680411.mp3",
+  "speaker": "spk_45c59290779c",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.988,
+  "total_dur_s": 2.084
+ },
+ {
+  "word": "norm",
+  "cv_clip": "common_voice_en_31705107.mp3",
+  "speaker": "spk_abf004fdb291",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.494,
+  "total_dur_s": 0.654
+ },
+ {
+  "word": "unsuitable",
+  "cv_clip": "common_voice_en_32867709.mp3",
+  "speaker": "spk_32521847eb07",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 1.412,
+  "total_dur_s": 1.572
+ },
+ {
+  "word": "work",
+  "cv_clip": "common_voice_en_31684094.mp3",
+  "speaker": "spk_c6fa8a30aa34",
+  "accent": "",
+  "gender": "female_feminine",
+  "active_dur_s": 0.954,
+  "total_dur_s": 1.114
+ },
+ {
+  "word": "taken",
+  "cv_clip": "common_voice_en_31122385.mp3",
+  "speaker": "spk_16642320e0ee",
+  "accent": "",
+  "gender": "female_feminine",
+  "active_dur_s": 0.563,
+  "total_dur_s": 0.723
+ },
+ {
+  "word": "unbelievable",
+  "cv_clip": "common_voice_en_31804184.mp3",
+  "speaker": "spk_a98f57af1b9b",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.902,
+  "total_dur_s": 1.062
+ },
+ {
+  "word": "solid",
+  "cv_clip": "common_voice_en_31849742.mp3",
+  "speaker": "spk_7ea4754842f5",
+  "accent": "",
+  "gender": "",
+  "active_dur_s": 0.509,
+  "total_dur_s": 0.669
+ },
+ {
+  "word": "doctorate",
+  "cv_clip": "common_voice_en_31915271.mp3",
+  "speaker": "spk_dd5354bf6fa7",
+  "accent": "polish",
+  "gender": "male_masculine",
+  "active_dur_s": 1.906,
+  "total_dur_s": 2.039
+ },
+ {
+  "word": "craft",
+  "cv_clip": "common_voice_en_34588339.mp3",
+  "speaker": "spk_c2ccde5dbceb",
+  "accent": "United States English",
+  "gender": "male_masculine",
+  "active_dur_s": 1.829,
+  "total_dur_s": 1.989
+ },
+ {
+  "word": "griffin",
+  "cv_clip": "common_voice_en_32679368.mp3",
+  "speaker": "spk_749466f4bb82",
+  "accent": "Irish English",
+  "gender": "male_masculine",
+  "active_dur_s": 0.424,
+  "total_dur_s": 0.584
+ }
+]

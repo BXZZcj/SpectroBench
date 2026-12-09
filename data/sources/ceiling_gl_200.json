@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "R1_001",
+    "wav": "R1_ceiling_gl/R1_001.wav",
+    "ref": "draw",
+    "task": "R1"
+  },
+  {
+    "id": "R1_002",
+    "wav": "R1_ceiling_gl/R1_002.wav",
+    "ref": "look",
+    "task": "R1"
+  },
+  {
+    "id": "R1_003",
+    "wav": "R1_ceiling_gl/R1_003.wav",
+    "ref": "prop",
+    "task": "R1"
+  },
+  {
+    "id": "R1_004",
+    "wav": "R1_ceiling_gl/R1_004.wav",
+    "ref": "fine",
+    "task": "R1"
+  },
+  {
+    "id": "R1_005",
+    "wav": "R1_ceiling_gl/R1_005.wav",
+    "ref": "mood",
+    "task": "R1"
+  },
+  {
+    "id": "R1_006",
+    "wav": "R1_ceiling_gl/R1_006.wav",
+    "ref": "more",
+    "task": "R1"
+  },
+  {
+    "id": "R1_007",
+    "wav": "R1_ceiling_gl/R1_007.wav",
+    "ref": "west",
+    "task": "R1"
+  },
+  {
+    "id": "R1_008",
+    "wav": "R1_ceiling_gl/R1_008.wav",
+    "ref": "camp",
+    "task": "R1"
+  },
+  {
+    "id": "R1_009",
+    "wav": "R1_ceiling_gl/R1_009.wav",
+    "ref": "norm",
+    "task": "R1"
+  },
+  {
+    "id": "R1_010",
+    "wav": "R1_ceiling_gl/R1_010.wav",
+    "ref": "what",
+    "task": "R1"
+  },
+  {
+    "id": "R1_011",
+    "wav": "R1_ceiling_gl/R1_011.wav",
+    "ref": "arch",
+    "task": "R1"
+  },
+  {
+    "id": "R1_012",
+    "wav": "R1_ceiling_gl/R1_012.wav",
+    "ref": "good",
+    "task": "R1"
+  },
+  {
+    "id": "R1_013",
+    "wav": "R1_ceiling_gl/R1_013.wav",
+    "ref": "alas",
+    "task": "R1"
+  },
+  {
+    "id": "R1_014",
+    "wav": "R1_ceiling_gl/R1_014.wav",
+    "ref": "rose",
+    "task": "R1"
+  },
+  {
+    "id": "R1_015",
+    "wav": "R1_ceiling_gl/R1_015.wav",
+    "ref": "blow",
+    "task": "R1"
+  },
+  {
+    "id": "R1_016",
+    "wav": "R1_ceiling_gl/R1_016.wav",
+    "ref": "boom",
+    "task": "R1"
+  },
+  {
+    "id": "R1_017",
+    "wav": "R1_ceiling_gl/R1_017.wav",
+    "ref": "sing",
+    "task": "R1"
+  },
+  {
+    "id": "R1_018",
+    "wav": "R1_ceiling_gl/R1_018.wav",
+    "ref": "white",
+    "task": "R1"
+  },
+  {
+    "id": "R1_019",
+    "wav": "R1_ceiling_gl/R1_019.wav",
+    "ref": "paper",
+    "task": "R1"
+  },
+  {
+    "id": "R1_020",
+    "wav": "R1_ceiling_gl/R1_020.wav",
+    "ref": "maybe",
+    "task": "R1"
+  },
+  {
+    "id": "R1_021",
+    "wav": "R1_ceiling_gl/R1_021.wav",
+    "ref": "weird",
+    "task": "R1"
+  },
+  {
+    "id": "R1_022",
+    "wav": "R1_ceiling_gl/R1_022.wav",
+    "ref": "mason",
+    "task": "R1"
+  },
+  {
+    "id": "R1_023",
+    "wav": "R1_ceiling_gl/R1_023.wav",
+    "ref": "solid",
+    "task": "R1"
+  },
+  {
+    "id": "R1_024",
+    "wav": "R1_ceiling_gl/R1_024.wav",
+    "ref": "smoke",
+    "task": "R1"
+  },
+  {
+    "id": "R1_025",
+    "wav": "R1_ceiling_gl/R1_025.wav",
+    "ref": "smile",
+    "task": "R1"
+  },
+  {
+    "id": "R1_026",
+    "wav": "R1_ceiling_gl/R1_026.wav",
+    "ref": "crash",
+    "task": "R1"
+  },
+  {
+    "id": "R1_027",
+    "wav": "R1_ceiling_gl/R1_027.wav",
+    "ref": "solar",
+    "task": "R1"
+  },
+  {
+    "id": "R1_028",
+    "wav": "R1_ceiling_gl/R1_028.wav",
+    "ref": "worst",
+    "task": "R1"
+  },
+  {
+    "id": "R1_029",
+    "wav": "R1_ceiling_gl/R1_029.wav",
+    "ref": "false",
+    "task": "R1"
+  },
+  {
+    "id": "R1_030",
+    "wav": "R1_ceiling_gl/R1_030.wav",
+    "ref": "music",
+    "task": "R1"
+  },
+  {
+    "id": "R1_031",
+    "wav": "R1_ceiling_gl/R1_031.wav",
+    "ref": "gross",
+    "task": "R1"
+  },
+  {
+    "id": "R1_032",
+    "wav": "R1_ceiling_gl/R1_032.wav",
+    "ref": "never",
+    "task": "R1"
+  },
+  {
+    "id": "R1_033",
+    "wav": "R1_ceiling_gl/R1_033.wav",
+    "ref": "great",
+    "task": "R1"
+  },
+  {
+    "id": "R1_034",
+    "wav": "R1_ceiling_gl/R1_034.wav",
+    "ref": "class",
+    "task": "R1"
+  },
+  {
+    "id": "R1_035",
+    "wav": "R1_ceiling_gl/R1_035.wav",
+    "ref": "sorry",
+    "task": "R1"
+  },
+  {
+    "id": "R1_036",
+    "wav": "R1_ceiling_gl/R1_036.wav",
+    "ref": "speed",
+    "task": "R1"
+  },
+  {
+    "id": "R1_037",
+    "wav": "R1_ceiling_gl/R1_037.wav",
+    "ref": "plant",
+    "task": "R1"
+  },
+  {
+    "id": "R1_038",
+    "wav": "R1_ceiling_gl/R1_038.wav",
+    "ref": "worth",
+    "task": "R1"
+  },
+  {
+    "id": "R1_039",
+    "wav": "R1_ceiling_gl/R1_039.wav",
+    "ref": "river",
+    "task": "R1"
+  },
+  {
+    "id": "R1_040",
+    "wav": "R1_ceiling_gl/R1_040.wav",
+    "ref": "creed",
+    "task": "R1"
+  },
+  {
+    "id": "R1_041",
+    "wav": "R1_ceiling_gl/R1_041.wav",
+    "ref": "quick",
+    "task": "R1"
+  },
+  {
+    "id": "R1_042",
+    "wav": "R1_ceiling_gl/R1_042.wav",
+    "ref": "pretty",
+    "task": "R1"
+  },
+  {
+    "id": "R1_043",
+    "wav": "R1_ceiling_gl/R1_043.wav",
+    "ref": "warped",
+    "task": "R1"
+  },
+  {
+    "id": "R1_044",
+    "wav": "R1_ceiling_gl/R1_044.wav",
+    "ref": "foster",
+    "task": "R1"
+  },
+  {
+    "id": "R1_045",
+    "wav": "R1_ceiling_gl/R1_045.wav",
+    "ref": "gamble",
+    "task": "R1"
+  },
+  {
+    "id": "R1_046",
+    "wav": "R1_ceiling_gl/R1_046.wav",
+    "ref": "invest",
+    "task": "R1"
+  },
+  {
+    "id": "R1_047",
+    "wav": "R1_ceiling_gl/R1_047.wav",
+    "ref": "father",
+    "task": "R1"
+  },
+  {
+    "id": "R1_048",
+    "wav": "R1_ceiling_gl/R1_048.wav",
+    "ref": "arcade",
+    "task": "R1"
+  },
+  {
+    "id": "R1_049",
+    "wav": "R1_ceiling_gl/R1_049.wav",
+    "ref": "camera",
+    "task": "R1"
+  },
+  {
+    "id": "R1_050",
+    "wav": "R1_ceiling_gl/R1_050.wav",
+    "ref": "almost",
+    "task": "R1"
+  },
+  {
+    "id": "R1_051",
+    "wav": "R1_ceiling_gl/R1_051.wav",
+    "ref": "vision",
+    "task": "R1"
+  },
+  {
+    "id": "R1_052",
+    "wav": "R1_ceiling_gl/R1_052.wav",
+    "ref": "lovely",
+    "task": "R1"
+  },
+  {
+    "id": "R1_053",
+    "wav": "R1_ceiling_gl/R1_053.wav",
+    "ref": "public",
+    "task": "R1"
+  },
+  {
+    "id": "R1_054",
+    "wav": "R1_ceiling_gl/R1_054.wav",
+    "ref": "company",
+    "task": "R1"
+  },
+  {
+    "id": "R1_055",
+    "wav": "R1_ceiling_gl/R1_055.wav",
+    "ref": "paddock",
+    "task": "R1"
+  },
+  {
+    "id": "R1_056",
+    "wav": "R1_ceiling_gl/R1_056.wav",
+    "ref": "welcome",
+    "task": "R1"
+  },
+  {
+    "id": "R1_057",
+    "wav": "R1_ceiling_gl/R1_057.wav",
+    "ref": "comment",
+    "task": "R1"
+  },
+  {
+    "id": "R1_058",
+    "wav": "R1_ceiling_gl/R1_058.wav",
+    "ref": "instead",
+    "task": "R1"
+  },
+  {
+    "id": "R1_059",
+    "wav": "R1_ceiling_gl/R1_059.wav",
+    "ref": "fragile",
+    "task": "R1"
+  },
+  {
+    "id": "R1_060",
+    "wav": "R1_ceiling_gl/R1_060.wav",
+    "ref": "justice",
+    "task": "R1"
+  },
+  {
+    "id": "R1_061",
+    "wav": "R1_ceiling_gl/R1_061.wav",
+    "ref": "reflect",
+    "task": "R1"
+  },
+  {
+    "id": "R1_062",
+    "wav": "R1_ceiling_gl/R1_062.wav",
+    "ref": "staring",
+    "task": "R1"
+  },
+  {
+    "id": "R1_063",
+    "wav": "R1_ceiling_gl/R1_063.wav",
+    "ref": "explain",
+    "task": "R1"
+  },
+  {
+    "id": "R1_064",
+    "wav": "R1_ceiling_gl/R1_064.wav",
+    "ref": "overrun",
+    "task": "R1"
+  },
+  {
+    "id": "R1_065",
+    "wav": "R1_ceiling_gl/R1_065.wav",
+    "ref": "breathe",
+    "task": "R1"
+  },
+  {
+    "id": "R1_066",
+    "wav": "R1_ceiling_gl/R1_066.wav",
+    "ref": "grandma",
+    "task": "R1"
+  },
+  {
+    "id": "R1_067",
+    "wav": "R1_ceiling_gl/R1_067.wav",
+    "ref": "jewelry",
+    "task": "R1"
+  },
+  {
+    "id": "R1_068",
+    "wav": "R1_ceiling_gl/R1_068.wav",
+    "ref": "amateur",
+    "task": "R1"
+  },
+  {
+    "id": "R1_069",
+    "wav": "R1_ceiling_gl/R1_069.wav",
+    "ref": "together",
+    "task": "R1"
+  },
+  {
+    "id": "R1_070",
+    "wav": "R1_ceiling_gl/R1_070.wav",
+    "ref": "staggers",
+    "task": "R1"
+  },
+  {
+    "id": "R1_071",
+    "wav": "R1_ceiling_gl/R1_071.wav",
+    "ref": "recently",
+    "task": "R1"
+  },
+  {
+    "id": "R1_072",
+    "wav": "R1_ceiling_gl/R1_072.wav",
+    "ref": "pandemic",
+    "task": "R1"
+  },
+  {
+    "id": "R1_073",
+    "wav": "R1_ceiling_gl/R1_073.wav",
+    "ref": "swinging",
+    "task": "R1"
+  },
+  {
+    "id": "R1_074",
+    "wav": "R1_ceiling_gl/R1_074.wav",
+    "ref": "movement",
+    "task": "R1"
+  },
+  {
+    "id": "R1_075",
+    "wav": "R1_ceiling_gl/R1_075.wav",
+    "ref": "garrison",
+    "task": "R1"
+  },
+  {
+    "id": "R1_076",
+    "wav": "R1_ceiling_gl/R1_076.wav",
+    "ref": "finished",
+    "task": "R1"
+  },
+  {
+    "id": "R1_077",
+    "wav": "R1_ceiling_gl/R1_077.wav",
+    "ref": "literally",
+    "task": "R1"
+  },
+  {
+    "id": "R1_078",
+    "wav": "R1_ceiling_gl/R1_078.wav",
+    "ref": "beautiful",
+    "task": "R1"
+  },
+  {
+    "id": "R1_079",
+    "wav": "R1_ceiling_gl/R1_079.wav",
+    "ref": "volunteer",
+    "task": "R1"
+  },
+  {
+    "id": "R1_080",
+    "wav": "R1_ceiling_gl/R1_080.wav",
+    "ref": "associate",
+    "task": "R1"
+  },
+  {
+    "id": "R1_081",
+    "wav": "R1_ceiling_gl/R1_081.wav",
+    "ref": "undefined",
+    "task": "R1"
+  },
+  {
+    "id": "R1_082",
+    "wav": "R1_ceiling_gl/R1_082.wav",
+    "ref": "sculpture",
+    "task": "R1"
+  },
+  {
+    "id": "R1_083",
+    "wav": "R1_ceiling_gl/R1_083.wav",
+    "ref": "earthquake",
+    "task": "R1"
+  },
+  {
+    "id": "R1_084",
+    "wav": "R1_ceiling_gl/R1_084.wav",
+    "ref": "everything",
+    "task": "R1"
+  },
+  {
+    "id": "R1_085",
+    "wav": "R1_ceiling_gl/R1_085.wav",
+    "ref": "previously",
+    "task": "R1"
+  },
+  {
+    "id": "R1_086",
+    "wav": "R1_ceiling_gl/R1_086.wav",
+    "ref": "singleness",
+    "task": "R1"
+  },
+  {
+    "id": "R1_087",
+    "wav": "R1_ceiling_gl/R1_087.wav",
+    "ref": "lieutenant",
+    "task": "R1"
+  },
+  {
+    "id": "R1_088",
+    "wav": "R1_ceiling_gl/R1_088.wav",
+    "ref": "reversible",
+    "task": "R1"
+  },
+  {
+    "id": "R1_089",
+    "wav": "R1_ceiling_gl/R1_089.wav",
+    "ref": "absolutely",
+    "task": "R1"
+  },
+  {
+    "id": "R1_090",
+    "wav": "R1_ceiling_gl/R1_090.wav",
+    "ref": "innovation",
+    "task": "R1"
+  },
+  {
+    "id": "R1_091",
+    "wav": "R1_ceiling_gl/R1_091.wav",
+    "ref": "friendship",
+    "task": "R1"
+  },
+  {
+    "id": "R1_092",
+    "wav": "R1_ceiling_gl/R1_092.wav",
+    "ref": "unsuitable",
+    "task": "R1"
+  },
+  {
+    "id": "R1_093",
+    "wav": "R1_ceiling_gl/R1_093.wav",
+    "ref": "revolution",
+    "task": "R1"
+  },
+  {
+    "id": "R1_094",
+    "wav": "R1_ceiling_gl/R1_094.wav",
+    "ref": "apocalypse",
+    "task": "R1"
+  },
+  {
+    "id": "R1_095",
+    "wav": "R1_ceiling_gl/R1_095.wav",
+    "ref": "fascinating",
+    "task": "R1"
+  },
+  {
+    "id": "R1_096",
+    "wav": "R1_ceiling_gl/R1_096.wav",
+    "ref": "development",
+    "task": "R1"
+  },
+  {
+    "id": "R1_097",
+    "wav": "R1_ceiling_gl/R1_097.wav",
+    "ref": "unpublished",
+    "task": "R1"
+  },
+  {
+    "id": "R1_098",
+    "wav": "R1_ceiling_gl/R1_098.wav",
+    "ref": "proposition",
+    "task": "R1"
+  },
+  {
+    "id": "R1_099",
+    "wav": "R1_ceiling_gl/R1_099.wav",
+    "ref": "architecture",
+    "task": "R1"
+  },
+  {
+    "id": "R1_100",
+    "wav": "R1_ceiling_gl/R1_100.wav",
+    "ref": "unbelievable",
+    "task": "R1"
+  },
+  {
+    "id": "R3_001",
+    "wav": "R3_ceiling_gl/R3_001.wav",
+    "ref": "pink stove",
+    "task": "R3"
+  },
+  {
+    "id": "R3_002",
+    "wav": "R3_ceiling_gl/R3_002.wav",
+    "ref": "bronze fork",
+    "task": "R3"
+  },
+  {
+    "id": "R3_003",
+    "wav": "R3_ceiling_gl/R3_003.wav",
+    "ref": "warm frog",
+    "task": "R3"
+  },
+  {
+    "id": "R3_004",
+    "wav": "R3_ceiling_gl/R3_004.wav",
+    "ref": "dry drum",
+    "task": "R3"
+  },
+  {
+    "id": "R3_005",
+    "wav": "R3_ceiling_gl/R3_005.wav",
+    "ref": "thin crab",
+    "task": "R3"
+  },
+  {
+    "id": "R3_006",
+    "wav": "R3_ceiling_gl/R3_006.wav",
+    "ref": "cold bench",
+    "task": "R3"
+  },
+  {
+    "id": "R3_007",
+    "wav": "R3_ceiling_gl/R3_007.wav",
+    "ref": "tall wasp",
+    "task": "R3"
+  },
+  {
+    "id": "R3_008",
+    "wav": "R3_ceiling_gl/R3_008.wav",
+    "ref": "wild peach",
+    "task": "R3"
+  },
+  {
+    "id": "R3_009",
+    "wav": "R3_ceiling_gl/R3_009.wav",
+    "ref": "sweet dust",
+    "task": "R3"
+  },
+  {
+    "id": "R3_010",
+    "wav": "R3_ceiling_gl/R3_010.wav",
+    "ref": "small globe",
+    "task": "R3"
+  },
+  {
+    "id": "R3_011",
+    "wav": "R3_ceiling_gl/R3_011.wav",
+    "ref": "crisp wax",
+    "task": "R3"
+  },
+  {
+    "id": "R3_012",
+    "wav": "R3_ceiling_gl/R3_012.wav",
+    "ref": "round flask",
+    "task": "R3"
+  },
+  {
+    "id": "R3_013",
+    "wav": "R3_ceiling_gl/R3_013.wav",
+    "ref": "deep sponge",
+    "task": "R3"
+  },
+  {
+    "id": "R3_014",
+    "wav": "R3_ceiling_gl/R3_014.wav",
+    "ref": "rough cloud",
+    "task": "R3"
+  },
+  {
+    "id": "R3_015",
+    "wav": "R3_ceiling_gl/R3_015.wav",
+    "ref": "cheap skirt",
+    "task": "R3"
+  },
+  {
+    "id": "R3_016",
+    "wav": "R3_ceiling_gl/R3_016.wav",
+    "ref": "steep porch",
+    "task": "R3"
+  },
+  {
+    "id": "R3_017",
+    "wav": "R3_ceiling_gl/R3_017.wav",
+    "ref": "plastic candle",
+    "task": "R3"
+  },
+  {
+    "id": "R3_018",
+    "wav": "R3_ceiling_gl/R3_018.wav",
+    "ref": "yellow basket",
+    "task": "R3"
+  },
+  {
+    "id": "R3_019",
+    "wav": "R3_ceiling_gl/R3_019.wav",
+    "ref": "silver blanket",
+    "task": "R3"
+  },
+  {
+    "id": "R3_020",
+    "wav": "R3_ceiling_gl/R3_020.wav",
+    "ref": "frozen lemon",
+    "task": "R3"
+  },
+  {
+    "id": "R3_021",
+    "wav": "R3_ceiling_gl/R3_021.wav",
+    "ref": "copper kettle",
+    "task": "R3"
+  },
+  {
+    "id": "R3_022",
+    "wav": "R3_ceiling_gl/R3_022.wav",
+    "ref": "velvet ribbon",
+    "task": "R3"
+  },
+  {
+    "id": "R3_023",
+    "wav": "R3_ceiling_gl/R3_023.wav",
+    "ref": "broken compass",
+    "task": "R3"
+  },
+  {
+    "id": "R3_024",
+    "wav": "R3_ceiling_gl/R3_024.wav",
+    "ref": "purple cabbage",
+    "task": "R3"
+  },
+  {
+    "id": "R3_025",
+    "wav": "R3_ceiling_gl/R3_025.wav",
+    "ref": "gentle camel",
+    "task": "R3"
+  },
+  {
+    "id": "R3_026",
+    "wav": "R3_ceiling_gl/R3_026.wav",
+    "ref": "twelve pale grapes",
+    "task": "R3"
+  },
+  {
+    "id": "R3_027",
+    "wav": "R3_ceiling_gl/R3_027.wav",
+    "ref": "nine brass spoons",
+    "task": "R3"
+  },
+  {
+    "id": "R3_028",
+    "wav": "R3_ceiling_gl/R3_028.wav",
+    "ref": "ten warm clams",
+    "task": "R3"
+  },
+  {
+    "id": "R3_029",
+    "wav": "R3_ceiling_gl/R3_029.wav",
+    "ref": "seven cold benches",
+    "task": "R3"
+  },
+  {
+    "id": "R3_030",
+    "wav": "R3_ceiling_gl/R3_030.wav",
+    "ref": "six bright lamps",
+    "task": "R3"
+  },
+  {
+    "id": "R3_031",
+    "wav": "R3_ceiling_gl/R3_031.wav",
+    "ref": "nine fresh moths",
+    "task": "R3"
+  },
+  {
+    "id": "R3_032",
+    "wav": "R3_ceiling_gl/R3_032.wav",
+    "ref": "three dry sponges",
+    "task": "R3"
+  },
+  {
+    "id": "R3_033",
+    "wav": "R3_ceiling_gl/R3_033.wav",
+    "ref": "five tall flasks",
+    "task": "R3"
+  },
+  {
+    "id": "R3_034",
+    "wav": "R3_ceiling_gl/R3_034.wav",
+    "ref": "six rough shells",
+    "task": "R3"
+  },
+  {
+    "id": "R3_035",
+    "wav": "R3_ceiling_gl/R3_035.wav",
+    "ref": "nine crisp skirts",
+    "task": "R3"
+  },
+  {
+    "id": "R3_036",
+    "wav": "R3_ceiling_gl/R3_036.wav",
+    "ref": "five clean stoves",
+    "task": "R3"
+  },
+  {
+    "id": "R3_037",
+    "wav": "R3_ceiling_gl/R3_037.wav",
+    "ref": "three pink clouds",
+    "task": "R3"
+  },
+  {
+    "id": "R3_038",
+    "wav": "R3_ceiling_gl/R3_038.wav",
+    "ref": "ten deep wells",
+    "task": "R3"
+  },
+  {
+    "id": "R3_039",
+    "wav": "R3_ceiling_gl/R3_039.wav",
+    "ref": "five small goats",
+    "task": "R3"
+  },
+  {
+    "id": "R3_040",
+    "wav": "R3_ceiling_gl/R3_040.wav",
+    "ref": "seven steep roofs",
+    "task": "R3"
+  },
+  {
+    "id": "R3_041",
+    "wav": "R3_ceiling_gl/R3_041.wav",
+    "ref": "six smooth stones",
+    "task": "R3"
+  },
+  {
+    "id": "R3_042",
+    "wav": "R3_ceiling_gl/R3_042.wav",
+    "ref": "seven yellow baskets",
+    "task": "R3"
+  },
+  {
+    "id": "R3_043",
+    "wav": "R3_ceiling_gl/R3_043.wav",
+    "ref": "five wooden buckets",
+    "task": "R3"
+  },
+  {
+    "id": "R3_044",
+    "wav": "R3_ceiling_gl/R3_044.wav",
+    "ref": "twelve silver blankets",
+    "task": "R3"
+  },
+  {
+    "id": "R3_045",
+    "wav": "R3_ceiling_gl/R3_045.wav",
+    "ref": "six frozen lemons",
+    "task": "R3"
+  },
+  {
+    "id": "R3_046",
+    "wav": "R3_ceiling_gl/R3_046.wav",
+    "ref": "nine copper kettles",
+    "task": "R3"
+  },
+  {
+    "id": "R3_047",
+    "wav": "R3_ceiling_gl/R3_047.wav",
+    "ref": "three plastic candles",
+    "task": "R3"
+  },
+  {
+    "id": "R3_048",
+    "wav": "R3_ceiling_gl/R3_048.wav",
+    "ref": "seven broken compasses",
+    "task": "R3"
+  },
+  {
+    "id": "R3_049",
+    "wav": "R3_ceiling_gl/R3_049.wav",
+    "ref": "five purple cabbages",
+    "task": "R3"
+  },
+  {
+    "id": "R3_050",
+    "wav": "R3_ceiling_gl/R3_050.wav",
+    "ref": "nine hidden tunnels",
+    "task": "R3"
+  },
+  {
+    "id": "R3_051",
+    "wav": "R3_ceiling_gl/R3_051.wav",
+    "ref": "tall cranes guard lamps",
+    "task": "R3"
+  },
+  {
+    "id": "R3_052",
+    "wav": "R3_ceiling_gl/R3_052.wav",
+    "ref": "small foxes dig clay",
+    "task": "R3"
+  },
+  {
+    "id": "R3_053",
+    "wav": "R3_ceiling_gl/R3_053.wav",
+    "ref": "calm seals push stones",
+    "task": "R3"
+  },
+  {
+    "id": "R3_054",
+    "wav": "R3_ceiling_gl/R3_054.wav",
+    "ref": "brown dogs guard benches",
+    "task": "R3"
+  },
+  {
+    "id": "R3_055",
+    "wav": "R3_ceiling_gl/R3_055.wav",
+    "ref": "ten birds drop twigs",
+    "task": "R3"
+  },
+  {
+    "id": "R3_056",
+    "wav": "R3_ceiling_gl/R3_056.wav",
+    "ref": "three snails cross glass",
+    "task": "R3"
+  },
+  {
+    "id": "R3_057",
+    "wav": "R3_ceiling_gl/R3_057.wav",
+    "ref": "thin cats climb fences",
+    "task": "R3"
+  },
+  {
+    "id": "R3_058",
+    "wav": "R3_ceiling_gl/R3_058.wav",
+    "ref": "wild pigs crush grapes",
+    "task": "R3"
+  },
+  {
+    "id": "R3_059",
+    "wav": "R3_ceiling_gl/R3_059.wav",
+    "ref": "cheap clocks tick slowly",
+    "task": "R3"
+  },
+  {
+    "id": "R3_060",
+    "wav": "R3_ceiling_gl/R3_060.wav",
+    "ref": "soft clouds drift north",
+    "task": "R3"
+  },
+  {
+    "id": "R3_061",
+    "wav": "R3_ceiling_gl/R3_061.wav",
+    "ref": "sweet figs fall down",
+    "task": "R3"
+  },
+  {
+    "id": "R3_062",
+    "wav": "R3_ceiling_gl/R3_062.wav",
+    "ref": "dry leaves block drains",
+    "task": "R3"
+  },
+  {
+    "id": "R3_063",
+    "wav": "R3_ceiling_gl/R3_063.wav",
+    "ref": "pink sails catch wind",
+    "task": "R3"
+  },
+  {
+    "id": "R3_064",
+    "wav": "R3_ceiling_gl/R3_064.wav",
+    "ref": "yellow spiders carry baskets",
+    "task": "R3"
+  },
+  {
+    "id": "R3_065",
+    "wav": "R3_ceiling_gl/R3_065.wav",
+    "ref": "twelve rabbits collect lemons",
+    "task": "R3"
+  },
+  {
+    "id": "R3_066",
+    "wav": "R3_ceiling_gl/R3_066.wav",
+    "ref": "nine camels climb canyons",
+    "task": "R3"
+  },
+  {
+    "id": "R3_067",
+    "wav": "R3_ceiling_gl/R3_067.wav",
+    "ref": "ten lizards watch tunnels",
+    "task": "R3"
+  },
+  {
+    "id": "R3_068",
+    "wav": "R3_ceiling_gl/R3_068.wav",
+    "ref": "five squirrels hide almonds",
+    "task": "R3"
+  },
+  {
+    "id": "R3_069",
+    "wav": "R3_ceiling_gl/R3_069.wav",
+    "ref": "six otters push anchors",
+    "task": "R3"
+  },
+  {
+    "id": "R3_070",
+    "wav": "R3_ceiling_gl/R3_070.wav",
+    "ref": "twelve badgers dig pockets",
+    "task": "R3"
+  },
+  {
+    "id": "R3_071",
+    "wav": "R3_ceiling_gl/R3_071.wav",
+    "ref": "six turtles follow lanterns",
+    "task": "R3"
+  },
+  {
+    "id": "R3_072",
+    "wav": "R3_ceiling_gl/R3_072.wav",
+    "ref": "nine monkeys polish mirrors",
+    "task": "R3"
+  },
+  {
+    "id": "R3_073",
+    "wav": "R3_ceiling_gl/R3_073.wav",
+    "ref": "cold soap melts fast",
+    "task": "R3"
+  },
+  {
+    "id": "R3_074",
+    "wav": "R3_ceiling_gl/R3_074.wav",
+    "ref": "sharp mice climb ropes",
+    "task": "R3"
+  },
+  {
+    "id": "R3_075",
+    "wav": "R3_ceiling_gl/R3_075.wav",
+    "ref": "five goats chew moss",
+    "task": "R3"
+  },
+  {
+    "id": "R3_076",
+    "wav": "R3_ceiling_gl/R3_076.wav",
+    "ref": "six calm seals push stones",
+    "task": "R3"
+  },
+  {
+    "id": "R3_077",
+    "wav": "R3_ceiling_gl/R3_077.wav",
+    "ref": "brown dogs chase loud moths",
+    "task": "R3"
+  },
+  {
+    "id": "R3_078",
+    "wav": "R3_ceiling_gl/R3_078.wav",
+    "ref": "clean birds drop thin twigs",
+    "task": "R3"
+  },
+  {
+    "id": "R3_079",
+    "wav": "R3_ceiling_gl/R3_079.wav",
+    "ref": "three gray snails cross glass",
+    "task": "R3"
+  },
+  {
+    "id": "R3_080",
+    "wav": "R3_ceiling_gl/R3_080.wav",
+    "ref": "seven dark bats leave caves",
+    "task": "R3"
+  },
+  {
+    "id": "R3_081",
+    "wav": "R3_ceiling_gl/R3_081.wav",
+    "ref": "five tall cranes guard boats",
+    "task": "R3"
+  },
+  {
+    "id": "R3_082",
+    "wav": "R3_ceiling_gl/R3_082.wav",
+    "ref": "six round flasks hold sand",
+    "task": "R3"
+  },
+  {
+    "id": "R3_083",
+    "wav": "R3_ceiling_gl/R3_083.wav",
+    "ref": "bright stars guide slow ships",
+    "task": "R3"
+  },
+  {
+    "id": "R3_084",
+    "wav": "R3_ceiling_gl/R3_084.wav",
+    "ref": "small cats watch loud drums",
+    "task": "R3"
+  },
+  {
+    "id": "R3_085",
+    "wav": "R3_ceiling_gl/R3_085.wav",
+    "ref": "sharp forks pierce crisp bread",
+    "task": "R3"
+  },
+  {
+    "id": "R3_086",
+    "wav": "R3_ceiling_gl/R3_086.wav",
+    "ref": "dry chalk marks black slate",
+    "task": "R3"
+  },
+  {
+    "id": "R3_087",
+    "wav": "R3_ceiling_gl/R3_087.wav",
+    "ref": "seven yellow turtles cross bridges",
+    "task": "R3"
+  },
+  {
+    "id": "R3_088",
+    "wav": "R3_ceiling_gl/R3_088.wav",
+    "ref": "five clever monkeys open buckets",
+    "task": "R3"
+  },
+  {
+    "id": "R3_089",
+    "wav": "R3_ceiling_gl/R3_089.wav",
+    "ref": "twelve quiet rabbits collect lemons",
+    "task": "R3"
+  },
+  {
+    "id": "R3_090",
+    "wav": "R3_ceiling_gl/R3_090.wav",
+    "ref": "six gentle penguins follow dolphins",
+    "task": "R3"
+  },
+  {
+    "id": "R3_091",
+    "wav": "R3_ceiling_gl/R3_091.wav",
+    "ref": "nine tall camels climb canyons",
+    "task": "R3"
+  },
+  {
+    "id": "R3_092",
+    "wav": "R3_ceiling_gl/R3_092.wav",
+    "ref": "three tiny beetles inspect candles",
+    "task": "R3"
+  },
+  {
+    "id": "R3_093",
+    "wav": "R3_ceiling_gl/R3_093.wav",
+    "ref": "ten green lizards watch tunnels",
+    "task": "R3"
+  },
+  {
+    "id": "R3_094",
+    "wav": "R3_ceiling_gl/R3_094.wav",
+    "ref": "eleven strong donkeys pull blankets",
+    "task": "R3"
+  },
+  {
+    "id": "R3_095",
+    "wav": "R3_ceiling_gl/R3_095.wav",
+    "ref": "five quick squirrels hide almonds",
+    "task": "R3"
+  },
+  {
+    "id": "R3_096",
+    "wav": "R3_ceiling_gl/R3_096.wav",
+    "ref": "six playful otters push anchors",
+    "task": "R3"
+  },
+  {
+    "id": "R3_097",
+    "wav": "R3_ceiling_gl/R3_097.wav",
+    "ref": "three silent foxes guard kettles",
+    "task": "R3"
+  },
+  {
+    "id": "R3_098",
+    "wav": "R3_ceiling_gl/R3_098.wav",
+    "ref": "ten bright parrots taste cabbages",
+    "task": "R3"
+  },
+  {
+    "id": "R3_099",
+    "wav": "R3_ceiling_gl/R3_099.wav",
+    "ref": "five giant eagles circle islands",
+    "task": "R3"
+  },
+  {
+    "id": "R3_100",
+    "wav": "R3_ceiling_gl/R3_100.wav",
+    "ref": "seven silver dolphins jump waves",
+    "task": "R3"
+  }
+]

@@ -1,0 +1,22 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+outputs/
+data/raw_r1_mp3/
+data/raw_r1_wavs/
+data/raw_r3_wavs/
+data/raw_r3_extra_wavs/
+data/raw_zh_syllables/
+.DS_Store
+
+# Generated locally by dataset/synthesize_local.py. Apple system voices may not be redistributed.
+data/wavs/R2/
+data/wavs/R3/
+data/wavs/R3_ceiling_gl/
+data/pngs/R2/
+data/pngs/R3/
+data/wavs/R4/R4_0[0-4][0-9].wav
+data/wavs/R4/R4_050.wav
+data/pngs/R4/R4_0[0-4][0-9].png
+data/pngs/R4/R4_050.png
