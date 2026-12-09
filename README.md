@@ -26,19 +26,19 @@
 
 <sub>Gemini 4 Neon · Chinese pentatonic · 8 s · <a href="casestudy/instrumental/code/gemini-4-neon__orig_moonlit_pentatonic.py">code the model wrote</a></sub>
 
-<!-- VIDEO 01: on github.com, drag demos/readme_videos/01_instrumental_moonlit_pentatonic_gemini.mp4 onto the next line, then delete this comment. -->
+https://github.com/user-attachments/assets/52796959-1c62-4d96-88bf-307aa6e184ed
 
 #### 02 · Midnight Jazz Waltz
 
 <sub>Gemini 4 Neon · jazz waltz in 3/4 · 8 s · <a href="casestudy/instrumental/code/gemini-4-neon__orig_jazz_waltz.py">code the model wrote</a></sub>
 
-<!-- VIDEO 02: on github.com, drag demos/readme_videos/02_instrumental_jazz_waltz_gemini.mp4 onto the next line, then delete this comment. -->
+https://github.com/user-attachments/assets/a83c11db-652d-46b7-b4cb-cd57985e274d
 
 #### 03 · Nocturne in D minor
 
 <sub>Claude Opus 5.5 · lo-fi synthwave · 8 s · <a href="casestudy/instrumental/code/claude-opus-5-5__orig_nocturne_dminor.py">code the model wrote</a></sub>
 
-<!-- VIDEO 03: on github.com, drag demos/readme_videos/03_instrumental_nocturne_dminor_claude.mp4 onto the next line, then delete this comment. -->
+https://github.com/user-attachments/assets/e3d28b72-d1ea-472b-8cb3-d9508f3c6b82
 
 ### With sung lyrics
 
@@ -50,7 +50,7 @@
 >
 > <sub>Whisper hears every word.</sub>
 
-<!-- VIDEO 04: on github.com, drag demos/readme_videos/04_song_starlight_vlm_r2.mp4 onto the next line, then delete this comment. -->
+https://github.com/user-attachments/assets/bc7da3f3-c5d9-4d5e-b6e1-0d2766eb3842
 
 #### 05 · Blue Rain
 
@@ -60,7 +60,7 @@
 >
 > <sub>Whisper hears 8 of the 9 words: “The rain falls so slow. Sing a sweet song.”</sub>
 
-<!-- VIDEO 05: on github.com, drag demos/readme_videos/05_song_blue_rain_vlm_r2.mp4 onto the next line, then delete this comment. -->
+https://github.com/user-attachments/assets/3af495ce-a778-4f83-824b-ce259311140c
 
 #### 06 · 星光 · Starlight
 
@@ -70,7 +70,7 @@
 >
 > <sub>Whisper hears 11 of the 12 characters.</sub>
 
-<!-- VIDEO 06: on github.com, drag demos/readme_videos/06_song_xingguang_zh_r2.mp4 onto the next line, then delete this comment. -->
+https://github.com/user-attachments/assets/124ef1aa-d720-4e63-aa86-d736e6a022d7
 
 <sub>The same pieces, with their spectrograms and audio players, are also on the <a href="https://BXZZcj.github.io/VoiceBench/">demo page</a>. How the critics work is described in Section 7 of the paper.</sub>
 
