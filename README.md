@@ -6,7 +6,6 @@
 
 **Anonymous Authors**
 
-<a href="#"><img src="https://img.shields.io/badge/Paper-ICML%202027%20submission-3E5C86" alt="Paper"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-2ea44f" alt="MIT License"></a>
 <a href="#-license"><img src="https://img.shields.io/badge/Data-see%20License-lightgrey" alt="Data license"></a>
 <img src="https://img.shields.io/badge/Python-%E2%89%A53.10-3776AB?logo=python&logoColor=white" alt="Python">
@@ -15,62 +14,86 @@
 
 ## 🎧 Songs drawn by language models
 
-> **No synthesizer, no audio library, no audio model.** Each piece below was made by a language model that wrote
+> <img width="381" height="19" alt="No synthesizer, no audio library, no audio model." src="https://github.com/user-attachments/assets/7f6e2032-34f2-431d-b2ca-697d2ed6cb07">
+>
+> Each piece below was made by a language model that wrote
 > Python code returning a **spectrogram**, a picture of sound with time from left to right and pitch from bottom
 > to top. The picture in each video is exactly the array the model drew. The sound is that picture turned into
 > audio with the Griffin-Lim algorithm, and nothing else.
 
-### Instrumental
+<table>
+<tbody>
+<tr>
+<td width="50%" valign="top">
 
-#### 01 · Moonlit Bamboo
+**01 · Moonlit Bamboo**
+
+https://github.com/user-attachments/assets/8da12e5a-545c-4b1d-9796-7712298bbc52
 
 <sub>Gemini 4 Neon · Chinese pentatonic · 8 s · <a href="casestudy/instrumental/code/gemini-4-neon__orig_moonlit_pentatonic.py">code the model wrote</a></sub>
 
-https://github.com/user-attachments/assets/52796959-1c62-4d96-88bf-307aa6e184ed
+</td>
+<td width="50%" valign="top">
 
-#### 02 · Midnight Jazz Waltz
+**02 · Midnight Jazz Waltz**
+
+https://github.com/user-attachments/assets/e8321d7e-f672-4ccb-899a-0479a661e3aa
 
 <sub>Gemini 4 Neon · jazz waltz in 3/4 · 8 s · <a href="casestudy/instrumental/code/gemini-4-neon__orig_jazz_waltz.py">code the model wrote</a></sub>
 
-https://github.com/user-attachments/assets/a83c11db-652d-46b7-b4cb-cd57985e274d
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-#### 03 · Nocturne in D minor
+**03 · Nocturne in D minor**
+
+https://github.com/user-attachments/assets/b5102b4f-f1d0-427f-a19c-0ed667cb81c0
 
 <sub>Claude Opus 5.5 · lo-fi synthwave · 8 s · <a href="casestudy/instrumental/code/claude-opus-5-5__orig_nocturne_dminor.py">code the model wrote</a></sub>
 
-https://github.com/user-attachments/assets/e3d28b72-d1ea-472b-8cb3-d9508f3c6b82
+</td>
+<td width="50%" valign="top">
 
-### With sung lyrics
+**04 · Starlight**
 
-#### 04 · Starlight
+https://github.com/user-attachments/assets/875efa53-8a5b-4688-ad7a-fab6e1c331b5
 
 <sub>Gemini 4 Neon, revised twice with a visual critic · synth ballad · 12 s · <a href="casestudy/songs/code/song1_synth_ballad__vlm_r2.py">code the model wrote</a></sub>
 
-> *“Starlight shines so bright, stay with me tonight”*
->
-> <sub>Whisper hears every word.</sub>
+<p><em>“Starlight shines so bright, stay with me tonight”</em><br>
+<sub>Whisper hears every word.</sub></p>
 
-https://github.com/user-attachments/assets/bc7da3f3-c5d9-4d5e-b6e1-0d2766eb3842
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-#### 05 · Blue Rain
+**05 · Blue Rain**
+
+https://github.com/user-attachments/assets/db404e84-be14-4204-be9a-d7652fd05938
 
 <sub>Gemini 4 Neon, revised twice with a visual critic · blues · 12 s · <a href="casestudy/songs/code/song3_blues_jazz__vlm_r2.py">code the model wrote</a></sub>
 
-> *“Blue rain falls so slow, sing a sweet song”*
->
-> <sub>Whisper hears 8 of the 9 words: “The rain falls so slow. Sing a sweet song.”</sub>
+<p><em>“Blue rain falls so slow, sing a sweet song”</em><br>
+<sub>Whisper hears 8 of the 9 words: “The rain falls so slow. Sing a sweet song.”</sub></p>
 
-https://github.com/user-attachments/assets/3af495ce-a778-4f83-824b-ce259311140c
+</td>
+<td width="50%" valign="top">
 
-#### 06 · 星光 · Starlight
+**06 · 星光 · Starlight**
+
+https://github.com/user-attachments/assets/4a7143bc-5996-4c9f-b67d-08f28882c0ec
 
 <sub>Gemini 4 Neon, revised twice with a metric critic · Mandarin piano pop · 12 s · <a href="casestudy/songs_zh/code/zh2_mandopop_piano__r2.py">code the model wrote</a></sub>
 
-> *“星光照亮黑夜，我在等你回来” · Starlight lights up the night, I am waiting for you to come back*
->
-> <sub>Whisper hears 11 of the 12 characters.</sub>
+<p><em>“星光照亮黑夜，我在等你回来” · Starlight lights up the night, I am waiting for you to come back</em><br>
+<sub>Whisper hears 11 of the 12 characters.</sub></p>
 
-https://github.com/user-attachments/assets/124ef1aa-d720-4e63-aa86-d736e6a022d7
+</td>
+</tr>
+</tbody>
+</table>
 
 <sub>The same pieces, with their spectrograms and audio players, are also on the <a href="https://BXZZcj.github.io/VoiceBench/">demo page</a>. How the critics work is described in Section 7 of the paper.</sub>
 
