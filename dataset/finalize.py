@@ -1,4 +1,4 @@
-"""Assemble the 500 VoiceBench items into data/manifests/voicebench_500.json.
+"""Assemble the 500 SpectroBench items into data/manifests/spectrobench_500.json.
 
 R1 and R3 keep only recordings that both speech recognizers (Whisper-large-v3 and wav2vec 2.0) transcribe
 correctly, using the recognizer results in data/sources/asr_filter_results.json and asr_r3_extra_results.json.
@@ -17,7 +17,7 @@ from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BENCH = os.path.join(ROOT, "data")
-sys.path.insert(0, os.path.join(ROOT, "voicebench"))
+sys.path.insert(0, os.path.join(ROOT, "spectrobench"))
 from render import load_wav_16k, render_bench_spectrogram
 from sandbox import stft_ceiling_roundtrip
 
@@ -277,7 +277,7 @@ def main():
 
     out_dir = os.path.join(BENCH, "manifests")
     os.makedirs(out_dir, exist_ok=True)
-    json.dump([release_view(x) for x in full_500], open(os.path.join(out_dir, "voicebench_500.json"), "w"), ensure_ascii=False, indent=2)
+    json.dump([release_view(x) for x in full_500], open(os.path.join(out_dir, "spectrobench_500.json"), "w"), ensure_ascii=False, indent=2)
 
     # Also build ceiling GL manifest for Dual-ASR upper bound check (100 R1 + 100 R3)
     ceil_man = (
@@ -286,7 +286,7 @@ def main():
     )
     json.dump(ceil_man, open(os.path.join(src_dir, "ceiling_gl_200.json"), "w"), ensure_ascii=False, indent=2)
 
-    print(f"Wrote data/manifests/voicebench_500.json with {len(full_500)} items.", flush=True)
+    print(f"Wrote data/manifests/spectrobench_500.json with {len(full_500)} items.", flush=True)
 
 
 if __name__ == "__main__":

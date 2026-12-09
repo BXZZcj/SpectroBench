@@ -18,11 +18,11 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from scipy.io import wavfile
 
-ROOT = os.environ.get("VOICEBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+ROOT = os.environ.get("SPECTROBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engine import DIAG_DIR, PNG_DIR, SONGS, WAV_DIR, render_vocal_music_png
 
-ARTIFACTS_DIR = os.environ.get("VOICEBENCH_DEMO_DIR", os.path.join(ROOT, "outputs"))
+ARTIFACTS_DIR = os.environ.get("SPECTROBENCH_DEMO_DIR", os.path.join(ROOT, "outputs"))
 DEMO_DIR = os.path.join(ARTIFACTS_DIR, "vocal_song_demos")
 os.makedirs(DEMO_DIR, exist_ok=True)
 
@@ -83,7 +83,7 @@ def judge_single(item):
         "`BLIND_SCORES: {\"lyric\": X, \"melody\": Y, \"mix\": Z, \"overall\": W}`"
     )
     cmd = [
-        os.environ.get("VOICEBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
+        os.environ.get("SPECTROBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
         "--model", "claude-opus-5-5",
         "--effort", "high",
         "--no-session-persistence",
@@ -136,7 +136,7 @@ def judge_within_song_rank(song_id, staged):
         "`BLIND_RANK: {\"first\": \"X\", \"second\": \"Y\", \"third\": \"Z\"}`"
     )
     cmd = [
-        os.environ.get("VOICEBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
+        os.environ.get("SPECTROBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
         "--model", "claude-opus-5-5",
         "--effort", "high",
         "--no-session-persistence",

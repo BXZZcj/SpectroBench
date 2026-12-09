@@ -18,7 +18,7 @@ import scipy.signal as sps
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIG_DIR = os.path.join(ROOT, "outputs", "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
-sys.path.insert(0, os.path.join(ROOT, "voicebench"))
+sys.path.insert(0, os.path.join(ROOT, "spectrobench"))
 from render import load_wav_16k as load_wav_normalized  # noqa: E402  identical loader
 
 # Palette: validated categorical order from the dataviz reference palette

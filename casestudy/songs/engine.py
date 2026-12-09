@@ -24,7 +24,7 @@ import numpy as np
 from scipy.io import wavfile
 from scipy.signal import istft, stft
 
-ROOT = os.environ.get("VOICEBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+ROOT = os.environ.get("SPECTROBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 EXP6_DIR = os.path.join(ROOT, "results", "exp6_critic_actor_songs")
 CODE_DIR = os.path.join(EXP6_DIR, "code")
 WAV_DIR = os.path.join(EXP6_DIR, "wavs")
@@ -493,7 +493,7 @@ def run_vlm_critic_single(uid: str, song_id: str, png_path: str):
         "End with a single JSON line: `CRITIC_SCORES: {\"lyric\": X, \"melody\": Y, \"mix\": Z, \"overall\": W}`"
     )
     cmd = [
-        os.environ.get("VOICEBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
+        os.environ.get("SPECTROBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
         "--model", "claude-opus-5-5",
         "--effort", "high",
         "--no-session-persistence",

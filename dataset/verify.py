@@ -1,4 +1,4 @@
-"""Formal dataset integrity, balance, licensing, and leakage audit for VoiceBench."""
+"""Formal dataset integrity, balance, licensing, and leakage audit for SpectroBench."""
 import hashlib
 import json
 import os
@@ -24,7 +24,7 @@ def sha256_file(path):
 
 
 def main():
-    full_p = os.path.join(BENCH, "manifests", "voicebench_500.json")
+    full_p = os.path.join(BENCH, "manifests", "spectrobench_500.json")
     full = json.load(open(full_p, encoding="utf-8"))
 
     r1 = [x for x in full if x["task"] == "R1"]
@@ -119,7 +119,7 @@ def main():
             "duplicate_ids": sorted(k for k, v in Counter(x["id"] for x in full).items() if v > 1),
         },
         "sha256": {
-            "voicebench_500.json": sha256_file(full_p),
+            "spectrobench_500.json": sha256_file(full_p),
         },
     }
     out_p = os.path.join(ROOT, "results", "dataset_audit.json")

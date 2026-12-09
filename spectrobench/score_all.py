@@ -1,4 +1,4 @@
-"""Comprehensive scorer & statistical aggregator for VoiceBench.
+"""Comprehensive scorer & statistical aggregator for SpectroBench.
 
 Computes all primary & secondary metrics, Wilson 95% CIs, exact binomial / McNemar tests,
 valid-format rates, AST zero-DSP pass rates, upper/lower bounds, public vs private split

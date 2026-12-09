@@ -1,7 +1,7 @@
 """Build R2 (100 symmetric nonce grids), R3 candidates (132 unpredictable phrases),
 R4 (50 Mandarin tone sequences + 25 chords + 25 random melodies), and D1/D2/D3 (100 drawing targets).
 
-Strictly enforces the VoiceBench designs:
+Strictly enforces the SpectroBench designs:
   - R2: 50 Vowel x Onset + 50 Onset x Coda, balanced 25 A/B/C/D, 4 native voices, 0 dict words, human audit HTML
   - R3: 2, 3, 4, 5 words (33 candidates each -> Dual-ASR filter -> 25 each = 100), low-predictability, homophone-free
   - R4: 50 Mandarin tones (per-syllable F0 verified, zero T3 sandhi) + 25 chords (balanced A/B/C/D) + 25 random melodies
@@ -23,7 +23,7 @@ warnings.filterwarnings("ignore", category=wavfile.WavFileWarning)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BENCH = os.path.join(ROOT, "data")
-sys.path.insert(0, os.path.join(ROOT, "voicebench"))
+sys.path.insert(0, os.path.join(ROOT, "spectrobench"))
 from render import load_wav_16k, render_bench_spectrogram
 
 RNG = random.Random(20261207)

@@ -25,7 +25,7 @@ import requests
 from scipy.io import wavfile
 from scipy.signal import istft, stft
 
-ROOT = os.environ.get("VOICEBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+ROOT = os.environ.get("SPECTROBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 OUT_DIR = os.path.join(ROOT, "results", "original_music_showcase")
 WAV_DIR = os.path.join(OUT_DIR, "wavs")
 PNG_DIR = os.path.join(OUT_DIR, "pngs")
@@ -43,7 +43,7 @@ N_FRAMES = int(round(DUR * SR / HOP)) + 1
 TIMES = np.arange(N_FRAMES) * (HOP / SR)
 
 KEY_GEMINI = os.environ.get("KEY_GEMINI", "")
-BASE_V1BETA = os.environ.get("VOICEBENCH_GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta/models")
+BASE_V1BETA = os.environ.get("SPECTROBENCH_GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta/models")
 
 TASKS = [
     {
@@ -311,7 +311,7 @@ def render_music_png(wav: np.ndarray, png_path: str, title: str):
 
 def call_claude(prompt: str):
     cmd = [
-        os.environ.get("VOICEBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
+        os.environ.get("SPECTROBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
         "--model", "claude-opus-5-5",
         "--effort", "high",
         "--no-session-persistence",

@@ -5,7 +5,7 @@ import argparse
 import os
 import sys
 
-ROOT = os.environ.get("VOICEBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+ROOT = os.environ.get("SPECTROBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engine import CODE_DIR, execute_and_invert, run_non_llm_zh_critic_batch
 

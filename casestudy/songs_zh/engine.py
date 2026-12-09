@@ -22,7 +22,7 @@ import numpy as np
 from scipy.io import wavfile
 from scipy.signal import istft, stft
 
-ROOT = os.environ.get("VOICEBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+ROOT = os.environ.get("SPECTROBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 EXP6_ZH_DIR = os.path.join(ROOT, "results", "exp6_zh_vocal_songs")
 CODE_DIR = os.path.join(EXP6_ZH_DIR, "code")
 WAV_DIR = os.path.join(EXP6_ZH_DIR, "wavs")

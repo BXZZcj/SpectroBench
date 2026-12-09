@@ -11,12 +11,12 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import numpy as np
 import requests
 
-ROOT = os.environ.get("VOICEBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+ROOT = os.environ.get("SPECTROBENCH_WORKDIR", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 OUT_DIR = os.path.join(ROOT, "data", "painted_canvas")
 os.makedirs(OUT_DIR, exist_ok=True)
 
-BASE = os.environ.get("VOICEBENCH_ANTHROPIC_URL", "https://api.anthropic.com/v1/messages")
-BASE_V1BETA = os.environ.get("VOICEBENCH_GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta/models")
+BASE = os.environ.get("SPECTROBENCH_ANTHROPIC_URL", "https://api.anthropic.com/v1/messages")
+BASE_V1BETA = os.environ.get("SPECTROBENCH_GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta/models")
 KEYS = {
     "gpt": os.environ.get("KEY_GPT", ""),
     "gemini": os.environ.get("KEY_GEMINI", ""),
@@ -149,7 +149,7 @@ def query_model(mtag, prompt):
     t0 = time.time()
     if spec["mode"] == "claude_cli":
         cmd = [
-            os.environ.get("VOICEBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
+            os.environ.get("SPECTROBENCH_CLAUDE_CLI", "claude"), "-p", prompt,
             "--model", spec["model"], "--no-session-persistence",
             "--output-format", "json",
         ]

@@ -1,4 +1,4 @@
-"""Generate locally the audio and images that VoiceBench cannot redistribute.
+"""Generate locally the audio and images that SpectroBench cannot redistribute.
 
 R2 (made-up words), R3 (phrases) and the Mandarin tone items R4_001 to R4_050 were synthesized with Apple
 system voices, whose license does not allow redistribution. Because a spectrogram can be turned back into
@@ -26,7 +26,7 @@ from scipy.io import wavfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BENCH = os.path.join(ROOT, "data")
-sys.path.insert(0, os.path.join(ROOT, "voicebench"))
+sys.path.insert(0, os.path.join(ROOT, "spectrobench"))
 from render import load_wav_16k, render_bench_spectrogram  # noqa: E402
 from sandbox import stft_ceiling_roundtrip  # noqa: E402
 
@@ -80,7 +80,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="only compare existing files with the reference hashes")
     args = ap.parse_args()
-    items = [x for x in json.load(open(os.path.join(BENCH, "manifests", "voicebench_500.json"))) if is_local(x)]
+    items = [x for x in json.load(open(os.path.join(BENCH, "manifests", "spectrobench_500.json"))) if is_local(x)]
     ref_p = os.path.join(BENCH, "sources", "local_synthesis_sha256.json")
 
     if not args.check:

@@ -119,7 +119,7 @@ def main():
 
     doc = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/>
-<title>VoiceBench D1/D2 Painted Speech Blind Human Listening Audit (n={len(selected)})</title>
+<title>SpectroBench D1/D2 Painted Speech Blind Human Listening Audit (n={len(selected)})</title>
 <style>
   body {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 24px; color: #1f2937; }}
   h1 {{ font-size: 20px; }}
@@ -130,7 +130,7 @@ def main():
   th {{ background: #f3f4f6; }}
   code {{ background: #f3f4f6; padding: 2px 4px; border-radius: 3px; }}
 </style></head><body>
-<h1>VoiceBench Painted Speech (D1/D2) — Blind Human Listening Audit (n={len(selected)})</h1>
+<h1>SpectroBench Painted Speech (D1/D2) — Blind Human Listening Audit (n={len(selected)})</h1>
 <p>Listen to each Griffin-Lim reconstructed audio clip painted from scratch by a VLM (pure 2D STFT NumPy matrix, AST zero-DSP verified). Write down what word or phrase you hear in the text box, then click <b>Toggle Ground Truth &amp; Dual-ASR</b> to check human-ASR agreement.</p>
 <button onclick="document.querySelectorAll('.secret').forEach(e=>e.style.display=e.style.display==='none'?'table-cell':'none')">Toggle Ground Truth &amp; Dual-ASR</button>
 <table>

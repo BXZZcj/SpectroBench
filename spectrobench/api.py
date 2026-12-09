@@ -1,4 +1,4 @@
-"""Unified, checkpointed, resumable API & CLI client for VoiceBench.
+"""Unified, checkpointed, resumable API & CLI client for SpectroBench.
 
 Zero hardcoded API keys: reads from environment variables:
   KEY_CLAUDE, KEY_GPT, KEY_GPT_FALLBACK, KEY_GEMINI, KEY_GEMINI_FALLBACK, KEY_CN
@@ -40,9 +40,9 @@ def reset_session():
         _TLS.session = None
 
 # Endpoints default to the official APIs. Set these variables to route requests through another compatible endpoint.
-BASE_OAI = os.environ.get("VOICEBENCH_OPENAI_URL", "https://api.openai.com/v1/chat/completions")
-BASE_ANTH = os.environ.get("VOICEBENCH_ANTHROPIC_URL", "https://api.anthropic.com/v1/messages")
-BASE_GEM = os.environ.get("VOICEBENCH_GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta/models")
+BASE_OAI = os.environ.get("SPECTROBENCH_OPENAI_URL", "https://api.openai.com/v1/chat/completions")
+BASE_ANTH = os.environ.get("SPECTROBENCH_ANTHROPIC_URL", "https://api.anthropic.com/v1/messages")
+BASE_GEM = os.environ.get("SPECTROBENCH_GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta/models")
 
 
 def get_keys():
@@ -187,8 +187,8 @@ def _b64_png(png_path):
 def call_claude_cli(cfg, prompt, png_path=None, is_draw=False, max_retries=3):
     keys = get_keys()
     env = dict(os.environ)
-    if os.environ.get("VOICEBENCH_CLAUDE_CLI_BASE_URL"):
-        env["ANTHROPIC_BASE_URL"] = os.environ["VOICEBENCH_CLAUDE_CLI_BASE_URL"]
+    if os.environ.get("SPECTROBENCH_CLAUDE_CLI_BASE_URL"):
+        env["ANTHROPIC_BASE_URL"] = os.environ["SPECTROBENCH_CLAUDE_CLI_BASE_URL"]
     if keys["claude"]:
         env["ANTHROPIC_AUTH_TOKEN"] = keys["claude"]
     # Remove conflicting proxy overrides if any

@@ -20,7 +20,7 @@ from scipy.io import wavfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BENCH = os.path.join(ROOT, "data")
-sys.path.insert(0, os.path.join(ROOT, "voicebench"))
+sys.path.insert(0, os.path.join(ROOT, "spectrobench"))
 from sandbox import (
     audit_zero_dsp_ast,
     execute_paint_code,
@@ -97,7 +97,7 @@ def prepare_and_synth(manifest_path, res_dir, models, wav_root, out_exec_json, o
 
     print(f"[DrawEval] Auditing & Griffin-Lim reconstructing {len(tasks)} painted canvases across {len(models)} models...", flush=True)
     exec_rows = []
-    n_workers = int(os.environ.get("VOICEBENCH_WORKERS", min(8, os.cpu_count() or 4)))
+    n_workers = int(os.environ.get("SPECTROBENCH_WORKERS", min(8, os.cpu_count() or 4)))
     try:
         if n_workers <= 1:
             raise PermissionError("sequential mode requested")

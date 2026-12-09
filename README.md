@@ -1,10 +1,12 @@
 <div align="center">
 
-# VoiceBench
+# SpectroBench
 
 ### Can Vision-Language Models Read and Draw Voice?
 
 **Anonymous Authors**
+
+<p><a href="paper/SpectroBench_paper.pdf"><strong>Read the paper (PDF)</strong></a></p>
 
 <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-2ea44f" alt="MIT License"></a>
 <a href="#-license"><img src="https://img.shields.io/badge/Data-see%20License-lightgrey" alt="Data license"></a>
@@ -95,16 +97,16 @@ https://github.com/user-attachments/assets/dc94827d-2150-47ac-b982-994ef3e7a8bb
 </tbody>
 </table>
 
-<sub>The same pieces, with their spectrograms and audio players, are also on the <a href="https://BXZZcj.github.io/VoiceBench/">demo page</a>. How the critics work is described in Section 7 of the paper.</sub>
+<sub>The same pieces, with their spectrograms and audio players, are also on the <a href="https://BXZZcj.github.io/SpectroBench/">demo page</a>. How the critics work is described in Section 7 of the paper.</sub>
 
 ## 🔍 Overview
 
 <p align="center">
-  <img src="docs/overview.png" width="100%" alt="VoiceBench tests two abilities, Read and Draw">
+  <img src="docs/overview.png" width="100%" alt="SpectroBench tests two abilities, Read and Draw">
 </p>
 
 > **TL;DR** Any sound can be shown as a spectrogram, a picture in which time runs from left to right, pitch runs
-> from bottom to top and loud parts are dark. VoiceBench asks whether general vision-language models (VLMs) can
+> from bottom to top and loud parts are dark. SpectroBench asks whether general vision-language models (VLMs) can
 > **read** such pictures, saying what was spoken or played, and **draw** them, writing code that paints the
 > spectrogram of a requested word, phrase or melody, which we then play back as audio. The benchmark has
 > **400 Read items and 100 Draw items**. Every item, prompt, model answer and scoring script is released. Audio
@@ -158,8 +160,8 @@ question is also asked without the picture. Drawings are checked so that no audi
 ## 🛠 Installation
 
 ```bash
-git clone https://github.com/BXZZcj/VoiceBench.git
-cd VoiceBench
+git clone https://github.com/BXZZcj/SpectroBench.git
+cd SpectroBench
 python -m venv .venv && source .venv/bin/activate
 
 pip install -r requirements.txt          # reading, drawing sandbox and scoring
@@ -192,7 +194,7 @@ Load the items in Python:
 
 ```python
 import json
-items = json.load(open("data/manifests/voicebench_500.json"))
+items = json.load(open("data/manifests/spectrobench_500.json"))
 item = next(x for x in items if x["id"] == "R1_001")
 print(item["prompt_mc10"])              # the question shown with data/pngs/R1/R1_001.png
 print(item["ground_truth_word"])        # draw
@@ -234,7 +236,7 @@ Python function that returns the spectrogram as a 513 × T array of loudness val
 <details>
 <summary><b>Manifest fields</b></summary>
 
-`data/manifests/voicebench_500.json` holds one record per item. Paths are relative to `data/`.
+`data/manifests/spectrobench_500.json` holds one record per item. Paths are relative to `data/`.
 
 | Field | Meaning |
 |---|---|
@@ -265,12 +267,12 @@ The script runs four steps, each of which can also be run alone.
 
 | Step | Module | Output |
 |---|---|---|
-| 1. Query the model, 825 calls, resumable | `voicebench/run_eval.py`, `voicebench/api.py` | `outputs/<model>/model_outputs/<model>.jsonl` |
-| 2. Check and run each drawing, convert it to audio | `voicebench/score_drawing.py --action synth`, `voicebench/sandbox.py` | painted WAVs, `draw_exec.json` |
-| 3. Transcribe the drawn speech | `voicebench/asr.py` (CUDA, Apple MPS or CPU) | `draw_asr_results.json` |
-| 4. Score reading and drawing | `voicebench/score_drawing.py --action aggregate`, `voicebench/score_all.py` | `summary.json` |
+| 1. Query the model, 825 calls, resumable | `spectrobench/run_eval.py`, `spectrobench/api.py` | `outputs/<model>/model_outputs/<model>.jsonl` |
+| 2. Check and run each drawing, convert it to audio | `spectrobench/score_drawing.py --action synth`, `spectrobench/sandbox.py` | painted WAVs, `draw_exec.json` |
+| 3. Transcribe the drawn speech | `spectrobench/asr.py` (CUDA, Apple MPS or CPU) | `draw_asr_results.json` |
+| 4. Score reading and drawing | `spectrobench/score_drawing.py --action aggregate`, `spectrobench/score_all.py` | `summary.json` |
 
-To add a model, add an entry to `MODEL_CONFIGS` in `voicebench/api.py`. The backends cover OpenAI-style streaming,
+To add a model, add an entry to `MODEL_CONFIGS` in `spectrobench/api.py`. The backends cover OpenAI-style streaming,
 Anthropic-style streaming, the Gemini `v1beta` interface and the Claude Code command line.
 
 ## 🏆 Leaderboard
@@ -329,7 +331,7 @@ python paper/make_figures.py         # Figures 1 to 8, written to outputs/figure
 
 | Paper | Recreated from | Matches the paper |
 |---|---|---|
-| Table 1 · the 500 items | `data/manifests/voicebench_500.json` | exactly |
+| Table 1 · the 500 items | `data/manifests/spectrobench_500.json` | exactly |
 | Table 2 · answers with no options | `results/model_outputs/` | exactly |
 | Table 3 · the English songs | `paper/assets/songs/` measurements and judge rankings | exactly |
 | Figures 1, 4, 5, 6, 7 | model answers, drawing code, transcripts, `paper/assets/` | pixel for pixel |
@@ -366,7 +368,7 @@ audio is drawn with NumPy, so all of it can be shared.
 
 ## 🔁 Rebuilding the dataset
 
-Most of VoiceBench is generated by rules, and the full construction is released in `dataset/`. The `data/` folder
+Most of SpectroBench is generated by rules, and the full construction is released in `dataset/`. The `data/` folder
 already holds the result, so rebuilding is only needed to audit or extend it.
 
 | Part | How it is made | Script |
@@ -401,8 +403,8 @@ compare existing files with the SHA-256 list in `data/sources/local_synthesis_sh
 ## 📁 Repository layout
 
 ```
-VoiceBench/
-├── voicebench/                 # evaluation
+SpectroBench/
+├── spectrobench/                 # evaluation
 │   ├── api.py                  #   model clients, keys from the environment
 │   ├── run_eval.py             #   resumable runner, one JSONL per model
 │   ├── render.py               #   spectrogram renderer used for every image
@@ -416,7 +418,7 @@ VoiceBench/
 │   │                           #   synthesize_local for the items that are not shipped
 │   └── pilot/                  #   original scripts of the pilot material shown in the paper
 ├── data/
-│   ├── manifests/voicebench_500.json
+│   ├── manifests/spectrobench_500.json
 │   ├── pngs/{R1,R4}/           # shipped images. R2, R3 and R4_001 to R4_050 are generated locally
 │   ├── wavs/                   # shipped audio and Griffin-Lim ceilings, same scope
 │   └── sources/                # candidate lists and recognizer filter results used by finalize.py
@@ -433,11 +435,11 @@ VoiceBench/
 
 ## 📝 Citation
 
-If you find VoiceBench useful, please cite:
+If you find SpectroBench useful, please cite:
 
 ```bibtex
-@inproceedings{voicebench2027,
-  title     = {VoiceBench: Can Vision-Language Models Read and Draw Voice?},
+@inproceedings{spectrobench2027,
+  title     = {SpectroBench: Can Vision-Language Models Read and Draw Voice?},
   author    = {Anonymous Authors},
   booktitle = {Under review},
   year      = {2027}

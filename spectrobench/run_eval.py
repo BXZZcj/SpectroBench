@@ -1,4 +1,4 @@
-"""Resumable, checkpointed multi-model runner for VoiceBench (Reading, Text-Only Controls, Drawing).
+"""Resumable, checkpointed multi-model runner for SpectroBench (Reading, Text-Only Controls, Drawing).
 
 Saves one JSONL per model in --out-dir/<model_tag>.jsonl.
 Every record logs:

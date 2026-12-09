@@ -1,4 +1,4 @@
-"""Unified waveform-free spectrogram renderer for VoiceBench.
+"""Unified waveform-free spectrogram renderer for SpectroBench.
 
 All images are pure 2D spectrograms with ZERO waveform strips and opaque sample IDs.
 Supports three clean acoustic regimes:

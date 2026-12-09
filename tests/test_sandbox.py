@@ -5,7 +5,7 @@ import unittest
 
 import numpy as np
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voicebench"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "spectrobench"))
 from sandbox import audit_zero_dsp_ast, execute_paint_code, griffin_lim_from_db, shuffle_freq_rows  # noqa: E402
 
 GOOD = """

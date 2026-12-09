@@ -14,12 +14,12 @@ from style import *  # noqa
 from matplotlib.patches import Patch
 from matplotlib.lines import Line2D
 
-sys.path.insert(0, os.path.join(ROOT, "voicebench"))
+sys.path.insert(0, os.path.join(ROOT, "spectrobench"))
 A = os.path.join(ROOT, "paper", "assets")
 B = os.path.join(ROOT, "data")
 MS = ["gpt-6.2-astra", "gemini-4-neon", "claude-opus-5-5", "gemini-4-carbon", "minimax-m3", "deepseek-v4-vision"]
 NAME = dict(zip(MS, ["GPT 6.2 Astra", "Gemini 4 Neon", "Claude Opus 5.5", "Gemini 4 Carbon", "MiniMax M3", "DeepSeek V4 Vision"]))
-MAN = {x["id"]: x for x in json.load(open(f"{B}/manifests/voicebench_500.json"))}
+MAN = {x["id"]: x for x in json.load(open(f"{B}/manifests/spectrobench_500.json"))}
 SUM = json.load(open(f"{ROOT}/results/summary.json"))["models"]
 ASR = {r["id"]: r for r in json.load(open(f"{ROOT}/results/draw_asr_results.json"))}
 ORD_R = sorted(MS, key=lambda m: -SUM[m]["reading"]["Read_macro"])
@@ -81,7 +81,7 @@ def wav_spec(path, **k):
 
 
 def drawn(m, i):
-    """Audio of a drawing, recreated from the released code exactly as in voicebench/score_drawing.py."""
+    """Audio of a drawing, recreated from the released code exactly as in spectrobench/score_drawing.py."""
     from score_drawing import _worker_synth
     root = os.path.join(ROOT, "outputs", "painted_wavs")
     p = os.path.join(root, m, f"{i}_gl.wav")

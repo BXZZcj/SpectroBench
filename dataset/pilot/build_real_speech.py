@@ -11,7 +11,7 @@ import torch
 import whisper
 from scipy.io import wavfile
 
-REMOTE_ROOT = os.environ.get("VOICEBENCH_REMOTE_ROOT", os.path.join(os.path.expanduser("~"), "voicebench_remote"))
+REMOTE_ROOT = os.environ.get("SPECTROBENCH_REMOTE_ROOT", os.path.join(os.path.expanduser("~"), "spectrobench_remote"))
 sys.path.insert(0, os.path.join(REMOTE_ROOT, "src"))
 from render import load_wav_normalized, render_spectrogram
 

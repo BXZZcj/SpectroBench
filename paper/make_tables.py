@@ -15,7 +15,7 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A = os.path.join(ROOT, "paper", "assets", "songs")
-MAN = json.load(open(os.path.join(ROOT, "data", "manifests", "voicebench_500.json"), encoding="utf-8"))
+MAN = json.load(open(os.path.join(ROOT, "data", "manifests", "spectrobench_500.json"), encoding="utf-8"))
 MODELS = [("gpt-6.2-astra", "GPT-6.2 Astra"), ("gemini-4-neon", "Gemini 4 Neon"), ("claude-opus-5-5", "Claude Opus 5.5"),
           ("gemini-4-carbon", "Gemini 4 Carbon")]
 
@@ -56,7 +56,7 @@ def table2(words=("unpublished", "reflect", "paddock", "swinging", "plant")):
         for line in open(os.path.join(ROOT, "results", "model_outputs", f"{m}.jsonl"), encoding="utf-8"):
             r = json.loads(line)
             if r.get("ok") and r.get("eval_mode") == "read" and r.get("task") == "R1_open":
-                rec[(m, r["base_id"])] = r  # later records replace earlier attempts, as in voicebench/score_all.py
+                rec[(m, r["base_id"])] = r  # later records replace earlier attempts, as in spectrobench/score_all.py
     by_word = {x["ground_truth_word"]: x["id"] for x in MAN if x["task"] == "R1"}
     rows = []
     for w in words:
@@ -89,7 +89,7 @@ def table3():
 
 
 if __name__ == "__main__":
-    out = "\n\n".join([f"## Table 1. The 500 items of VoiceBench\n\n{table1()}",
+    out = "\n\n".join([f"## Table 1. The 500 items of SpectroBench\n\n{table1()}",
                        f"## Table 2. Selected answers with no options given\n\n{table2()}",
                        f"## Table 3. Three English songs\n\n{table3()}"])
     print(out)
