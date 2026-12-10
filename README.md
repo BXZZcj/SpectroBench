@@ -12,7 +12,7 @@
   <sup>1</sup> Shanghai Jiao Tong University &nbsp;·&nbsp; <sup>2</sup> Shanghai Innovation Institute
 </p>
 
-<p><a href="paper/SpectroBench_paper.pdf"><strong>Read the paper (PDF)</strong></a></p>
+<p><a href="https://arxiv.org/abs/2612.15377"><strong>Read the paper on arXiv</strong></a></p>
 
 <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-2ea44f" alt="MIT License"></a>
 <a href="#-license"><img src="https://img.shields.io/badge/Data-see%20License-lightgrey" alt="Data license"></a>
@@ -444,11 +444,14 @@ SpectroBench/
 If you find SpectroBench useful, please cite:
 
 ```bibtex
-@inproceedings{spectrobench2027,
-  title     = {SpectroBench: Can Vision-Language Models Read and Draw Voice?},
-  author    = {Chu, Jie and Wen, Ying and Wen, Muning},
-  booktitle = {Under review},
-  year      = {2027}
+@misc{spectrobench2026,
+  title         = {SpectroBench: Can Vision-Language Models Read and Draw Voice?},
+  author        = {Chu, Jie and Wen, Ying and Wen, Muning},
+  year          = {2026},
+  eprint        = {2612.15377},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.15377}
 }
 ```
 
