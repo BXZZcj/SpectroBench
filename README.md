@@ -12,8 +12,7 @@
   <sup>1</sup> Shanghai Jiao Tong University &nbsp;·&nbsp; <sup>2</sup> Shanghai Innovation Institute
 </p>
 
-<p><a href="https://arxiv.org/abs/2612.15377"><strong>Read the paper on arXiv</strong></a></p>
-
+<a href="https://arxiv.org/abs/2612.15377"><img src="https://img.shields.io/badge/arXiv-2612.15377-b31b1b" alt="arXiv: 2612.15377"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-2ea44f" alt="MIT License"></a>
 <a href="#-license"><img src="https://img.shields.io/badge/Data-see%20License-lightgrey" alt="Data license"></a>
 <img src="https://img.shields.io/badge/Python-%E2%89%A53.10-3776AB?logo=python&logoColor=white" alt="Python">
